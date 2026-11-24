@@ -1,0 +1,14 @@
+icd9_code|diagnosis_title|description|disease_category
+038.9|Unspecified septicemia|Educational reference: Unspecified septicemia.|Infectious diseases
+244.9|Unspecified acquired hypothyroidism|Educational reference: Unspecified acquired hypothyroidism.|Endocrine diseases
+250.00|Diabetes mellitus without mention of complication, type II or unspecified type, not stated as uncontrolled|Educational reference: Diabetes mellitus without mention of complication, type II or unspecified type, not stated as uncontrolled.|Endocrine diseases
+272.4|Other and unspecified hyperlipidemia|Educational reference: Other and unspecified hyperlipidemia.|Metabolic diseases
+401.9|Unspecified essential hypertension|Educational reference: Unspecified essential hypertension.|Circulatory diseases
+427.31|Atrial fibrillation|Educational reference: Atrial fibrillation.|Circulatory diseases
+486|Pneumonia, organism unspecified|Educational reference: Pneumonia, organism unspecified.|Respiratory diseases
+493.90|Asthma, unspecified type, unspecified|Educational reference: Asthma, unspecified type, unspecified.|Respiratory diseases
+540.9|Acute appendicitis without mention of peritonitis|Educational reference: Acute appendicitis without mention of peritonitis.|Digestive diseases
+574.20|Calculus of gallbladder without mention of cholecystitis, without mention of obstruction|Educational reference: Calculus of gallbladder without mention of cholecystitis, without mention of obstruction.|Digestive diseases
+584.9|Acute kidney failure, unspecified|Educational reference: Acute kidney failure, unspecified.|Genitourinary diseases
+786.50|Chest pain, unspecified|Educational reference: Chest pain, unspecified.|Symptoms
+401.9|Unspecified essential hypertension|Educational reference: Unspecified essential hypertension.|Circulatory diseases

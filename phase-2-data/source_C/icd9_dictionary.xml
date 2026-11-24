@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<records>
+  <record>
+    <icd9_code>038.9</icd9_code>
+    <diagnosis_title>Unspecified septicemia</diagnosis_title>
+    <description>Educational reference: Unspecified septicemia.</description>
+    <disease_category>Infectious diseases</disease_category>
+  </record>
+  <record>
+    <icd9_code>244.9</icd9_code>
+    <diagnosis_title>Unspecified acquired hypothyroidism</diagnosis_title>
+    <description>Educational reference: Unspecified acquired hypothyroidism.</description>
+    <disease_category>Endocrine diseases</disease_category>
+  </record>
+  <record>
+    <icd9_code>250.00</icd9_code>
+    <diagnosis_title>Diabetes mellitus without mention of complication, type II or unspecified type, not stated as uncontrolled</diagnosis_title>
+    <description>Educational reference: Diabetes mellitus without mention of complication, type II or unspecified type, not stated as uncontrolled.</description>
+    <disease_category>Endocrine diseases</disease_category>
+  </record>
+  <record>
+    <icd9_code>272.4</icd9_code>
+    <diagnosis_title>Other and unspecified hyperlipidemia</diagnosis_title>
+    <description>Educational reference: Other and unspecified hyperlipidemia.</description>
+    <disease_category>Metabolic diseases</disease_category>
+  </record>
+  <record>
+    <icd9_code>401.9</icd9_code>
+    <diagnosis_title>Unspecified essential hypertension</diagnosis_title>
+    <description>Educational reference: Unspecified essential hypertension.</description>
+    <disease_category>Circulatory diseases</disease_category>
+  </record>
+  <record>
+    <icd9_code>427.31</icd9_code>
+    <diagnosis_title>Atrial fibrillation</diagnosis_title>
+    <description>Educational reference: Atrial fibrillation.</description>
+    <disease_category>Circulatory diseases</disease_category>
+  </record>
+  <record>
+    <icd9_code>486</icd9_code>
+    <diagnosis_title>Pneumonia, organism unspecified</diagnosis_title>
+    <description>Educational reference: Pneumonia, organism unspecified.</description>
+    <disease_category>Respiratory diseases</disease_category>
+  </record>
+  <record>
+    <icd9_code>493.90</icd9_code>
+    <diagnosis_title>Asthma, unspecified type, unspecified</diagnosis_title>
+    <description>Educational reference: Asthma, unspecified type, unspecified.</description>
+    <disease_category>Respiratory diseases</disease_category>
+  </record>
+  <record>
+    <icd9_code>540.9</icd9_code>
+    <diagnosis_title>Acute appendicitis without mention of peritonitis</diagnosis_title>
+    <description>Educational reference: Acute appendicitis without mention of peritonitis.</description>
+    <disease_category>Digestive diseases</disease_category>
+  </record>
+  <record>
+    <icd9_code>574.20</icd9_code>
+    <diagnosis_title>Calculus of gallbladder without mention of cholecystitis, without mention of obstruction</diagnosis_title>
+    <description>Educational reference: Calculus of gallbladder without mention of cholecystitis, without mention of obstruction.</description>
+    <disease_category>Digestive diseases</disease_category>
+  </record>
+  <record>
+    <icd9_code>584.9</icd9_code>
+    <diagnosis_title>Acute kidney failure, unspecified</diagnosis_title>
+    <description>Educational reference: Acute kidney failure, unspecified.</description>
+    <disease_category>Genitourinary diseases</disease_category>
+  </record>
+  <record>
+    <icd9_code>786.50</icd9_code>
+    <diagnosis_title>Chest pain, unspecified</diagnosis_title>
+    <description>Educational reference: Chest pain, unspecified.</description>
+    <disease_category>Symptoms</disease_category>
+  </record>
+  <record>
+    <icd9_code>272.4</icd9_code>
+    <diagnosis_title>Other and unspecified hyperlipidemia</diagnosis_title>
+    <description>Educational reference: Other and unspecified hyperlipidemia.</description>
+    <disease_category>Metabolic diseases</disease_category>
+  </record>
+</records>

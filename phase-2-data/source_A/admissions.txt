@@ -1,0 +1,485 @@
+admission_id|patient_id|admitting_professional_id|admission_datetime|discharge_datetime|admission_type|reason_for_admission|admission_source|insurance_information|final_admission_status
+580003|353959|96831|2025-01-21 08:00:00|2025-02-14 08:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Public Plan|Discharged
+988508|353959|771240|2025-04-25 06:00:00|2025-05-17 10:00:00|Emergency|Reduced urine output and fatigue|Clinic Referral|Synthetic Self Pay|Discharged
+855416|353959|496137|2025-07-29 08:00:00|2025-08-20 10:00:00|Emergency|Chest discomfort requiring assessment|Clinic Referral|Synthetic Self Pay|Discharged
+282832|353959|991907|2025-11-14 07:00:00|2025-11-17 12:00:00|Urgent|Fever and systemic illness|Clinic Referral|Synthetic Self Pay|Discharged
+98819|353959|170896|2026-10-12 06:00:00|N/A|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Admitted
+784829|620711|905042|2025-01-22 08:00:00|2025-01-28 08:00:00|Emergency|Fever, cough and breathlessness|Clinic Referral|Synthetic Public Plan|Discharged
+21424|620711|771240|2025-04-16 10:00:00|2025-04-18 15:00:00|Elective|Reduced urine output and fatigue|Clinic Referral|Synthetic Private Plan|Discharged
+171521|620711|738877|2025-08-06 06:00:00|2025-08-06 15:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Self Pay|Discharged
+574741|620711|519209|2025-10-31 07:00:00|2025-11-20 10:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Private Plan|Discharged
+336322|620711|96831|2026-02-15 07:00:00|2026-03-06 09:00:00|Emergency|Chest discomfort requiring assessment|Self Referral|Synthetic Public Plan|Discharged
+600839|999383|94735|2025-01-02 06:00:00|2025-01-18 09:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Private Plan|Discharged
+649004|999383|203597|2025-04-20 07:00:00|2025-04-27 11:00:00|Urgent|Fever, cough and breathlessness|Clinic Referral|Synthetic Private Plan|Discharged
+875814|999383|672774|2025-07-25 09:00:00|2025-07-29 14:00:00|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+396536|999383|496137|2025-11-19 09:00:00|2025-11-21 09:00:00|Emergency|Wheezing and breathlessness|Ambulance|Synthetic Self Pay|Discharged
+581977|999383|866778|2026-03-03 09:00:00|2026-03-07 11:00:00|Elective|Acute lower abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+868080|383414|519209|2025-01-05 08:00:00|2025-01-05 23:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Private Plan|Discharged
+102391|383414|937192|2025-04-16 06:00:00|2025-05-11 09:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Public Plan|Discharged
+694990|383414|105715|2025-08-18 06:00:00|2025-09-02 09:00:00|Emergency|Chest discomfort requiring assessment|Self Referral|Synthetic Private Plan|Discharged
+707005|383414|489154|2025-11-09 08:00:00|2025-11-26 13:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+890986|383414|927542|2026-03-07 06:00:00|2026-03-14 10:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+17659|357614|866778|2025-01-13 06:00:00|2025-01-17 11:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+159318|357614|96831|2025-04-24 10:00:00|2025-04-29 11:00:00|Emergency|Reduced urine output and fatigue|Clinic Referral|Synthetic Self Pay|Discharged
+950424|357614|672774|2025-08-01 07:00:00|2025-08-03 07:00:00|Urgent|Fever, cough and breathlessness|Clinic Referral|Synthetic Self Pay|Discharged
+75301|357614|367209|2025-11-21 07:00:00|2025-11-21 17:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+66917|357614|170896|2026-02-28 09:00:00|2026-03-18 13:00:00|Emergency|Acute lower abdominal pain|Self Referral|Synthetic Self Pay|Discharged
+249531|537002|302939|2025-02-30|2025-01-25 06:00:00|Emergency|Recurrent upper abdominal pain|Ambulance|Synthetic Public Plan|Discharged
+198751|537002|57793|2025-05-04 10:00:00|2025-05-25 10:00:00|Emergency|Palpitations and dizziness|Ambulance|Synthetic Public Plan|Discharged
+897103|537002|866778|2025-07-20 06:00:00|2025-07-27 06:00:00|Urgent|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+747182|537002|170896|2025-11-08 07:00:00|2025-11-11 09:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+277337|537002|812908|2026-02-21 09:00:00|2026-02-23 13:00:00|Emergency|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+952966|148346|203597|2025-01-11 08:00:00|2025-01-15 12:00:00|Urgent|Wheezing and breathlessness|Clinic Referral|Synthetic Public Plan|Discharged
+440204|148346|866778|2025-04-15 08:00:00|2025-04-15 23:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Self Pay|Discharged
+835399|148346|94735|2025-08-09 08:00:00|2025-08-27 09:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+610874|148346|302939|2025-11-08 09:00:00|2025-11-30 14:00:00|Emergency|Palpitations and dizziness|Self Referral|Synthetic Private Plan|Discharged
+941219|148346|778316|2026-02-10 10:00:00|2026-02-28 13:00:00|Emergency|Chest discomfort requiring assessment|Ambulance|Synthetic Private Plan|Discharged
+704899|93889|496137|2025-01-26 09:00:00|2025-02-02 12:00:00|Urgent|Reduced urine output and fatigue|Clinic Referral|Synthetic Private Plan|Discharged
+354597|93889|514120|2025-05-02 06:00:00|2025-05-08 07:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+494274|93889|802867|2025-07-21 07:00:00|2025-07-25 09:00:00|Emergency|Wheezing and breathlessness|Self Referral|Synthetic Self Pay|Discharged
+817959|93889|903258|2025-11-21 09:00:00|2025-11-26 10:00:00|Urgent|Acute lower abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+446386|93889|489154|2026-02-28 08:00:00|2026-02-28 18:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+819778|230839|519209|2025-01-15 06:00:00|2025-01-31 08:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+235053|230839|105715|2025-05-09 08:00:00|2025-06-02 09:00:00|Emergency|Recurrent upper abdominal pain|Self Referral|Synthetic Public Plan|Discharged
+976505|230839|927657|03/04/05 08:00|2025-08-18 10:00:00|Emergency|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+423171|230839|771240|2025-02-30|2025-11-14 09:00:00|Urgent|Chest discomfort requiring assessment|Clinic Referral|Synthetic Private Plan|Discharged
+601256|230839|889006|2026-02-25 08:00:00|2026-02-28 12:00:00|Elective  |Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+76078|101347|203597|2025-01-10 06:00:00|2025-01-15 07:00:00|Emergency|Fever and systemic illness|Ambulance|Synthetic Self Pay|Discharged
+386274|101347|94735|2025-05-05 06:00:00|2025-05-07 06:00:00|Elective|Chest discomfort requiring assessment|Clinic Referral|Synthetic Private Plan|Discharged
+335135|101347|227477|2025-08-05 09:00:00|2025-08-05 19:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+776374|101347|496137|2025-11-03 08:00:00|2025-11-21 08:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Public Plan|Discharged
+865954|101347|302939|2026-02-15 07:00:00|2026-03-02 10:00:00|Emergency|Wheezing and breathlessness|Self Referral|Synthetic Public Plan|Discharged
+819545|549165|903036|2025-01-24 06:00:00|2025-02-11 06:00:00|Emergency|Fever, cough and breathlessness|Clinic Referral|Synthetic Public Plan|Discharged
+307707|549165|57793|2025-04-23 07:00:00|2025-04-27 10:00:00|Elective|Fever, cough and breathlessness|Clinic Referral|Synthetic Self Pay|Discharged
+891955|549165|903258|2025-08-16 07:00:00|2025-08-23 08:00:00|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+560700|549165|94735|2025-11-19 09:00:00|2025-11-21 11:00:00|Emergency|Reduced urine output and fatigue|Ambulance|Synthetic Self Pay|Discharged
+881657|549165|866778|2026-10-05 12:00:00|N/A|Urgent|Reduced urine output and fatigue|Clinic Referral|Synthetic Public Plan|Admitted
+844863|742111|519209|2025-01-13 08:00:00|2025-01-13 17:00:00|oUTPATIENT|Chest discomfort requiring assessment|Clinic Referral|Synthetic Self Pay|Discharged
+602827|742111|367209|2025-04-25 07:00:00|2025-05-17 09:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+556589|742111|94735|2025-07-29 09:00:00|2025-08-19 14:00:00|Emergency|Fever and systemic illness|Clinic Referral|Synthetic Self Pay|Discharged
+658682|742111|927542|2025-11-05 09:00:00|2025-11-28 12:00:00|Emergency|Palpitations and dizziness|Clinic Referral|Synthetic Public Plan|Discharged
+757083|742111|302939|2026-02-18T15:30:00+05:30|2026-02-24 13:00:00|Urgent|Fever and systemic illness|Clinic Referral|Synthetic Private Plan|Discharged
+598615|391453|866778|2025-01-11 08:00:00|2025-01-16 11:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+674707|391453|94735|2025-04-29 07:00:00|2025-05-03 11:00:00|Emergency|Reduced urine output and fatigue|Ambulance|Synthetic Private Plan|Discharged
+608035|391453|802867|2025-08-16 09:00:00|2025-08-23 09:00:00|Elective|Palpitations and dizziness|Clinic Referral|Synthetic Public Plan|Discharged
+257943|391453|170896|2025-10-29 09:00:00|2025-10-29 19:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Self Pay|Discharged
+235058|391453|367209|2026-02-10 08:00:00|2026-03-05 13:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+220755|867999|903258|2025-01-26 07:00:00|2025-02-12 12:00:00|Emergency|Acute lower abdominal pain|Self Referral|Synthetic Self Pay|Discharged
+241181|867999|889006|2025-05-06 08:00:00|2025-05-23 08:00:00|Emergency|Fever and systemic illness|Self Referral|Synthetic Private Plan|Discharged
+631830|867999|493485|2025-07-29 10:00:00|2025-08-01 10:00:00|Elective|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+705685|867999|812908|2025-11-14 06:00:00|2025-11-21 06:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+776120|867999|991907|2026-02-21 10:00:00|2026-02-28 13:00:00|Emergency|Fever, cough and breathlessness|Ambulance|Synthetic Public Plan|Discharged
+380526|756222|812908|2025-01-01 10:00:00|2025-01-07 14:00:00|Urgent|Fever, cough and breathlessness|Clinic Referral|Synthetic Private Plan|Discharged
+460317|756222|937192|2025-04-15 10:00:00|2025-04-15 19:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Self Pay|Discharged
+236895|756222|496137|2025-08-02 06:00:00|2025-08-21 09:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Self Pay|Discharged
+71363|756222|927657|2025-11-26 06:00:00|2025-12-21 11:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+370745|756222|672774|03/04/05 08:00|2026-03-12 13:00:00|Emergency|Recurrent upper abdominal pain|Ambulance|Synthetic Private Plan|Discharged
+347845|152550|866778|2025-01-26 10:00:00|2025-01-31 11:00:00|Elective|Fever and systemic illness|Clinic Referral|Synthetic Private Plan|Discharged
+676088|152550|936595|2025-04-13 07:00:00|2025-04-18 08:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+89140|152550|170896|2025-08-06 10:00:00|2025-08-13 15:00:00|Emergency|Fever, cough and breathlessness|Ambulance|Synthetic Self Pay|Discharged
+416405|152550|778316|2025-11-18 09:00:00|2025-11-20 09:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+189144|152550|889006|2026-02-18 06:00:00|2026-02-18 20:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Self Pay|Discharged
+219640|757470|170896|2025-01-26 10:00:00|2025-02-16 10:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+830916|757470|94735|2025-05-11 06:00:00|2025-06-04 10:00:00|Emergency|Wheezing and breathlessness|Clinic Referral|Synthetic Private Plan|Discharged
+12772|757470|96831|2025-07-30 09:00:00|2025-08-15 09:00:00|Emergency|Recurrent upper abdominal pain|Ambulance|Synthetic Self Pay|Discharged
+865781|757470|519209|2025-11-27 06:00:00|2025-12-04 11:00:00|Urgent|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+393278|757470|927542|2026-02-25 10:00:00|2026-03-02 12:00:00|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+294357|691959|489154|2025-01-12 09:00:00|2025-01-16 14:00:00|Emergency|Chest discomfort requiring assessment|Clinic Referral|Synthetic Private Plan|Discharged
+306184|691959|905042|2025-04-12 06:00:00|2025-04-19 09:00:00|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+781769|691959|489154|2025-08-04 09:00:00|2025-08-04 18:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Self Pay|Discharged
+290386|691959|105715|2025-11-07 08:00:00|2025-11-30 12:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Public Plan|Discharged
+356559|691959|94735|2026-02-08 09:00:00|2026-02-25 10:00:00|Emergency|Wheezing and breathlessness|Clinic Referral|Synthetic Public Plan|Discharged
+778000|644896|889006|2025-01-23 10:00:00|2025-02-12 15:00:00|Emergency|Palpitations and dizziness|Self Referral|Synthetic Public Plan|Discharged
+67473|644896|927542|2025-04-30 10:00:00|2025-05-02 13:00:00|Elective|Palpitations and dizziness|Clinic Referral|Synthetic Public Plan|Discharged
+144770|644896|302939|2025-08-14 07:00:00|2025-08-20 09:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+353035|644896|170896|2025-11-03 07:00:00|2025-11-09 10:00:00|Emergency|Wheezing and breathlessness|Self Referral|Synthetic Public Plan|Discharged
+231859|644896|771240|2026-03-04 07:00:00|2026-03-09 12:00:00|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+148280|254625|94735|2025-01-28 10:00:00|2025-01-28 20:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Self Pay|Discharged
+785370|254625|889006|2025-05-05 10:00:00|2025-05-25 13:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+708729|254625|57793|2025-08-07 10:00:00|2025-08-28 15:00:00|Emergency|Palpitations and dizziness|Ambulance|Synthetic Private Plan|Discharged
+891230|254625|905042|2025-11-07 07:00:00|2025-11-25 12:00:00|Emergency|Recurrent upper abdominal pain|Self Referral|Synthetic Public Plan|Discharged
+472441|254625|927657|2026-02-14 07:00:00|2026-02-20 10:00:00|Elective|Fever and systemic illness|Clinic Referral|Synthetic Self Pay|Discharged
+622963|844311|57793|2025-01-01 08:00:00|2025-01-08 12:00:00|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+46330|844311|227477|2025-04-30 07:00:00|2025-05-06 11:00:00|Emergency|Palpitations and dizziness|Clinic Referral|Synthetic Public Plan|Discharged
+288581|844311|738877|2025-08-03 08:00:00|2025-08-07 11:00:00|Elective|Reduced urine output and fatigue|Clinic Referral|Synthetic Private Plan|Discharged
+783524|844311|738877|2025-11-18 06:00:00|2025-11-18 20:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Self Pay|Discharged
+95575|844311|771240|2026-10-02 07:00:00|N/A|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Public Plan|Admitted
+656791|585798|927542|2025-01-27 07:00:00|2025-02-14 11:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Private Plan|Discharged
+46145|585798|57793|2025-04-18 07:00:00|2025-05-08 12:00:00|Emergency|Wheezing and breathlessness|Clinic Referral|Synthetic Self Pay|Discharged
+457121|585798|57793|2025-08-16 06:00:00|2025-08-23 06:00:00|Urgent|Reduced urine output and fatigue|Clinic Referral|Synthetic Private Plan|Discharged
+112075|585798|489154|2025-11-06 08:00:00|2025-11-12 12:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+159857|585798|203597|2026-02-22 10:00:00|2026-02-24 15:00:00|Emergency|Fever, cough and breathlessness|Self Referral|Synthetic Public Plan|Discharged
+924184|752538|903258|2025-01-07 10:00:00|2025-01-14 12:00:00|Urgent|Fever, cough and breathlessness|Clinic Referral|Synthetic Private Plan|Discharged
+555564|752538|812908|2025-04-18 07:00:00|2025-04-18 18:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Private Plan|Discharged
+99984|752538|903258|2025-08-11 09:00:00|2025-09-05 13:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Self Pay|Discharged
+162827|752538|991907|2025-11-14 10:00:00|2025-12-01 10:00:00|Emergency|Recurrent upper abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+862099|752538|866778|2026-03-03 07:00:00|2026-03-25 07:00:00|Emergency|Reduced urine output and fatigue|Clinic Referral|Synthetic Private Plan|Discharged
+689668|377838|738877|2025-01-23 09:00:00|2025-01-30 12:00:00|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+866095|377838|812908|2025-04-14 08:00:00|2025-04-20 08:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+773620|377838|57793|2025-08-11 08:00:00|2025-08-14 09:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+520427|377838|937192|2025-11-17 07:00:00|2025-11-19 07:00:00|Elective|Reduced urine output and fatigue|Clinic Referral|Synthetic Public Plan|Discharged
+576253|377838|927542|2026-02-10 06:00:00|2026-03-05 11:00:00|Emergency|Fever and systemic illness|Self Referral|Synthetic Public Plan|Deceased
+562714|355648|496137|2025-01-07 10:00:00|2025-01-31 14:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Private Plan|Discharged
+162015|355648|905042|2025-04-18 09:00:00|2025-05-12 11:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+899929|355648|936595|2025-08-19 09:00:00|2025-09-09 09:00:00|Emergency|Wheezing and breathlessness|Ambulance|Synthetic Self Pay|Discharged
+748615|355648|57793|2025-10-30 09:00:00|2025-11-04 12:00:00|Elective|Acute lower abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+876792|355648|227477|2026-02-14 08:00:00|2026-02-18 09:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+735178|253001|519209|2025-01-05 07:00:00|2025-01-10 10:00:00|eMERGENCY|Chest discomfort requiring assessment|Ambulance|Synthetic Private Plan|Discharged
+763587|253001|905042|2025-04-21 08:00:00|2025-04-26 09:00:00|Elective|N/A|Clinic Referral|Synthetic Self Pay|Discharged
+596811|253001|927657|2025-08-07 08:00:00|2025-08-07 20:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Private Plan|Discharged
+386032|253001|302939|2025-11-24 10:00:00|2025-12-17 10:00:00|eMERGENCY|Acute lower abdominal pain|Self Referral|Synthetic Private Plan|Discharged
+695375|253001|367209|2026-02-12 09:00:00|2026-03-08 11:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Public Plan|Discharged
+869766|185261|812908|2025-01-12 06:00:00|2025-02-04 10:00:00|Emergency|Fever and systemic illness|Self Referral|Synthetic Private Plan|Discharged
+371928|185261|519209|2025-04-16 07:00:00|2025-04-23 12:00:00|Elective|Palpitations and dizziness|Clinic Referral|Synthetic Private Plan|Discharged
+997150|185261|905042|2025-07-29 10:00:00|2025-08-05 13:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+33904|185261|672774|2025-11-08 06:00:00|2025-11-11 09:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Public Plan|Discharged
+770474|185261|937192|2026-02-14 07:00:00|2026-02-21 10:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+233969|508124|96831|2025-01-20 09:00:00|2025-01-20 20:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Private Plan|Discharged
+841061|508124|866778|2025-04-18 08:00:00|2025-05-09 08:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Private Plan|Discharged
+603343|508124|672774|2025-07-31 07:00:00|2025-08-20 07:00:00|Emergency|Reduced urine output and fatigue|Self Referral|Synthetic Private Plan|Discharged
+690947|508124|496137|2025-11-24 07:00:00|2025-12-14 09:00:00|Emergency|Reduced urine output and fatigue|Self Referral|Synthetic Public Plan|Discharged
+47479|508124|903036|2026-03-04 06:00:00|2026-03-07 08:00:00|Elective|Acute lower abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+776659|643810|903036|not-a-date|2025-02-01 09:00:00|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+361668|643810|866778|2025-04-17 10:00:00|2025-04-19 10:00:00|Emergency|Fever, cough and breathlessness|Ambulance|Synthetic Self Pay|Discharged
+346262|643810|203597|2025-08-12 07:00:00|2025-08-17 10:00:00|Urgent|Wheezing and breathlessness|Clinic Referral|Synthetic Self Pay|Discharged
+974417|643810|991907|2025-11-25 07:00:00|2025-11-25 20:00:00|oUTPATIENT|Chest discomfort requiring assessment|Clinic Referral|Synthetic Private Plan|Discharged
+286972|643810|367209|2026-02-23 09:00:00|2026-03-13 14:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+718320|572144|905042|2025-01-16 06:00:00|2025-02-05 10:00:00|Emergency|Wheezing and breathlessness|Self Referral|Synthetic Private Plan|Discharged
+581494|572144|57793|2025-05-10 09:00:00|2025-05-26 09:00:00|Emergency|Reduced urine output and fatigue|Clinic Referral|Synthetic Public Plan|Discharged
+351912|572144|105715|2025-07-27 07:00:00|2025-07-29 10:00:00|Urgent|Fever and systemic illness|Clinic Referral|Synthetic Public Plan|Discharged
+950257|572144|57793|2025-11-22 06:00:00|2025-11-28 11:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+701941|572144|672774|2026-02-25 09:00:00|2026-02-28 13:00:00|Emergency|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+237369|330236|57793|2026-10-10 10:00:00|N/A|Elective|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Admitted
+377080|11809|96831|2025-02-30|2026-02-10 20:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+315297|630898|493485|2025-02-10 10:00:00|2025-03-05 14:00:00|Emergency|Acute lower abdominal pain|Self Referral|Synthetic Public Plan|Discharged
+875539|674180|105715|2026-03-08 06:00:00|2026-03-30 07:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+876248|47769|302939|2026-04-09 07:00:00|2026-05-04 11:00:00|Emergency|Chest discomfort requiring assessment|Self Referral|Synthetic Public Plan|Discharged
+782445|315879|778316|2025-02-07 09:00:00|2025-02-09 09:00:00|Urgent|Wheezing and breathlessness|Clinic Referral|Synthetic Private Plan|Discharged
+516306|832700|812908|2025-09-05 08:00:00|2025-09-12 13:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+376584|140356|203597|03/04/05 08:00|2026-03-08 06:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Self Pay|Discharged
+997633|74667|771240|2025-03-28 07:00:00|2025-04-01 10:00:00|Elective|Acute lower abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+529613|22783|227477|03/04/05 08:00|2026-04-12 21:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+419207|871415|905042|2026-10-05 07:00:00|N/A|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Self Pay|Admitted
+953534|295921|903258|2025-07-15 09:00:00|2025-07-31 12:00:00|Emergency|Fever and systemic illness|N/A|Synthetic Private Plan|Discharged
+603911|698066|936595|2026-04-02 08:00:00|2026-04-21 10:00:00|Emergency|Wheezing and breathlessness|Clinic Referral|Synthetic Public Plan|Discharged
+413534|772843|866778|2026-04-20 09:00:00|2026-04-26 09:00:00|Elective|Fever, cough and breathlessness|Clinic Referral|Synthetic Self Pay|Discharged
+989735|896173|96831|2026-01-15 09:00:00|2026-01-19 11:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+791184|47397|936595|2025-11-27 06:00:00|2025-12-03 10:00:00|Emergency|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+131898|38284|105715|2025-12-24 07:00:00|2026-01-10 10:00:00|Emergency|Fever and systemic illness|Clinic Referral|Synthetic Private Plan|Deceased
+623113|794464|493485|2025-03-21 08:00:00|2025-03-21 20:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Self Pay|Discharged
+297950|805158|903036|2025-10-16 09:00:00|2025-11-09 10:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Private Plan|Discharged
+676962|668759|493485|2026-01-09 07:00:00|2026-01-26 07:00:00|Emergency|Fever, cough and breathlessness|Self Referral|Synthetic Self Pay|Discharged
+37948|622534|903036|2026-10-03 06:00:00|N/A|Emergency|Reduced urine output and fatigue|Self Referral|Synthetic Private Plan|Admitted
+116153|801231|105715|2025-02-27 07:00:00|2025-03-06 10:00:00|Elective|Palpitations and dizziness|Clinic Referral|Synthetic Public Plan|Discharged
+209321|617798|927542|2025-04-24 07:00:00|2025-04-29 11:00:00|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+208246|38530|672774|2025-10-27 06:00:00|2025-10-30 11:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+232580|442081|927542|2025-02-19 07:00:00|2025-02-24 07:00:00|Elective|Fever and systemic illness|Clinic Referral|Synthetic Self Pay|Discharged
+638937|910108|170896|2025-12-24 10:00:00|2025-12-24 19:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Private Plan|Discharged
+216485|144661|927542|2025-03-03 07:00:00|2025-03-22 12:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+682092|764777|105715|2025-08-10 07:00:00|2025-09-02 11:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+964952|653151|514120|2025-02-27 07:00:00|2025-03-22 10:00:00|Emergency|Recurrent upper abdominal pain|Self Referral|Synthetic Private Plan|Discharged
+761725|202928|802867|2025-02-10 06:00:00|2025-02-14 07:00:00|Elective|Reduced urine output and fatigue|Clinic Referral|Synthetic Public Plan|Discharged
+811865|291180|771240|2026-10-16 11:00:00|N/A|uRGENT|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Admitted
+114185|405378|771240|2026-06-10 06:00:00|2026-06-17 11:00:00|Emergency|Palpitations and dizziness|Ambulance|Synthetic Private Plan|Discharged
+324265|400726|57793|2025-07-31 07:00:00|2025-08-07 12:00:00|Urgent|Fever and systemic illness|Clinic Referral|Synthetic Private Plan|Discharged
+845375|503244|903258|2026-01-13 09:00:00|2026-01-13 21:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+933848|495216|991907|2025-07-28 10:00:00|2025-08-12 14:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Private Plan|Discharged
+45657|469052|936595|2025-03-24 07:00:00|2025-04-14 08:00:00|Emergency|Wheezing and breathlessness|Self Referral|Synthetic Private Plan|Discharged
+373964|468901|802867|2025-08-17 08:00:00|2025-09-03 09:00:00|Emergency|Recurrent upper abdominal pain|Ambulance|Synthetic Self Pay|Discharged
+667734|333819|227477|2025-01-19 09:00:00|2025-01-23 11:00:00|Urgent|Palpitations and dizziness|Clinic Referral|Synthetic Public Plan|Discharged
+838923|952258|937192|2026-03-18 10:00:00|2026-03-23 11:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+718771|198923|105715|2025-01-31 09:00:00|2025-02-25 14:00:00|Emergency|Fever and systemic illness|Ambulance|Synthetic Private Plan|Deceased
+370899|902094|96831|2026-10-13 08:00:00|N/A|Elective|Fever, cough and breathlessness|Clinic Referral|Synthetic Private Plan|Admitted
+634737|251572|771240|2026-01-25 06:00:00|2026-01-25 17:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+308649|845428|927657|2025-07-16 07:00:00|2025-07-31 12:00:00|Emergency|Acute lower abdominal pain|Self Referral|Synthetic Self Pay|Discharged
+12405|20259|866778|2025-04-06 08:00:00|2025-04-24 09:00:00|Emergency|Chest discomfort requiring assessment|Self Referral|Synthetic Public Plan|Discharged
+126893|966447|493485|2025-06-10 10:00:00|2025-06-27 15:00:00|Emergency|Recurrent upper abdominal pain|Ambulance|Synthetic Self Pay|Discharged
+970570|811987|771240|2025-09-19 10:00:00|2025-09-24 13:00:00|Urgent|Acute lower abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+202642|431788|936595|2025-11-06 09:00:00|2025-11-10 14:00:00|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+132668|166742|927542|2025-01-27 06:00:00|2025-02-01 06:00:00|Emergency|Fever and systemic illness|Self Referral|Synthetic Public Plan|Discharged
+770988|90126|927542|2025-09-14 06:00:00|2025-09-17 09:00:00|Urgent|Wheezing and breathlessness|Clinic Referral|Synthetic Public Plan|Discharged
+719536|573409|927542|2025-08-04 07:00:00|2025-08-04 19:00:00|oUTPATIENT|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+642092|602503|94735|2026-10-17 10:00:00|N/A|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Self Pay|Admitted
+640880|48711|927657|2025-04-10 10:00:00|2025-04-28 12:00:00|Emergency|Fever, cough and breathlessness|Clinic Referral|Synthetic Public Plan|Discharged
+780866|90571|936595|2025-09-02 10:00:00|2025-09-27 13:00:00|Emergency|Wheezing and breathlessness|Self Referral|Synthetic Self Pay|Discharged
+453301|82735|991907|2025-11-15 06:00:00|2025-11-19 11:00:00|Urgent|Fever and systemic illness|Clinic Referral|Synthetic Self Pay|Discharged
+895101|434444|57793|2025-12-08 10:00:00|2025-12-14 15:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+763905|616183|367209|2025-05-02 06:00:00|2025-05-08 06:00:00|Emergency|Reduced urine output and fatigue|Clinic Referral|Synthetic Public Plan|Discharged
+61257|253310|936595|2026-02-14 09:00:00|2026-02-18 13:00:00|Elective|Chest discomfort requiring assessment|Clinic Referral|Synthetic Self Pay|Discharged
+219782|161411|903258|2025-09-30 10:00:00|2025-10-01 01:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+936204|524153|227477|2026-06-24 09:00:00|2026-07-17 13:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+681993|965532|302939|2026-05-24 10:00:00|2026-06-16 13:00:00|eMERGENCY|Recurrent upper abdominal pain|Self Referral|Synthetic Private Plan|Discharged
+53017|835572|771240|not-a-date|N/A|Emergency|Reduced urine output and fatigue|Clinic Referral|Synthetic Self Pay|Admitted
+706442|922769|802867|2025-01-03 06:00:00|2025-01-05 06:00:00|Urgent|Fever and systemic illness|Clinic Referral|Synthetic Public Plan|Discharged
+944316|218098|936595|2026-05-02 10:00:00|2026-05-22 14:00:00|Emergency|Fever and systemic illness|Ambulance|Synthetic Self Pay|Deceased
+858525|455613|489154|2025-05-06 07:00:00|2025-05-13 09:00:00|Emergency|Chest discomfort requiring assessment|Clinic Referral|Synthetic Private Plan|Discharged
+227084|941807|672774|2025-02-22 06:00:00|2025-02-24 11:00:00|Urgent|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+718000|543135|927657|2025-03-13 10:00:00|2025-03-13 21:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+301268|828537|227477|2025-05-25 10:00:00|2025-06-17 14:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+864916|499360|203597|2026-03-20 06:00:00|2026-04-06 08:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+825083|201446|489154|2025-09-14 06:00:00|2025-10-05 11:00:00|Emergency|Recurrent upper abdominal pain|Self Referral|Synthetic Private Plan|Discharged
+567452|265287|672774|2026-07-01T12:30:00+05:30|2026-07-08 12:00:00|Urgent|Fever and systemic illness|Clinic Referral|Synthetic Public Plan|Discharged
+433999|612826|514120|2026-10-03 09:00:00|N/A|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Admitted
+207833|155485|203597|2025-04-23 08:00:00|2025-04-27 08:00:00|Emergency|Wheezing and breathlessness|Ambulance|Synthetic Private Plan|Discharged
+26669|406166|367209|2025-09-23 08:00:00|2025-09-28 09:00:00|Urgent|Fever and systemic illness|Clinic Referral|Synthetic Public Plan|Discharged
+720048|360177|57793|2025-08-11 09:00:00|2025-08-11 18:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+291075|155791|57793|2026-06-24 06:00:00|2026-07-13 08:00:00|Emergency|Acute lower abdominal pain|Self Referral|Synthetic Private Plan|Discharged
+301034|961023|227477|2025-04-02 08:00:00|2025-04-17 12:00:00|Emergency|Fever and systemic illness|Ambulance|Synthetic Private Plan|Discharged
+419303|994531|493485|2026-02-21 10:00:00|2026-03-14 10:00:00|Emergency|Palpitations and dizziness|Self Referral|Synthetic Public Plan|Discharged
+924178|60682|903258|2025-06-07 07:00:00|2025-06-10 07:00:00|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+748295|651584|903036|2025-10-08 10:00:00|2025-10-12 12:00:00|Emergency|Recurrent upper abdominal pain|Ambulance|Synthetic Private Plan|Discharged
+876853|115014|105715|2026-10-07 12:00:00|N/A|Elective|Palpitations and dizziness|Clinic Referral|Synthetic Private Plan|Admitted
+299280|474304|672774|2026-07-13 09:00:00|2026-07-13 21:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Private Plan|Discharged
+283581|278258|812908|2025-12-21 10:00:00|2026-01-10 11:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Self Pay|Discharged
+993955|30062|96831|2026-02-22 06:00:00|2026-03-13 11:00:00|Emergency|Chest discomfort requiring assessment|Self Referral|Synthetic Self Pay|Discharged
+768634|844300|672774|2025-08-01 06:00:00|2025-08-26 08:00:00|Emergency|Fever, cough and breathlessness|Clinic Referral|Synthetic Private Plan|Discharged
+54742|967639|367209|2026-03-20 06:00:00|2026-04-11 07:00:00|Emergency|Fever and systemic illness|Self Referral|Synthetic Private Plan|Deceased
+350047|22476|866778|2025-07-26 09:00:00|2025-07-29 12:00:00|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+198004|965374|489154|2025-10-16 07:00:00|2025-10-22 07:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Public Plan|Discharged
+802970|82403|905042|2025-04-29 09:00:00|2025-05-06 14:00:00|Elective|Acute lower abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+801323|211211|519209|2025-11-23 07:00:00|2025-11-23 20:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+344094|470692|905042|2026-10-16 06:00:00|N/A|Emergency|Acute lower abdominal pain|Self Referral|Synthetic Private Plan|Admitted
+924131|286617|105715|2025-10-15 10:00:00|2025-10-31 15:00:00|Emergency|Fever, cough and breathlessness|Ambulance|Synthetic Self Pay|Discharged
+167128|206828|903258|2025-12-14 09:00:00|2026-01-05 14:00:00|Emergency|Palpitations and dizziness|Clinic Referral|Synthetic Private Plan|Discharged
+935351|907557|905042|2025-03-31 07:00:00|2025-04-05 09:00:00|Urgent|Fever and systemic illness|Clinic Referral|Synthetic Public Plan|Discharged
+199341|220815|493485|2026-02-26 10:00:00|2026-02-28 10:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+78908|409954|812908|2026-01-09 07:00:00|2026-01-13 10:00:00|Emergency|Wheezing and breathlessness|Self Referral|Synthetic Self Pay|Discharged
+613828|982324|367209|2025-12-27 07:00:00|2026-01-01 12:00:00|Elective|Reduced urine output and fatigue|Clinic Referral|Synthetic Public Plan|Discharged
+527168|817824|903036|2026-04-17 07:00:00|2026-04-17 17:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Private Plan|Discharged
+746827|857471|519209|03/04/05 08:00|2026-03-18 15:00:00|Emergency|Acute lower abdominal pain|Self Referral|Synthetic Self Pay|Discharged
+779947|953726|105715|2025-02-23 06:00:00|2025-03-13 08:00:00|Emergency|Reduced urine output and fatigue|Ambulance|Synthetic Private Plan|Discharged
+64621|113425|57793|2026-10-24 07:00:00|N/A|Emergency|Fever, cough and breathlessness|Self Referral|Synthetic Private Plan|Admitted
+673643|600432|514120|2025-11-17 07:00:00|2025-11-23 09:00:00|Elective|Fever and systemic illness|Clinic Referral|Synthetic Private Plan|Discharged
+66843|876341|812908|2025-04-21 09:00:00|2025-04-27 11:00:00|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+352260|374106|489154|2025-02-27 08:00:00|2025-03-04 10:00:00|Emergency|Reduced urine output and fatigue|Ambulance|Synthetic Public Plan|Discharged
+698778|179370|927657|2025-01-08 06:00:00|2025-01-11 08:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+80237|370829|903258|2025-01-18 06:00:00|2025-01-18 18:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Private Plan|Discharged
+510959|81912|738877|2026-02-15 06:00:00|2026-03-02 07:00:00|Emergency|Acute lower abdominal pain|Self Referral|Synthetic Public Plan|Discharged
+799201|312086|903036|2025-02-30|2025-09-10 15:00:00|Emergency|Recurrent upper abdominal pain|Ambulance|Synthetic Private Plan|Discharged
+876738|523024|903258|2025-12-05 07:00:00|2025-12-26 08:00:00|Emergency|Fever and systemic illness|Ambulance|Synthetic Private Plan|Deceased
+383657|349095|771240|2025-09-28 07:00:00|2025-10-03 10:00:00|Elective|Reduced urine output and fatigue|Clinic Referral|Synthetic Private Plan|Discharged
+72970|704564|866778|2026-10-25 10:00:00|N/A|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Admitted
+520710|94521|927657|2025-02-01 07:00:00|2025-02-03 07:00:00|Emergency|Recurrent upper abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+491280|973113|812908|2025-06-23 06:00:00|2025-06-25 06:00:00|Elective|Palpitations and dizziness|Clinic Referral|Synthetic Self Pay|Discharged
+668457|343134|519209|2026-01-31 07:00:00|2026-01-31 19:00:00|Outpatient|N/A|Clinic Referral|Synthetic Self Pay|Discharged
+531903|346431|812908|2026-01-04 06:00:00|2026-01-26 06:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Private Plan|Discharged
+445022|978442|94735|2025-10-24 09:00:00|2025-11-11 09:00:00|Emergency|Fever and systemic illness|Clinic Referral|Synthetic Private Plan|Discharged
+291657|719773|96831|2026-06-13 08:00:00|2026-06-28 09:00:00|Emergency|Recurrent upper abdominal pain|Ambulance|Synthetic Private Plan|Discharged
+46060|517307|927657|2026-02-04 10:00:00|2026-02-11 12:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+397092|398993|927657|2025-06-15 07:00:00|2025-06-21 09:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+118804|821750|203597|2025-06-19 06:00:00|2025-06-23 06:00:00|Emergency|Acute lower abdominal pain|Self Referral|Synthetic Private Plan|Discharged
+989851|60199|866778|2026-10-09 09:00:00|N/A|Urgent  |Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Admitted
+355670|535342|493485|2025-07-19 08:00:00|2025-07-19 21:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Self Pay|Discharged
+572942|268219|227477|2026-05-05 07:00:00|2026-05-22 07:00:00|Emergency|Acute lower abdominal pain|Self Referral|Synthetic Public Plan|Discharged
+319752|865717|94735|2026-06-07 09:00:00|2026-06-27 13:00:00|Emergency|Chest discomfort requiring assessment|Ambulance|Synthetic Self Pay|Discharged
+892575|918809|489154|2025-02-26 09:00:00|2025-03-22 10:00:00|Emergency|Chest discomfort requiring assessment|N/A|Synthetic Self Pay|Discharged
+824688|722859|903036|2026-02-11 09:00:00|2026-02-17 13:00:00|Urgent|Chest discomfort requiring assessment|Clinic Referral|Synthetic Self Pay|Discharged
+370165|480458|738877|2025-02-03 08:00:00|2025-02-07 13:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+413234|810690|927657|2025-05-21 08:00:00|2025-05-25 09:00:00|Emergency|N/A|Self Referral|Synthetic Self Pay|Discharged
+63685|478750|519209|2025-12-08 08:00:00|2025-12-12 11:00:00|Elective|Acute lower abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+629101|715521|927542|2025-04-23 08:00:00|2025-04-23 17:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+127809|741081|903036|2026-10-08 06:00:00|N/A|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Private Plan|Admitted
+376036|860006|519209|2025-05-23 06:00:00|2025-06-08 09:00:00|Emergency|Fever and systemic illness|Self Referral|Synthetic Public Plan|Deceased
+999821|794579|302939|2026-03-13 09:00:00|2026-04-04 11:00:00|Emergency|Chest discomfort requiring assessment|Clinic Referral|Synthetic Private Plan|Discharged
+290988|68479|927542|2025-06-27 06:00:00|2025-06-29 10:00:00|Urgent|Palpitations and dizziness|Clinic Referral|Synthetic Public Plan|Discharged
+575101|205600|227477|2025-08-12 07:00:00|2025-08-16 12:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+726155|670100|903036|2025-07-27 08:00:00|2025-07-29 09:00:00|Emergency|Fever, cough and breathlessness|Self Referral|Synthetic Self Pay|Discharged
+853458|585085|496137|2025-02-14 07:00:00|2025-02-20 08:00:00|Elective|Wheezing and breathlessness|Clinic Referral|Synthetic Public Plan|Discharged
+643807|277824|778316|2025-01-02 08:00:00|2025-01-02 20:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Self Pay|Discharged
+241223|697784|170896|2026-07-01 08:00:00|2026-07-26 11:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+374965|534462|493485|2025-03-31 09:00:00|2025-04-25 11:00:00|Emergency|Fever, cough and breathlessness|Self Referral|Synthetic Private Plan|Discharged
+998004|158058|866778|2026-10-25 09:00:00|N/A|Emergency|Palpitations and dizziness|Ambulance|Synthetic Public Plan|Admitted
+247824|104983|866778|2026-04-07 07:00:00|2026-04-11 08:00:00|Urgent|Acute lower abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+51372|829327|905042|2025-10-01 08:00:00|2025-10-08 12:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+628033|746656|489154|2026-05-01 07:00:00|2026-05-07 08:00:00|Emergency|Acute lower abdominal pain|Self Referral|Synthetic Public Plan|Discharged
+185821|273555|905042|2025-09-15 08:00:00|2025-09-18 13:00:00|Elective|Reduced urine output and fatigue|Clinic Referral|Synthetic Self Pay|Discharged
+912377|578242|519209|2025-03-22 09:00:00|2025-03-22 20:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Self Pay|Discharged
+528911|554334|94735|2026-01-01 10:00:00|2026-01-21 11:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+101305|491531|927542|2026-04-04 06:00:00|2026-04-19 09:00:00|Emergency|Fever, cough and breathlessness|Clinic Referral|Synthetic Public Plan|Discharged
+18518|869488|927542|2026-01-20 10:00:00|2026-02-06 13:00:00|Emergency|Palpitations and dizziness|Self Referral|Synthetic Public Plan|Discharged
+830594|632978|302939|03/04/05 08:00|2025-06-23 07:00:00|Urgent|Acute lower abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+876870|184977|812908|2026-10-27 08:00:00|N/A|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Admitted
+562406|86541|771240|2026-01-22 09:00:00|2026-01-22 08:00:00|Emergency|Palpitations and dizziness|Ambulance|Synthetic Public Plan|Discharged
+156146|458254|96831|2025-05-15 06:00:00|2025-05-22 06:00:00|Urgent|Fever and systemic illness|Clinic Referral|Synthetic Self Pay|Discharged
+693574|363538|778316|2026-01-07 06:00:00|2026-01-07 18:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Private Plan|Discharged
+494906|795743|903036|2025-07-23 08:00:00|2025-08-16 12:00:00|Emergency|Fever and systemic illness|Ambulance|Synthetic Public Plan|Deceased
+155756|220560|771240|2025-10-31 06:00:00|2025-11-25 10:00:00|Emergency|Wheezing and breathlessness|Clinic Referral|Synthetic Private Plan|Discharged
+404932|645426|94735|2026-04-04 08:00:00|2026-04-19 09:00:00|Emergency|Reduced urine output and fatigue|Self Referral|Synthetic Self Pay|Discharged
+145787|923002|672774|2025-04-11 10:00:00|2025-04-15 13:00:00|Urgent|Fever, cough and breathlessness|Clinic Referral|Synthetic Private Plan|Discharged
+698594|685698|227477|2025-01-31 06:00:00|2025-02-03 09:00:00|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+419783|697670|203597|2026-07-01 06:00:00|2026-07-03 07:00:00|Emergency|Wheezing and breathlessness|Clinic Referral|Synthetic Self Pay|Discharged
+473161|988637|812908|2026-10-16 09:00:00|N/A|Elective|Fever, cough and breathlessness|Clinic Referral|Synthetic Self Pay|Admitted
+169043|436172|514120|2025-12-03 09:00:00|2025-12-03 18:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Self Pay|Discharged
+444661|506643|105715|2025-04-18 10:00:00|2025-05-03 15:00:00|Emergency|Acute lower abdominal pain|Self Referral|Synthetic Public Plan|Discharged
+200631|315901|57793|2025-12-06 06:00:00|2025-12-30 08:00:00|Emergency|Recurrent upper abdominal pain|Self Referral|Synthetic Private Plan|Discharged
+810820|985906|519209|2025-02-21 09:00:00|2025-03-09 14:00:00|Emergency|Fever, cough and breathlessness|Clinic Referral|Synthetic Private Plan|Discharged
+324003|190738|802867|2025-11-03 09:00:00|2025-11-10 12:00:00|Urgent|Fever and systemic illness|Clinic Referral|Synthetic Public Plan|Discharged
+267754|871118|227477|2026-05-22 08:00:00|2026-05-26 12:00:00|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+455522|76283|738877|2025-11-11 09:00:00|2025-11-13 12:00:00|Emergency|Fever and systemic illness|Self Referral|Synthetic Self Pay|Discharged
+49128|570919|812908|2025-09-18 10:00:00|2025-09-23 13:00:00|Elective|Fever and systemic illness|Clinic Referral|Synthetic Private Plan|Discharged
+871648|870142|866778|2025-09-19 06:00:00|2025-09-19 20:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+884320|602941|672774|2026-10-22T05:00:00-04:00|N/A|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Self Pay|Admitted
+237624|694681|866778|2025-09-19 07:00:00|2025-10-12 07:00:00|Emergency|Chest discomfort requiring assessment|Self Referral|Synthetic Self Pay|Discharged
+613146|309811|514120|2025-12-24 08:00:00|2026-01-17 08:00:00|Emergency|Chest discomfort requiring assessment|Clinic Referral|Synthetic Private Plan|Discharged
+648957|471946|105715|2026-02-19 07:00:00|2026-02-23 10:00:00|uRGENT|Palpitations and dizziness|Clinic Referral|Synthetic Self Pay|Discharged
+535769|224477|227477|2026-03-31 07:00:00|2026-04-02 10:00:00|eLECTIVE|Recurrent upper abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+761576|179892|802867|2025-08-11 06:00:00|2025-08-14 07:00:00|Emergency|Fever and systemic illness|Clinic Referral|Synthetic Self Pay|Discharged
+13567|399521|227477|2025-06-13 09:00:00|2025-06-19 14:00:00|Elective|Wheezing and breathlessness|Clinic Referral|Synthetic Public Plan|Discharged
+733933|354835|493485|2025-10-15 08:00:00|2025-11-09 11:00:00|Emergency|Fever and systemic illness|Clinic Referral|Synthetic Public Plan|Deceased
+904963|660842|94735|2025-09-13 08:00:00|2025-10-04 08:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Public Plan|Discharged
+460197|342476|94735|2025-06-23 07:00:00|2025-07-12 10:00:00|Emergency|Wheezing and breathlessness|Ambulance|Synthetic Private Plan|Discharged
+289519|484894|936595|2026-10-15 09:00:00|N/A|Emergency|Recurrent upper abdominal pain|Self Referral|Synthetic Private Plan|Admitted
+504851|798617|203597|2025-09-20 08:00:00|2025-09-23 11:00:00|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+541057|870310|96831|2025-03-31 10:00:00|2025-04-04 13:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+163614|855659|170896|2025-07-09 07:00:00|2025-07-16 10:00:00|Emergency|Fever, cough and breathlessness|Clinic Referral|Synthetic Self Pay|Discharged
+834757|255477|927657|2025-01-23 10:00:00|2025-01-25 10:00:00|Elective|Wheezing and breathlessness|Clinic Referral|Synthetic Public Plan|Discharged
+629043|133221|771240|2025-08-17 08:00:00|2025-08-17 18:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+398205|336748|170896|2025-08-11 06:00:00|2025-09-03 10:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Private Plan|Discharged
+42020|810047|170896|2026-06-24 10:00:00|2026-07-14 10:00:00|Emergency|Chest discomfort requiring assessment|Self Referral|Synthetic Public Plan|Discharged
+161517|548743|936595|2025-11-19 09:00:00|2025-12-10 11:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Public Plan|Discharged
+403081|947600|771240|2026-05-25 07:00:00|2026-05-27 12:00:00|Urgent|Acute lower abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+37138|298170|903036|2026-10-06 07:00:00|N/A|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Public Plan|Admitted
+172558|643290|866778|2025-11-14 09:00:00|2025-11-16 14:00:00|Emergency|Fever, cough and breathlessness|Ambulance|Synthetic Self Pay|Discharged
+865863|483980|889006|2026-05-02 08:00:00|2026-05-05 11:00:00|Urgent|N/A|Clinic Referral|Synthetic Self Pay|Discharged
+431353|988380|105715|2026-06-21 08:00:00|2026-06-21 20:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+221749|490619|937192|2025-07-30 08:00:00|2025-08-23 10:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+926072|257469|489154|2025-06-19 09:00:00|2025-07-10 12:00:00|Emergency|Chest discomfort requiring assessment|Ambulance|Synthetic Self Pay|Discharged
+785891|216080|367209|2025-10-28 08:00:00|2025-11-19 12:00:00|Emergency|Chest discomfort requiring assessment|Ambulance|Synthetic Private Plan|Discharged
+52590|303159|812908|2026-02-11 06:00:00|2026-02-15 09:00:00|Elective|Fever, cough and breathlessness|Clinic Referral|Synthetic Self Pay|Discharged
+169209|422927|903036|2025-11-14 08:00:00|2025-11-16 11:00:00|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+696281|801229|496137|2026-07-01 07:00:00|2026-07-04 12:00:00|Emergency|Recurrent upper abdominal pain|Self Referral|Synthetic Public Plan|Discharged
+271773|249451|927542|2026-10-10 11:00:00|N/A|Urgent|Wheezing and breathlessness|Clinic Referral|Synthetic Public Plan|Admitted
+645956|871484|514120|2026-02-01 09:00:00|2026-02-02 00:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+192149|685138|367209|2026-06-29 10:00:00|2026-07-21 13:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Public Plan|Discharged
+632945|820698|927657|2026-07-13 08:00:00|2026-07-28 10:00:00|Emergency|Reduced urine output and fatigue|Ambulance|Synthetic Private Plan|Discharged
+129595|700733|493485|2026-06-27 08:00:00|2026-07-14 12:00:00|Emergency|Fever, cough and breathlessness|Ambulance|Synthetic Public Plan|Discharged
+862824|775559|936595|2026-03-22 09:00:00|2026-03-28 09:00:00|Urgent|Reduced urine output and fatigue|Clinic Referral|Synthetic Private Plan|Discharged
+814717|349193|771240|2025-02-01 08:00:00|2025-02-04 11:00:00|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+568016|475070|991907|2025-11-20 06:00:00|2025-11-26 11:00:00|Emergency|Fever and systemic illness|Clinic Referral|Synthetic Private Plan|Discharged
+942611|415537|927542|2026-01-18 06:00:00|2026-01-21 11:00:00|Elective|Palpitations and dizziness|Clinic Referral|Synthetic Public Plan|Discharged
+173100|271722|771240|2026-03-20 07:00:00|2026-03-20 21:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+284125|492939|672774|2026-10-26 12:00:00|N/A|Emergency|Acute lower abdominal pain|Self Referral|Synthetic Self Pay|Admitted
+527663|37319|936595|2025-11-20 06:00:00|2025-12-09 11:00:00|Emergency|Reduced urine output and fatigue|Clinic Referral|Synthetic Public Plan|Discharged
+415377|424147|519209|2025-07-18 10:00:00|2025-08-05 14:00:00|Emergency|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+949758|300519|227477|2025-07-14 07:00:00|2025-07-20 12:00:00|Elective|Acute lower abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+927532|650248|493485|2025-06-05 08:00:00|2025-06-10 08:00:00|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+797253|469858|493485|2026-07-07 09:00:00|2026-07-10 09:00:00|Emergency|Reduced urine output and fatigue|Self Referral|Synthetic Self Pay|Discharged
+376181|915680|672774|2026-03-05 07:00:00|2026-03-09 12:00:00|Elective|Reduced urine output and fatigue|Clinic Referral|Synthetic Public Plan|Discharged
+469833|972673|94735|2025-02-14 08:00:00|2025-02-14 22:00:00|Outpatient|N/A|Clinic Referral|Synthetic Self Pay|Discharged
+39835|19052|738877|2025-03-31 06:00:00|2025-04-16 08:00:00|Emergency|N/A|Ambulance|Synthetic Self Pay|Discharged
+676616|96040|738877|2025-12-09 09:00:00|2025-12-27 11:00:00|Emergency|Chest discomfort requiring assessment|Ambulance|Synthetic Self Pay|Discharged
+538390|405174|496137|2026-10-17 06:00:00|N/A|Emergency|Fever, cough and breathlessness|Clinic Referral|Synthetic Public Plan|Admitted
+72960|496555|367209|2026-02-20 10:00:00|2026-02-23 10:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+357951|153327|991907|2025-09-16 08:00:00|2025-09-19 13:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+500400|910243|94735|2026-01-20 09:00:00|2026-02-06 10:00:00|Emergency|Fever and systemic illness|Self Referral|Synthetic Self Pay|Deceased
+598538|606915|802867|2026-06-25 08:00:00|2026-06-30 13:00:00|Urgent|N/A|Clinic Referral|Synthetic Self Pay|Discharged
+507113|575375|927657|2025-03-27 07:00:00|2025-03-27 22:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+294827|566484|94735|2026-03-13 07:00:00|2026-04-04 07:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Public Plan|Discharged
+740206|814237|94735|2025-10-25 08:00:00|2025-11-09 13:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+610761|516258|203597|2025-03-22 06:00:00|2025-04-12 08:00:00|Emergency|Palpitations and dizziness|Ambulance|Synthetic Self Pay|Discharged
+912474|362271|778316|2026-05-10 06:00:00|2026-05-15 09:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+15502|524814|927657|2026-10-15 10:00:00|N/A|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Public Plan|Admitted
+296272|263325|812908|2026-04-30 09:00:00|2026-05-06 12:00:00|Emergency|Chest discomfort requiring assessment|Ambulance|Synthetic Self Pay|Discharged
+471899|737617|96831|2025-04-03 09:00:00|2025-04-05 13:00:00|Elective|Fever, cough and breathlessness|Clinic Referral|Synthetic Private Plan|Discharged
+365577|472699|493485|2025-12-02 08:00:00|2025-12-02 23:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Self Pay|Discharged
+523215|564865|903258|2025-12-02 10:00:00|2025-12-21 12:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+406938|816467|170896|2026-04-24 08:00:00|2026-05-11 08:00:00|Emergency|Palpitations and dizziness|Ambulance|Synthetic Public Plan|Discharged
+554382|906963|489154|2025-07-19 08:00:00|2025-08-10 09:00:00|Emergency|Fever and systemic illness|Self Referral|Synthetic Self Pay|Discharged
+849272|342918|866778|2026-03-24 07:00:00|2026-03-27 09:00:00|Elective|Fever and systemic illness|Clinic Referral|Synthetic Public Plan|Discharged
+815650|871643|812908|2025-07-02 07:00:00|2025-07-04 11:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+294951|403626|170896|2025-11-21 09:00:00|2025-11-27 14:00:00|Emergency|Reduced urine output and fatigue|Self Referral|Synthetic Private Plan|Discharged
+742646|931402|227477|2026-10-04 09:00:00|N/A|Urgent|N/A|Clinic Referral|Synthetic Public Plan|Admitted
+449245|281442|991907|2026-06-25 08:00:00|2026-06-25 23:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Self Pay|Discharged
+462065|647277|367209|2025-06-21 10:00:00|2025-07-11 10:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+353093|553789|489154|2025-09-22 10:00:00|2025-10-17 11:00:00|Emergency|Fever, cough and breathlessness|Ambulance|Synthetic Public Plan|Discharged
+627192|480208|889006|2026-07-15 10:00:00|2026-08-09 12:00:00|Emergency|Fever and systemic illness|Ambulance|Synthetic Self Pay|Discharged
+224080|779813|302939|2025-05-07 07:00:00|2025-05-13 08:00:00|Urgent|Fever, cough and breathlessness|Clinic Referral|Synthetic Private Plan|Discharged
+927779|43596|738877|2025-03-10 08:00:00|2025-04-01 11:00:00|Emergency|Fever and systemic illness|Ambulance|Synthetic Public Plan|Deceased
+92882|422779|866778|2025-06-06 10:00:00|2025-06-10 12:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+470120|460085|927542|2025-12-21 08:00:00|2025-12-24 08:00:00|Elective|Palpitations and dizziness|Clinic Referral|Synthetic Public Plan|Discharged
+934096|537764|927542|2025-01-30 10:00:00|2025-01-30 22:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Private Plan|Discharged
+666300|139478|519209|03/04/05 08:00|N/A|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Self Pay|Admitted
+942139|49916|905042|2025-05-05 08:00:00|2025-05-30 11:00:00|Emergency|Chest discomfort requiring assessment|Ambulance|Synthetic Private Plan|Discharged
+960928|656537|57793|2025-08-23 10:00:00|2025-09-08 10:00:00|Emergency|Acute lower abdominal pain|Self Referral|Synthetic Private Plan|Discharged
+53691|37609|927542|2026-02-18 07:00:00|2026-02-23 08:00:00|Urgent|Palpitations and dizziness|Clinic Referral|Synthetic Public Plan|Discharged
+458261|140837|302939|2025-05-24 10:00:00|2025-05-30 15:00:00|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+287206|387645|94735|2025-09-10 09:00:00|2025-09-12 12:00:00|Emergency|Palpitations and dizziness|Clinic Referral|Synthetic Private Plan|Discharged
+961674|23604|778316|2025-12-11 09:00:00|2025-12-15 10:00:00|Urgent  |Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+534322|813144|94735|2025-07-15 09:00:00|2025-07-15 20:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+483099|103042|519209|2025-10-10 09:00:00|2025-10-30 13:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Self Pay|Discharged
+510149|235095|519209|2025-03-20 06:00:00|2025-04-08 11:00:00|Emergency|Fever, cough and breathlessness|Clinic Referral|Synthetic Public Plan|Discharged
+136326|505309|802867|2026-10-07 07:00:00|N/A|Emergency|Recurrent upper abdominal pain|Ambulance|Synthetic Self Pay|Admitted
+981129|159697|927657|2025-06-02 10:00:00|2025-06-06 15:00:00|Elective|Reduced urine output and fatigue|Clinic Referral|Synthetic Public Plan|Discharged
+672135|422045|927657|2025-01-18 06:00:00|2025-01-22 06:00:00|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+911006|508783|493485|2025-10-12 10:00:00|2025-10-15 10:00:00|Emergency|Fever and systemic illness|Ambulance|Synthetic Public Plan|Discharged
+263425|755815|672774|2025-05-22 07:00:00|2025-05-24 07:00:00|Urgent|Acute lower abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+221499|370418|738877|2026-03-27 08:00:00|2026-03-27 19:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Private Plan|Discharged
+309472|655630|672774|2025-09-28 06:00:00|2025-10-19 09:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Public Plan|Discharged
+828116|441251|991907|2026-04-16 06:00:00|2026-05-08 07:00:00|Emergency|Recurrent upper abdominal pain|Ambulance|Synthetic Self Pay|Discharged
+731967|218713|94735|2025-06-18 09:00:00|2025-07-07 10:00:00|Emergency|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+760987|58177|227477|2025-12-28 06:00:00|2026-01-20 09:00:00|Emergency|Fever and systemic illness|Ambulance|Synthetic Private Plan|Deceased
+986232|872588|905042|2026-10-20 06:00:00|N/A|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Public Plan|Admitted
+729167|49538|302939|2025-04-20 10:00:00|2025-04-27 10:00:00|Emergency|Recurrent upper abdominal pain|Self Referral|Synthetic Self Pay|Discharged
+103063|790632|514120|2026-01-14 06:00:00|2026-01-18 08:00:00|Elective|Chest discomfort requiring assessment|Clinic Referral|Synthetic Self Pay|Discharged
+666168|770645|802867|2025-05-26 09:00:00|2025-05-26 21:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Private Plan|Discharged
+629503|647551|738877|2025-06-09 07:00:00|2025-06-25 08:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+604511|705990|302939|2026-04-19 07:00:00|2026-05-10 11:00:00|Emergency|Fever, cough and breathlessness|Self Referral|Synthetic Public Plan|Discharged
+93960|642140|496137|2025-10-23 08:00:00|2025-11-13 08:00:00|Emergency|Acute lower abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+374664|526991|903036|2026-07-06 07:00:00|2026-07-08 11:00:00|Elective|Fever, cough and breathlessness|Clinic Referral|Synthetic Self Pay|Discharged
+779949|108132|489154|2026-04-12 08:00:00|2026-04-16 12:00:00|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+225999|531144|170896|2025-08-26 08:00:00|2025-08-29 09:00:00|Emergency|Acute lower abdominal pain|Self Referral|Synthetic Private Plan|Discharged
+519851|213056|903036|2026-10-07 09:00:00|N/A|Elective|Reduced urine output and fatigue|Clinic Referral|Synthetic Private Plan|Admitted
+516296|82743|96831|2025-04-01 10:00:00|2025-04-01 21:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Private Plan|Discharged
+261132|966103|496137|not-a-date|2026-03-13 06:00:00|Emergency|Acute lower abdominal pain|Self Referral|Synthetic Public Plan|Discharged
+817162|858742|227477|2026-01-16 06:00:00|2026-02-03 06:00:00|Emergency|Reduced urine output and fatigue|Clinic Referral|Synthetic Private Plan|Discharged
+690922|981215|927542|2026-06-18 09:00:00|2026-07-11 11:00:00|Emergency|Fever and systemic illness|Self Referral|Synthetic Public Plan|Discharged
+481390|945414|514120|2025-08-28 07:00:00|2025-08-30 12:00:00|Elective|Wheezing and breathlessness|Clinic Referral|Synthetic Private Plan|Discharged
+649646|575789|170896|2026-04-05 09:00:00|2026-04-07 12:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+387525|353743|302939|2026-03-12 10:00:00|2026-03-17 10:00:00|Emergency|Reduced urine output and fatigue|Self Referral|Synthetic Public Plan|Discharged
+328084|111005|936595|2025-10-26 06:00:00|2025-11-01 09:00:00|Urgent|Fever, cough and breathlessness|Clinic Referral|Synthetic Private Plan|Discharged
+47261|718060|905042|2026-04-03 07:00:00|2026-04-03 21:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Private Plan|Discharged
+873003|223318|496137|2026-10-19 11:00:00|N/A|Emergency|Acute lower abdominal pain|Self Referral|Synthetic Self Pay|Admitted
+91095|412178|903258|2025-03-01 07:00:00|2025-03-26 08:00:00|Emergency|Wheezing and breathlessness|Self Referral|Synthetic Public Plan|Discharged
+625390|404174|903258|2025-04-18 08:00:00|2025-05-07 13:00:00|Emergency|Fever and systemic illness|Self Referral|Synthetic Public Plan|Deceased
+194201|988014|802867|2025-06-01 07:00:00|2025-06-08 08:00:00|Elective|Wheezing and breathlessness|Clinic Referral|Synthetic Private Plan|Discharged
+61118|388307|937192|2025-12-09 10:00:00|2025-12-16 12:00:00|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+26479|240177|866778|2026-05-17 08:00:00|2026-05-22 12:00:00|Emergency|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+671049|882068|514120|2025-02-26 06:00:00|2025-03-02 11:00:00|Elective|Fever and systemic illness|Clinic Referral|Synthetic Public Plan|Discharged
+34958|27888|991907|2026-05-01 09:00:00|2026-05-01 23:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+279089|270297|903258|2026-03-14 10:00:00|2026-04-02 14:00:00|Emergency|Acute lower abdominal pain|Self Referral|Synthetic Private Plan|Discharged
+756812|791702|771240|2025-05-01 10:00:00|2025-05-21 10:00:00|eMERGENCY|Acute lower abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+678977|571881|866778|2026-10-11 12:00:00|N/A|Emergency|Reduced urine output and fatigue|Ambulance|Synthetic Public Plan|Admitted
+553933|672464|936595|2025-11-11 10:00:00|2025-11-14 11:00:00|Urgent|N/A|Clinic Referral|Synthetic Self Pay|Discharged
+929593|567304|514120|2025-06-28 06:00:00|2025-07-02 07:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+275550|301482|519209|2025-06-23 09:00:00|2025-06-30 13:00:00|Emergency|Wheezing and breathlessness|Ambulance|Synthetic Public Plan|Discharged
+836076|816618|802867|2025-09-10 09:00:00|2025-09-12 13:00:00|Urgent  |Fever and systemic illness|Clinic Referral|Synthetic Public Plan|Discharged
+299921|433571|905042|2026-06-02 06:00:00|2026-06-02 21:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Private Plan|Discharged
+697238|171094|905042|2026-07-02 09:00:00|2026-07-19 12:00:00|Emergency|Acute lower abdominal pain|Self Referral|Synthetic Private Plan|Discharged
+978383|828298|493485|2026-03-23 07:00:00|2026-04-16 08:00:00|Emergency  |Reduced urine output and fatigue|Ambulance|Synthetic Public Plan|Discharged
+613863|98433|771240|2026-04-25 06:00:00|2026-05-11 06:00:00|Emergency|Fever and systemic illness|Clinic Referral|Synthetic Private Plan|Discharged
+509576|213899|903036|2025-01-12 08:00:00|2025-01-16 11:00:00|Urgent|Fever, cough and breathlessness|Clinic Referral|Synthetic Public Plan|Discharged
+961767|327893|94735|2026-10-24T08:00:00-04:00|N/A|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Public Plan|Admitted
+660909|726825|889006|2026-03-26 10:00:00|2026-03-29 13:00:00|Emergency  |Wheezing and breathlessness|Self Referral|Synthetic Public Plan|Discharged
+699934|972800|771240|2025-01-27 06:00:00|2025-02-01 11:00:00|Urgent|Fever, cough and breathlessness|Clinic Referral|Synthetic Public Plan|Discharged
+64622|104728|905042|2026-01-07 07:00:00|2026-01-07 17:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Public Plan|Discharged
+127365|540281|889006|2025-02-05 07:00:00|2025-02-05 06:00:00|Emergency|Acute lower abdominal pain|Ambulance|Synthetic Public Plan|Discharged
+673878|549731|203597|2026-07-02 09:00:00|2026-07-21 13:00:00|Emergency|Fever and systemic illness|Clinic Referral|Synthetic Private Plan|Deceased
+935284|129756|514120|2025-04-24 09:00:00|2025-05-10 14:00:00|Emergency|Chest discomfort requiring assessment|Self Referral|Synthetic Private Plan|Discharged
+600133|533888|936595|2026-04-29 06:00:00|2026-05-05 09:00:00|Urgent|Reduced urine output and fatigue|Clinic Referral|Synthetic Public Plan|Discharged
+599693|908540|496137|2026-05-30 09:00:00|2026-06-02 10:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Public Plan|Discharged
+150574|665433|672774|2025-05-22 07:00:00|2025-05-24 11:00:00|Emergency|Fever and systemic illness|Ambulance|Synthetic Self Pay|Discharged
+855813|948298|927657|2026-10-12 08:00:00|N/A|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Admitted
+415590|408537|105715|2025-08-01 09:00:00|2025-08-01 21:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Self Pay|Discharged
+706683|156476|927542|2025-10-04 06:00:00|2025-10-20 07:00:00|Emergency|Acute lower abdominal pain|Self Referral|Synthetic Private Plan|Discharged
+42702|318842|937192|2025-10-25 06:00:00|2025-11-13 08:00:00|Emergency|Recurrent upper abdominal pain|Self Referral|Synthetic Private Plan|Discharged
+901325|885452|738877|2025-06-23T05:00:00-04:00|2025-07-18 12:00:00|Emergency|Reduced urine output and fatigue|Self Referral|Synthetic Public Plan|Discharged
+295065|197246|170896|2025-11-15 07:00:00|2025-11-18 08:00:00|Elective|Fever and systemic illness|Clinic Referral|Synthetic Private Plan|Discharged
+476101|279862|802867|2025-11-21 10:00:00|2025-11-28 12:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+914921|690742|489154|2026-02-14 07:00:00|2026-02-18 10:00:00|Emergency|Fever, cough and breathlessness|Self Referral|Synthetic Public Plan|Discharged
+340593|655620|489154|2026-04-10 07:00:00|2026-04-16 12:00:00|Elective|Reduced urine output and fatigue|Clinic Referral|Synthetic Public Plan|Discharged
+730134|296664|519209|2025-11-21 07:00:00|2025-11-21 21:00:00|Outpatient|Chest discomfort requiring assessment|Clinic Referral|Synthetic Private Plan|Discharged
+155756|220560|771240|2025-10-31 06:00:00|2025-11-25 10:00:00|Emergency|Wheezing and breathlessness|Clinic Referral|Synthetic Private Plan|Discharged
+267754|871118|227477|2026-05-22 08:00:00|2026-05-26 12:00:00|Urgent|Recurrent upper abdominal pain|Clinic Referral|Synthetic Private Plan|Discharged
+838923|952258|937192|2026-03-18 10:00:00|2026-03-23 11:00:00|Elective|Recurrent upper abdominal pain|Clinic Referral|Synthetic Self Pay|Discharged
+993955|30062|96831|2026-02-22 06:00:00|2026-03-13 11:00:00|Emergency|Chest discomfort requiring assessment|Self Referral|Synthetic Self Pay|Discharged
+194201|988014|802867|2025-06-01 07:00:00|2025-06-08 08:00:00|Elective|Wheezing and breathlessness|Clinic Referral|Synthetic Private Plan|Discharged

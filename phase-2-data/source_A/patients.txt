@@ -1,0 +1,404 @@
+patient_id|name|date_of_birth|gender|address|phone_number|emergency_contact|life_status|health_insurance_number
+433571|Emre Cedarford|1971-06-16|Male|463 Fictional Clover Road, Boston|SYN-A-71408753|Basil Ivybrook: SYN-A-20230464|Alive|SYN-A-433571
+193657|Elodie Rosebrook|1946-09-05|Female|44 Fictional Birch Avenue, Boston|SYN-A-60412555|Maia Cedarford: SYN-A-77902334|Alive|SYN-A-193657
+281442|Ava Baycrest|1953-10-17|Male|114 Fictional Laurel Lane, Mexico City|SYN-A-18026187|Opal Asterford: SYN-A-51544405|Alive|SYN-A-281442
+941807|Tara Brambleton|1997-10-11|Male|485 Fictional Dahlia Road, San Francisco|SYN-A-95669815|Arun Bloomwell: SYN-A-28752015|Alive|SYN-A-941807
+814237|Flora Frostfield|1960-12-03|Other|366 Fictional Linden Lane, Los Angeles|SYN-A-24590558|Ava Birchford: SYN-A-22606887|Alive|SYN-A-814237
+355648|Kian Flintvale|2001-09-23|Other|829 Fictional Meadow Road, Vancouver|SYN-A-59187701|Alice Clearbrook: SYN-A-64148803|Alive|SYN-A-355648
+620711|Isla Ivybrook|2006-07-09|Female|99 Fictional Moss Road, Chicago|SYN-A-36725721|Camille Larkspur: SYN-A-63701723|Alive|SYN-A-620711
+442081|Aster Brookhaven|1964-08-12|Male|750 Fictional Orchid Road, New York|N/A|Cedric Poppyfield: SYN-A-97697088|Alive|SYN-A-442081
+358908|Felix Oceanford|1956-01-18|Other|807 Fictional Wisteria Road, Los Angeles|SYN-A-91695383|Kiara Oceanford: SYN-A-77370429|Alive|SYN-A-358908
+44407|Cian Highgrove|1937-05-23|Male|605 Fictional Lavender Lane, Vancouver|SYN-A-32822262|Davi Stonehaven: SYN-A-47314040|Alive|SYN-A-44407
+828298|Darius Silverfern|1959-04-02|Female|820 Fictional Oak Way, Miami|SYN-A-34092671|Akira Pinehaven: SYN-A-80600004|Alive|SYN-A-828298
+158058|Clara Ivybrook|1991-06-15|Other|106 Fictional Linden Way, New York|SYN-A-49435268|Ezra Cedarford: SYN-A-63132826|Alive|SYN-A-158058
+694681|Emilia Westfern|1993-01-13|Male|999 Fictional Aster Avenue, New York|SYN-A-54537784|Elio Yewhaven: SYN-A-42394956|Alive|SYN-A-694681
+296664|Priya Fairgrove  |1984-03-02|Female|508 Fictional Hazel Way, Toronto|SYN-A-23162140|Nadia Meadowbrook: SYN-A-83449056|Alive|SYN-A-296664
+190794|Ezra Dawnbridge|2005-09-23|Female|449 Fictional Cedar Lane, Boston|SYN-A-44883332|Ravi Larkspur: SYN-A-92396415|Alive|SYN-A-190794
+988380|Saira Windmere|2006-09-13|Male|280 Fictional Mimosa Road, Montreal|SYN-A-91561694|Basil Hazelbrook: SYN-A-99003055|Alive|SYN-A-988380
+656537|Akira Cedarford|1946-05-23|Male|372 Fictional Cypress Road, New York|SYN-A-53382635|Asha Brightmere: SYN-A-80277276|Alive|SYN-A-656537
+920580|Cian Timberford|1996-06-16|Other|268 Fictional Meadow Way, Toronto|SYN-A-96250730|Cian Autumnvale: SYN-A-27758547|Alive|SYN-A-920580
+790632|Elodie Glenhaven|1935-11-23|Female|982 Fictional Maple Way, Boston|SYN-A-60246024|Lucia Glenhaven: SYN-A-79484792|Alive|SYN-A-790632
+95931|Yusuf Windmere|03/04/05|Female|812 Fictional Foxglove Lane, Los Angeles|SYN-A-41654338|Alba Bloomwell: SYN-A-38888306|Alive|SYN-A-95931
+391453|Mira Timberford|1949-11-16|Male|926 Fictional Mimosa Road, Toronto|SYN-A-61202192|Sami Thornbrook: SYN-A-39290420|Alive|SYN-A-391453
+360177|Remy Larkspur|1947-04-25|Female|430 Fictional Clover Avenue, Mexico City|SYN-A-27356409|Ada Emberford: SYN-A-95801594|Alive|SYN-A-360177
+492939|Jonas Meadowbrook|not-a-date|Other|577 Fictional Marigold Lane, New York|SYN-A-10951481|Aster Winterbrook: SYN-A-65910968|Alive|SYN-A-492939
+315879|Astrid Hazelbrook|1945-02-28|Female|120 Fictional Rowan Lane, San Francisco|SYN-A-66557519|Alice Ivybrook: SYN-A-93187504|Alive|SYN-A-315879
+801229|Theo Brookhaven|1937-02-09|Female|634 Fictional Clover Way, San Francisco|SYN-A-67991457|Cassian Asterford: SYN-A-88003208|Alive|SYN-A-801229
+585798|Aria Windmere|2000-04-25|Male|396 Fictional Maple Way, Chicago|SYN-A-25044908|Hana Hillcrest: SYN-A-97354230|Alive|SYN-A-585798
+668759|Hana Brightmere|1946-11-09|Female|265 Fictional Heather Avenue, Vancouver|SYN-A-50483322|Elodie Alderbrook: SYN-A-50933404|Alive|SYN-A-668759
+902094|Isaac Bloomwell|1993-07-22|Other|533 Fictional Clover Lane, San Francisco|SYN-A-97717909|Felix Emberford: SYN-A-87261176|Alive|SYN-A-902094
+343134|Petra Cedarbrook|2005-05-02|Male|967 Fictional Olive Road, Chicago|SYN-A-69551666|Bruno Hazelbrook: SYN-A-91190243|Alive|SYN-A-343134
+50312|N/A|2005-12-22|Other|260 Fictional Birch Road, Boston|SYN-A-62500966|Petra Brightmere: SYN-A-86354301|Alive|SYN-A-50312
+499360|Basil Lindenbrook|1968-10-09|Male|221 Fictional Orchid Road, Boston|SYN-A-75719806|Gaia Brambleton: SYN-A-96411207|Alive|SYN-A-499360
+93889|Jonas Emberford|1990-09-08|Male|536 Fictional Poppy Way, Montreal|SYN-A-69144204|Zeno Pinehaven: SYN-A-52453413|Alive|SYN-A-93889
+490619|Yusuf Ravenbrook|1993-04-13|Female|402 Fictional Sage Way, Montreal|SYN-A-40503374|Felix Skyhaven: SYN-A-94681456|Alive|SYN-A-490619
+273555|Jade Moonbrook|1942-03-12|Other|2 Fictional Rose Lane, Miami|SYN-A-42038297|Jade Cloverfield: SYN-A-13459885|Alive|SYN-A-273555
+159697|Ravi Laurelford|1997-12-21|Other|546 Fictional Poppy Avenue, San Francisco|SYN-A-87335513|Mira Seabrook: SYN-A-76401876|Alive|SYN-A-159697
+726825|Basil Laurelford|1970-05-12|Other|88 Fictional Yarrow Lane, San Francisco|SYN-A-69903298|Flora Cloverfield: SYN-A-44459206|Alive|SYN-A-726825
+572144|Noor Riverstone|1978-07-05|Female|618 Fictional Pine Road, Toronto|SYN-A-42886123|Lara Baycrest: SYN-A-78768437|Alive|SYN-A-572144
+616183|Orion Primrose|1997-08-11|Other|974 Fictional Cypress Way, Vancouver|SYN-A-39526711|Yusuf Mossfield: SYN-A-34530115|Alive|SYN-A-616183
+810690|Xavier Juniperfield|1998-12-05|Other|839 Fictional Reed Way, Boston|N/A|Theo Dewberry: SYN-A-37799665|Alive|SYN-A-810690
+988014|Beatrice Flintvale|1975-07-25|Other|110 Fictional Hazel Avenue, Vancouver|N/A|Nabil Springford: SYN-A-28857516|Alive|SYN-A-988014
+773327|Mateo O'Fern|1957-04-10|Other|848 Fictional Wisteria Avenue, Chicago|SYN-A-49989612|Karim Hazelbrook: SYN-A-58223658|Alive|SYN-A-773327
+265287|Tariq Mossfield|1994-10-15|Other|918 Fictional Dahlia Lane, Mexico City|SYN-A-76396711|Farah Snowbrook: SYN-A-88663504|Alive|SYN-A-265287
+517307|Briar Brookhaven|1997-02-24|Other|106 Fictional Laurel Avenue, Los Angeles|SYN-A-88933618|Soraya Flintvale: SYN-A-67276119|Alive|SYN-A-517307
+653151|Soren Hillcrest|1993-06-10|Female|764 Fictional Heather Avenue, Vancouver|SYN-A-44271265|Kaito Hollowmere: SYN-A-67098181|Alive|SYN-A-653151
+537002|Maeve Thistledown|1936-10-07|Other|931 Fictional Poppy Lane, New York|SYN-A-31595365|Stefan Ashgrove: SYN-A-55074310|Alive|SYN-A-537002
+74667|Asher Thistledown|1960-01-22|Other|376 Fictional Willow Avenue, Mexico City|SYN-A-15757227|Kiara Flintvale: SYN-A-52505687|Alive|SYN-A-74667
+871643|Ada Birchford|1973-11-29|Male|802 Fictional Peony Road, Chicago|SYN-A-14236049|Mateo Springford: SYN-A-96251013|Alive|SYN-A-871643
+455613|Ayla Cloverfield|1963-12-30|Female|721 Fictional Peony Avenue, Mexico City|SYN-A-60652015|Viola Windmere: SYN-A-20382087|Alive|SYN-A-455613
+567304|Junia Alderbrook|2005-12-08|Male|64 Fictional Willow Way, San Francisco|SYN-A-31601149|Maia Brookstone: SYN-A-12208676|Alive|SYN-A-567304
+570919|Imran Snowbrook|1937-05-16|Male|837 Fictional Reed Way, Mexico City|SYN-A-98704958|Daphne Skyhaven: SYN-A-74474156|Alive|SYN-A-570919
+436172|N/A|1996-09-20|Female|697 Fictional Iris Way, Mexico City|SYN-A-78446193|Eamon Cedarford: SYN-A-11558199|Alive|SYN-A-436172
+441251|Isla Autumnvale|1956-10-19|Female|544 Fictional Cypress Lane, Toronto|SYN-A-18016229|Jonas Willowford: SYN-A-20902210|Alive|SYN-A-441251
+198923|Milo Glenhaven|1949-03-09|Female|401 Fictional Iris Lane, New York|SYN-A-19043414|Marco Pinehaven: SYN-A-57863724|Deceased|SYN-A-198923
+845428|Remy Northfern|1977-01-29|Other|627 Fictional Violet Way, New York|SYN-A-84528668|Isla Seabrook: SYN-A-73742503|Alive|SYN-A-845428
+782652|Luca Westfern|1953-03-28|Male|412 Fictional Foxglove Way, Vancouver|SYN-A-88609681|Zane Eastmere: SYN-A-96201601|Alive|SYN-A-782652
+370418|Milan Northfern|1950-07-19|Female|946 Fictional Primrose Road, Miami|SYN-A-94714273|Maia Amberfield: SYN-A-20528182|Alive|SYN-A-370418
+549731|Lila Lakesworth|1952-10-26|Male|696 Fictional Iris Road, Montreal|SYN-A-78139067|Ayla Windmere: SYN-A-63822710|Deceased|SYN-A-549731
+346772|Freya Driftwood|1990-06-13|Male|748 Fictional Wisteria Avenue, San Francisco|SYN-A-53878303|Darius Snowbrook: SYN-A-10553911|Unexpected|SYN-A-346772
+953726|Cyrus Amberfield|1999-01-02|Male|5 Fictional Iris Road, Miami|SYN-A-92819219|Milo Dalesworth: SYN-A-30894564|Alive|SYN-A-953726
+279862|Yara Goldfern|1989-04-10|Female|571 Fictional Primrose Way, Los Angeles|SYN-A-68117181|Zoya Poppyfield: SYN-A-22539691|Alive|SYN-A-279862
+965532|Ava O'Fern|1986-09-29|Male|22 Fictional Bramble Avenue, Boston|SYN-A-63734393|Camille Mapleford: SYN-A-72251966|Alive|SYN-A-965532
+220873|Isaac Westfern|1946-12-24|Other|133 Fictional Cedar Avenue, San Francisco|SYN-A-17117187|Farah Suncrest: SYN-A-81207373|Alive|SYN-A-220873
+179370|Bruno Alderbrook|1998-03-28|Female|382 Fictional Marigold Road, Boston|SYN-A-26600348|Rhea Coralhaven: SYN-A-72372712|Alive|SYN-A-179370
+255477|Zeno Moonbrook|1980-06-13|Other|127 Fictional Dahlia Road, Boston|SYN-A-57786451|Helena Thistledown: SYN-A-33524619|Alive|SYN-A-255477
+81912|Florian Eastmere|1947-09-22|Female|725 Fictional Pine Road, Los Angeles|SYN-A-90139193|Imran Dewberry: SYN-A-30258798|Alive|SYN-A-81912
+737617|Alma Driftwood|1982-09-21|Male|644 Fictional Hazel Avenue, New York|SYN-A-32450628|Enzo Summerfield: SYN-A-71810990|Alive|SYN-A-737617
+469052|Yasmin Emberford|1949-07-27|Female|937 Fictional Iris Avenue, San Francisco|SYN-A-35199659|Milo Starbrook: SYN-A-55868739|Alive|SYN-A-469052
+566484|Soren Sagefield|1946-01-02|Other|815 Fictional Lilac Avenue, Chicago|SYN-A-71156863|Victor Fieldstone: SYN-A-15196943|Alive|SYN-A-566484
+643290|Xavier Ridgefield|1977-02-20|Female|44 Fictional Mimosa Avenue, Miami|SYN-A-65224265|Dalia Glenhaven: SYN-A-66844776|Alive|SYN-A-643290
+353743|Davi Marigold|1971-12-07|Male|133 Fictional Moss Lane, Los Angeles|SYN-A-39313034|Maeve Cloudmere: SYN-A-22092587|Alive|SYN-A-353743
+630898|Orla Springford|1970-07-20|Female|242 Fictional Aster Way, San Francisco|SYN-A-26677749|Kian Poppyfield: SYN-A-85756205|Alive|SYN-A-630898
+539685|Helena Dewberry|1936-02-19|Other|82 Fictional Foxglove Road, Montreal|SYN-A-41896755|Helena Redfern: SYN-A-52594351|Alive|SYN-A-539685
+470692|Helena Ivybrook|1950-12-18|Male|90 Fictional Hazel Road, Chicago|SYN-A-19382356|Emilia Hollowmere: SYN-A-67434256|Alive|SYN-A-470692
+705990|Soren Greenbrook|1960-08-17|Other|934 Fictional Meadow Road, Vancouver|SYN-A-22423024|Felix Wrenfield: SYN-A-81355800|Alive|SYN-A-705990
+458254|Caleb Glenhaven|1959-08-23|Other|717 Fictional Rose Road, Miami|SYN-A-64338606|Nabil Seabrook: SYN-A-54641456|Alive|SYN-A-458254
+937560|Orla Goldfern|1952-02-28|Female|748 Fictional Wisteria Road, New York|SYN-A-25217201|Naomi Quartzbrook: SYN-A-10290501|Alive|SYN-A-937560
+82743|Sofia Willowford  |1977-09-27|Other|398 Fictional Rowan Road, Los Angeles|SYN-A-92423790|Alba Riverstone: SYN-A-83371998|Alive|SYN-A-82743
+832700|Sofia Wheatfield|1963-10-14|Other|914 Fictional Rowan Way, San Francisco|SYN-A-70196459|Emilia Olivebrook: SYN-A-56302467|Alive|SYN-A-832700
+197246|Emre Asterford|1990-04-10|Male|51 Fictional Lilac Avenue, New York|SYN-A-28992116|Mateo Baycrest: SYN-A-76642565|Alive|SYN-A-197246
+682290|Celia Seabrook|1954-02-27|Male|289 Fictional Spruce Avenue, Miami|SYN-A-79592144|Sana Primrose: SYN-A-37722584|Alive|SYN-A-682290
+251572|Bruno Birchford|1944-03-11|Female|313 Fictional Bramble Avenue, Mexico City|SYN-A-84131867|Isaac Autumnvale: SYN-A-64266913|Alive|SYN-A-251572
+698066|Eamon Ravenbrook|1965-05-22|Male|826 Fictional Iris Avenue, Mexico City|SYN-A-43720397|Naya Rainford: SYN-A-38160026|Alive|SYN-A-698066
+185261|Elias Heatherford|1979-11-20|Other|725 Fictional Sage Avenue, Montreal|SYN-A-76645686|Ava Coppergrove: SYN-A-34552975|Alive|SYN-A-185261
+872588|Arun Oceanford|1936-02-15|Other|593 Fictional Laurel Way, Miami|SYN-A-34138811|Dalia Greenbrook: SYN-A-43921246|Alive|SYN-A-872588
+575789|Ayla Brookstone|03/04/05|Male|769 Fictional Primrose Road, Toronto|SYN-A-49574000|Elodie Foxmere: SYN-A-53384648|Alive|SYN-A-575789
+171094|Uma Cloverfield|1972-10-16|Female|12 Fictional Peony Avenue, Boston|SYN-A-75724112|Karim Cedarbrook: SYN-A-25271022|Alive|SYN-A-171094
+798617|Adrian Whitebrook|1988-12-19|Male|68 Fictional Rowan Way, Toronto|SYN-A-19651225|Micah Ashgrove: SYN-A-19889888|Alive|SYN-A-798617
+632978|Sana Bloomwell|1979-09-27|Female|844 Fictional Thistle Avenue, Boston|SYN-A-43096927|Iris Valecrest: SYN-A-71740346|Alive|SYN-A-632978
+647277|Jasper Seabrook|1963-10-13|Female|382 Fictional Lilac Way, Los Angeles|SYN-A-76279723|Freya Snowbrook: SYN-A-60123448|Alive|SYN-A-647277
+278258|Wesley Hazelbrook|1935-11-25|Male|8 Fictional Iris Avenue, New York|SYN-A-81718911|Lina Sagefield: SYN-A-75808097|Alive|SYN-A-278258
+257469|Rafael Pinehaven|1943-07-16|Male|456 Fictional Clover Way, Chicago|SYN-A-30003651|Asha Coppergrove: SYN-A-59696088|Alive|SYN-A-257469
+424147|Audrey Suncrest|1972-05-19|Male|17 Fictional Heather Avenue, Miami|SYN-A-38515454|Cassian Northfern: SYN-A-87726644|Alive|SYN-A-424147
+342476|Tara Mossfield|2005-03-17|Male|236 Fictional Lavender Lane, Montreal|SYN-A-82202823|Nia Mistvale: SYN-A-31837068|Alive|SYN-A-342476
+474304|Nadia Autumnvale|1973-09-14|Male|487 Fictional Iris Lane, Boston|SYN-A-11949736|Ansel Greenbrook: SYN-A-74275998|Alive|SYN-A-474304
+336748|Rhea Redfern|1946-02-22|Female|852 Fictional Iris Way, Miami|SYN-A-87370136|Helena Meadowbrook: SYN-A-95782980|Alive|SYN-A-336748
+821750|Davi Fieldstone|1950-12-23|Male|722 Fictional Marigold Road, New York|SYN-A-15915778|Amara Foxmere: SYN-A-34333402|Alive|SYN-A-821750
+795743|Omar Laurelford|1993-12-15|Female|377 Fictional Willow Lane, San Francisco|SYN-A-35833783|Omar Lakesworth: SYN-A-29885656|Deceased|SYN-A-795743
+111005|Bianca Glenhaven|1971-03-31|Female|84 Fictional Moss Avenue, Montreal|SYN-A-60892867|Soren Laurelford: SYN-A-24236569|Alive|SYN-A-111005
+82403|Malik Winterbrook|1935-06-08|Other|374 Fictional Sage Road, Miami|SYN-A-20974391|Gaia Eastmere: SYN-A-74371056|Alive|SYN-A-82403
+690742|Faye Winterbrook|1951-11-18|Female|928 Fictional Elm Road, Chicago|SYN-A-74402965|Ada Silverfern: SYN-A-45775564|Alive|SYN-A-690742
+230839|Anika Ashbourne|1961-01-01|Other|295 Fictional Pine Way, Vancouver|SYN-A-79014509|Emre Cedarbrook: SYN-A-42223592|Alive|SYN-A-230839
+981215|Flora Seabrook|1996-05-26|Male|909 Fictional Birch Way, San Francisco|SYN-A-95381105|Emil Brightmere: SYN-A-97102496|Alive|SYN-A-981215
+844300|Opal Goldfern|1962-11-13|Male|372 Fictional Elm Lane, Los Angeles|SYN-A-36310919|Daphne Hillcrest: SYN-A-79177684|Alive|SYN-A-844300
+61929|Naomi Yewhaven|1948-05-10|Male|306 Fictional Heather Road, New York|SYN-A-26658494|Xavier Seabrook: SYN-A-63979732|Alive|SYN-A-61929
+240177|Freya O'Fern|1941-02-01|Female|990 Fictional Primrose Lane, Vancouver|SYN-A-41943789|Farah Juniperfield: SYN-A-76896037|Alive|SYN-A-240177
+966103|Dalia Bellhaven|1990-08-10|Female|704 Fictional Hazel Way, Miami|SYN-A-74207006|Cedric Coralhaven: SYN-A-83520716|Alive|SYN-A-966103
+907557|Nia Juniperfield|1970-12-18|Male|342 Fictional Fern Way, New York|SYN-A-61290879|Noor Skyhaven: SYN-A-83930068|Alive|SYN-A-907557
+220815|Zane Bluefern|1943-09-14|Male|176 Fictional Primrose Lane, Miami|SYN-A-93683154|Elio Starbrook: SYN-A-42651653|Alive|SYN-A-220815
+855659|Priya Cedarbrook|1949-05-07|Male|451 Fictional Lilac Road, Chicago|SYN-A-16939653|Noor Brookstone: SYN-A-47350102|Alive|SYN-A-855659
+184977|Kaito Fairgrove|1960-07-05|Female|105 Fictional Moss Road, New York|SYN-A-43029381|Celia Northfern: SYN-A-47447986|Alive|SYN-A-184977
+460085|Beatrice Silverfern|1956-08-13|Male|954 Fictional Birch Avenue, Chicago|SYN-A-71139427|Mira Glenhaven: SYN-A-84977541|Alive|SYN-A-460085
+644896|Lina Fairgrove|1940-06-27|Other|316 Fictional Wisteria Avenue, Toronto|SYN-A-79757009|Finn Hazelbrook: SYN-A-85241499|Alive|SYN-A-644896
+537764|Elias Orchardvale|1953-08-31|Other|493 Fictional Orchid Lane, San Francisco|SYN-A-32486902|Aria Bluefern: SYN-A-98662507|Alive|SYN-A-537764
+346431|Rowan Northfern|1944-03-02|Other|638 Fictional Fern Avenue, Toronto|SYN-A-70698881|Bianca Brookhaven: SYN-A-13997963|Alive|SYN-A-346431
+484894|Petra Fieldstone|1944-04-25|Male|986 Fictional Lavender Road, Mexico City|SYN-A-72626929|Zoya Willowford: SYN-A-28587706|Alive|SYN-A-484894
+82735|Elias Moonbrook|2002-09-30|Male|671 Fictional Laurel Road, Chicago|SYN-A-76043435|Lena Brightmere: SYN-A-41524635|Alive|SYN-A-82735
+98433|Lucia Bluefern|1997-12-04|Other|713 Fictional Cypress Lane, Vancouver|SYN-A-59432185|Sami Larkspur: SYN-A-26492043|Alive|SYN-A-98433
+765300|Audrey Cedarford|1939-04-05|Male|574 Fictional Willow Way, Vancouver|SYN-A-64141150|Zeno Clearbrook: SYN-A-40639191|Alive|SYN-A-765300
+718060|Davi Greyhaven|1957-07-01|Other|429 Fictional Lilac Avenue, Toronto|SYN-A-26748906|Lara Thornbrook: SYN-A-56475167|Alive|SYN-A-718060
+30062|Asha Driftwood|1942-01-22|Female|60 Fictional Rowan Way, Vancouver|SYN-A-93070887|Adrian Dewberry: SYN-A-55836278|Alive|SYN-A-30062
+865717|Elodie Ravenbrook|1937-08-14|Other|135 Fictional Rose Avenue, Los Angeles|SYN-A-49118724|Stefan Ridgefield: SYN-A-51600041|Alive|SYN-A-865717
+722859|Imran Hillcrest|1963-04-24|Male|107 Fictional Willow Avenue, Boston|SYN-A-83733938|Alba Rainford: SYN-A-86316537|Alive|SYN-A-722859
+642140|Hana Willowford|1948-06-18|Other|239 Fictional Coral Lane, San Francisco|SYN-A-98263067|Benji Snowbrook: SYN-A-13735613|Alive|SYN-A-642140
+674180|Maia Ashgrove|1959-12-06|Other|880 Fictional Spruce Road, Los Angeles|SYN-A-49029897|Rohan Elmbridge: SYN-A-27721449|Alive|SYN-A-674180
+295921|Enzo Ivybrook|1983-07-30|Male|669 Fictional Spruce Avenue, Chicago|SYN-A-46333045|Zane Hazelbrook: SYN-A-29391511|Alive|SYN-A-295921
+47397|Julian Honeywell|2001-01-17|Other|274 Fictional Bramble Avenue, San Francisco|SYN-A-75229877|Nia Goldfern: SYN-A-58087780|Alive|SYN-A-47397
+952258|Thea Thornbrook|1966-05-07|Other|598 Fictional Sage Avenue, Vancouver|SYN-A-42225819|Sami Riverstone: SYN-A-57194074|Alive|SYN-A-952258
+602941|Hazel Oceanford|1968-06-24|Male|323 Fictional Lilac Way, Montreal|SYN-A-64603120|Akira Cloverfield: SYN-A-90133924|Alive|SYN-A-602941
+508783|Mara Thornbrook|2005-04-27|Other|166 Fictional Dahlia Way, Los Angeles|SYN-A-72846491|Victor Asterford: SYN-A-11908603|aLIVE|SYN-A-508783
+585085|Tariq Dalesworth|1974-01-05|Female|914 Fictional Iris Way, Mexico City|SYN-A-21116110|Caleb Wrenfield: SYN-A-97647340|Alive|SYN-A-585085
+223318|Nadia Clearbrook|1987-07-16|Female|841 Fictional Hazel Way, New York|SYN-A-32393118|Saira Southmere: SYN-A-27796860|Alive|SYN-A-223318
+370829|Alma Summerfield|1975-11-28|Male|812 Fictional Rose Lane, Chicago|SYN-A-92767803|Marco Fernbrook: SYN-A-77130805|Alive|SYN-A-370829
+405174|Orla Zephyrbrook|1971-10-03|Other|876 Fictional Peony Lane, Miami|SYN-A-22681926|Mara Valecrest: SYN-A-82069930|Alive|SYN-A-405174
+435847|Astrid Hillcrest|1957-10-24|Male|946 Fictional Lilac Avenue, Mexico City|SYN-A-18480446|Kiara Birchford: SYN-A-51911760|Alive|SYN-A-435847
+442808|Viola Southmere|1984-11-11|Female|129 Fictional Thistle Avenue, San Francisco|SYN-A-52594956|Zeno Silverfern: SYN-A-34563900|Alive|SYN-A-442808
+535342|Stefan Greyhaven|1999-12-12|Other|966 Fictional Yarrow Lane, Mexico City|SYN-A-14847343|Dalia Hazelbrook: SYN-A-96422727|Alive|SYN-A-535342
+398993|Astrid Oakbridge|1959-06-14|Other|693 Fictional Marigold Lane, Los Angeles|SYN-A-12300237|Jonas Eastmere: SYN-A-65189599|Alive|SYN-A-398993
+994531|Clara Lakesworth|1964-03-14|Male|102 Fictional Oak Lane, New York|SYN-A-55915339|Tariq Orchardvale: SYN-A-70349026|Alive|SYN-A-994531
+526991|Imran Skyhaven|1994-04-30|Other|682 Fictional Heather Way, San Francisco|SYN-A-20081850|Noor Sagefield: SYN-A-43422455|Alive|SYN-A-526991
+757470|Maeve Fieldstone|1989-09-19|Male|21 Fictional Elm Way, Mexico City|SYN-A-13603750|Viola Highgrove: SYN-A-37594494|Alive|SYN-A-757470
+573409|Soren Cedarford|1955-04-24|Other|88 Fictional Bramble Lane, Chicago|SYN-A-65933195|Tobias Reedhaven: SYN-A-23788947|Alive|SYN-A-573409
+871118|Mateo Mapleford|1948-12-08|Other|151 Fictional Reed Avenue, Mexico City|SYN-A-72010562|Elio Windmere: SYN-A-20048237|Unexpected|SYN-A-871118
+549165|Soren Rowanford|1955-08-21|Male|714 Fictional Coral Avenue, Montreal|SYN-A-56864989|Beatrice Rainford: SYN-A-67703374|Alive|SYN-A-549165
+480208|Beatrice Oceanford|1990-05-06|Other|470 Fictional Spruce Road, Toronto|SYN-A-25772456|Zeno Ridgefield: SYN-A-90090341|Alive|SYN-A-480208
+271722|Gaia Hazelbrook|not-a-date|Male|835 Fictional Magnolia Lane, San Francisco|SYN-A-45930208|Briar Poppyfield: SYN-A-19884886|Alive|SYN-A-271722
+49538|Naya Pinehaven|1945-08-06|Other|782 Fictional Pine Way, Miami|SYN-A-65693054|Akira Mossfield: SYN-A-91153351|Alive|SYN-A-49538
+645426|Lena Northfern|1980-07-19|Other|373 Fictional Juniper Way, Boston|SYN-A-19073221|Milo Suncrest: SYN-A-68384362|Alive|SYN-A-645426
+333819|Cian Flintvale|1994-02-28|Male|267 Fictional Rowan Way, Mexico City|SYN-A-83696674|Gabriel Cedarbrook: SYN-A-67845714|Alive|SYN-A-333819
+915680|Lena Brightmere|1996-07-07|Male|555 Fictional Cedar Way, Miami|SYN-A-33884460|Rosa Hillcrest: SYN-A-57915237|Alive|SYN-A-915680
+20259|Ayla Brambleton|1953-12-03|Female|400 Fictional Orchid Road, Mexico City|SYN-A-78607096|Farah Sagefield: SYN-A-90482838|Alive|SYN-A-20259
+764777|Nora Suncrest|1946-05-20|Other|176 Fictional Bramble Road, Vancouver|SYN-A-23191364|Theo Reedhaven: SYN-A-99784458|Alive|SYN-A-764777
+857471|Rafael Greenbrook|1991-04-09|Other|836 Fictional Aster Way, Miami|N/A|Nico Foxmere: SYN-A-31592717|Alive|SYN-A-857471
+533888|Darius Pinehaven|1947-08-22|Other|319 Fictional Lavender Avenue, Mexico City|SYN-A-51784651|Hana Wildfern: SYN-A-62197383|aLIVE|SYN-A-533888
+431788|Davi Zephyrbrook|1951-01-04|Male|815 Fictional Birch Way, New York|SYN-A-93664911|Yasmin Northfern: SYN-A-61915213|Alive|SYN-A-431788
+816618|Nabil Marigold  |1955-07-25|Other|814 Fictional Moss Way, Toronto|SYN-A-20800179|Zoya Heatherford: SYN-A-34320942|Alive|SYN-A-816618
+922769|Dahlia Elmbridge|1936-11-16|Other|943 Fictional Reed Road, Chicago|SYN-A-97553819|Flora Riverstone: SYN-A-55093382|Alive|SYN-A-922769
+719773|Orla Honeywell|1978-03-25|Female|970 Fictional Primrose Avenue, Boston|SYN-A-43785179|Zeno Quartzbrook: SYN-A-18918091|Alive|SYN-A-719773
+129756|Junia Rosebrook|1941-10-23|Male|550 Fictional Bramble Avenue, New York|SYN-A-56560991|Dahlia Pinehaven: SYN-A-30905813|Alive|SYN-A-129756
+715521|Idris Emberford|1982-12-18|Male|315 Fictional Marigold Avenue, Chicago|SYN-A-46194804|Enzo Dawnbridge: SYN-A-76331504|Alive|SYN-A-715521
+506643|Oscar Oceanford|1977-05-03|Female|398 Fictional Iris Avenue, New York|SYN-A-94756433|Quinn Starbrook: SYN-A-84157515|Alive|SYN-A-506643
+885452|Thea Whitebrook|1995-04-05|Male|824 Fictional Lilac Lane, San Francisco|SYN-A-20000430|Selma Clearbrook: SYN-A-54782948|Alive|SYN-A-885452
+76283|Audrey Bellhaven|1975-05-01|Male|578 Fictional Coral Lane, Toronto|SYN-A-72722940|Amara Quartzbrook: SYN-A-92770492|Alive|SYN-A-76283
+823822|Asher Greyhaven|1935-08-19|Other|566 Fictional Juniper Lane, San Francisco|SYN-A-42450960|Lucia Rainford: SYN-A-64209496|Alive|SYN-A-823822
+791702|Mira Brookhaven|1937-06-30|Female|793 Fictional Yarrow Way, Miami|SYN-A-29863700|Saira Whitebrook: SYN-A-21653892|Alive|SYN-A-791702
+700733|Clara Dalesworth|1956-03-31|Female|668 Fictional Linden Avenue, Chicago|SYN-A-12559441|Orla Yewhaven: SYN-A-54503602|Alive|SYN-A-700733
+670100|Yasmin Stonehaven|1945-02-09|Male|959 Fictional Lilac Way, Boston|SYN-A-26096049|Sana Glenhaven: SYN-A-31531876|Alive|SYN-A-670100
+496555|Quinn O'Fern|1979-08-07|Female|708 Fictional Sage Way, San Francisco|SYN-A-54054493|Priya Redfern: SYN-A-15407999|Alive|SYN-A-496555
+597712|Elias Meadowbrook|2004-02-25|Other|304 Fictional Maple Road, Toronto|SYN-A-12656827|Aster Fieldstone: SYN-A-56084684|Alive|SYN-A-597712
+155485|Oscar Rosebrook|2004-01-27|Male|732 Fictional Coral Lane, Montreal|SYN-A-33929684|Nolan Silverfern: SYN-A-54596359|Alive|SYN-A-155485
+972800|Mira Hollowmere|1954-02-03|Female|229 Fictional Laurel Avenue, Mexico City|SYN-A-44118689|Farah Poppyfield: SYN-A-94512882|Alive|SYN-A-972800
+104983|Kian Dawnbridge|1971-11-12|Other|981 Fictional Yarrow Lane, Montreal|SYN-A-91903038|Amir Mossfield: SYN-A-26379227|Alive|SYN-A-104983
+408537|Milo Asterford|1981-07-19|Female|615 Fictional Pine Way, Montreal|SYN-A-36373813|Cassian Clearbrook: SYN-A-25298363|Alive|SYN-A-408537
+685138|Milo Timberford|2004-06-21|Male|445 Fictional Foxglove Road, Chicago|SYN-A-34181070|Bruno Rainford: SYN-A-63075010|Alive|SYN-A-685138
+779813|Farah Rowanford|1961-03-13|Other|14 Fictional Fern Avenue, New York|SYN-A-65409838|Orion Redfern: SYN-A-10771042|Alive|SYN-A-779813
+575375|Lyra Meadowbrook|1936-05-22|Male|509 Fictional Clover Avenue, Toronto|SYN-A-90021089|Soraya Cloudmere: SYN-A-64934898|Alive|SYN-A-575375
+405378|Mateo Coppergrove|1994-12-23|Male|895 Fictional Primrose Lane, Vancouver|SYN-A-62096625|Elio Stonehaven: SYN-A-34046735|Alive|SYN-A-405378
+982324|Naomi Wildfern|1972-10-29|Female|866 Fictional Mimosa Way, Toronto|N/A|Jade Summerfield: SYN-A-83165610|Alive|SYN-A-982324
+108132|Darius Autumnvale|2005-07-31|Other|287 Fictional Laurel Way, Boston|SYN-A-59017663|Nabil Summerfield: SYN-A-17160219|Alive|SYN-A-108132
+153327|Elena Elmbridge|1951-11-22|Other|722 Fictional Dahlia Lane, Vancouver|SYN-A-60517090|Nico Cedarbrook: SYN-A-62707704|Alive|SYN-A-153327
+270297|Arun O'Fern|2006-09-21|Female|587 Fictional Birch Road, Miami|SYN-A-29002561|Briar Redfern: SYN-A-59662561|Alive|SYN-A-270297
+685698|Saira Rainford|1987-07-30|Other|709 Fictional Meadow Way, Chicago|SYN-A-66666060|Elio Redfern: SYN-A-63519511|Alive|SYN-A-685698
+330236|Mira Briarfield|1956-10-23|Other|145 Fictional Moss Road, Vancouver|SYN-A-83355843|Amara Thistledown: SYN-A-38494997|Alive|SYN-A-330236
+505309|Aria Larkhaven|1950-10-10|Male|113 Fictional Mimosa Avenue, Miami|SYN-A-81518063|Imran Timberford: SYN-A-96737628|Alive|SYN-A-505309
+756222|Rhea Cedarbrook|1935-05-01|Other|951 Fictional Moss Lane, Vancouver|SYN-A-52890904|Julian Highgrove: SYN-A-14442484|Alive|SYN-A-756222
+871484|Selma Cedarbrook|1985-02-04|Other|789 Fictional Olive Avenue, Chicago|SYN-A-76414361|Emilia Greenbrook: SYN-A-11577801|Alive|SYN-A-871484
+910243|Julian Cloudmere|1958-01-22|Male|673 Fictional Dahlia Road, Boston|SYN-A-82399134|Enzo Cherryvale: SYN-A-68828154|Deceased|SYN-A-910243
+578242|Nia Starbrook|1941-07-14|Other|561 Fictional Wisteria Lane, New York|N/A|Hugo Lindenbrook: SYN-A-45978196|Alive|SYN-A-578242
+697784|Tara Pinehaven|2003-04-16|Male|987 Fictional Olive Avenue, Chicago|SYN-A-28649560|Astrid Olivebrook: SYN-A-88470352|Alive|SYN-A-697784
+468901|Clara Zephyrbrook|1941-02-19|Male|967 Fictional Marigold Way, San Francisco|SYN-A-98995596|Cassian Zephyrbrook: SYN-A-27483298|Alive|SYN-A-468901
+253001|Emilia Dawnbridge|1997-08-04|Other|571 Fictional Oak Way, Los Angeles|SYN-A-53385854|Mara Ridgefield: SYN-A-80909006|Alive|SYN-A-253001
+422927|Lucia Rainford|1940-01-18|Female|322 Fictional Violet Road, Boston|SYN-A-13436526|Viola Sagefield: SYN-A-35601323|Alive|SYN-A-422927
+94521|Rosa Cedarbrook|1984-01-27|Male|699 Fictional Orchid Road, Miami|SYN-A-22850438|Celia Ravenbrook: SYN-A-13258594|Alive|SYN-A-94521
+523024|Junia Bluefern|1973-12-09|Male|578 Fictional Heather Avenue, Toronto|SYN-A-13203237|Akira Marigold: SYN-A-13508526|Deceased|SYN-A-523024
+524814|Leon Summerfield|1942-09-02|Other|601 Fictional Moss Lane, Miami|SYN-A-73912706|Tristan Birchford: SYN-A-57392126|Alive|SYN-A-524814
+828537|Kiara Willowford|1938-08-19|Other|125 Fictional Yarrow Avenue, Chicago|SYN-A-67022636|Hana Brookhaven: SYN-A-88263905|Alive|SYN-A-828537
+60199|Orla Larkhaven|2000-12-03|Other|268 Fictional Lilac Road, San Francisco|SYN-A-50400870|Basil Hollowmere: SYN-A-77812423|Alive|SYN-A-60199
+691959|Selma Wrenfield|1966-06-27|Female|526 Fictional Dahlia Lane, Chicago|SYN-A-30515051|Talia Northfern: SYN-A-69106598|Alive|SYN-A-691959
+101556|Celia Brambleton|1970-02-24|Male|602 Fictional Iris Road, Toronto|SYN-A-69475720|Ayla Laurelford: SYN-A-82154327|Alive|SYN-A-101556
+770645|Benji Glenhaven|1946-05-06|Other|519 Fictional Clover Road, Miami|SYN-A-46099130|Anika Mistvale: SYN-A-81107334|Alive|SYN-A-770645
+140356|Akira Brookhaven|1979-10-15|Other|722 Fictional Laurel Way, Boston|SYN-A-19338739|Micah Goldfern: SYN-A-15729993|Alive|SYN-A-140356
+622534|Enzo Thornbrook|1969-03-28|Other|818 Fictional Aster Lane, New York|SYN-A-20896975|Kian Zephyrbrook: SYN-A-31060040|Alive|SYN-A-622534
+139478|Eamon Emberford|1947-03-23|Male|714 Fictional Cypress Road, Toronto|SYN-A-65332853|Yara Winterbrook: SYN-A-40654044|Alive|SYN-A-139478
+47769|N/A|1982-11-09|Male|305 Fictional Thistle Road, Mexico City|SYN-A-84825739|Asher Snowbrook: SYN-A-57621554|Alive|SYN-A-47769
+600432|Isla Rainford|1985-09-23|Male|589 Fictional Lavender Road, Chicago|SYN-A-62052813|Esme Driftwood: SYN-A-65030819|Alive|SYN-A-600432
+388307|Thea Ivybrook|1977-08-08|Other|42 Fictional Sage Road, Vancouver|SYN-A-59981277|Dalia Greenbrook: SYN-A-36301831|Alive|SYN-A-388307
+816467|Leon Bluefern|1983-05-14|Female|273 Fictional Birch Way, Miami|SYN-A-85722253|Emil Stonehaven: SYN-A-45443416|Alive|SYN-A-816467
+704564|Tobias Brambleton|1987-01-09|Female|988 Fictional Violet Avenue, San Francisco|SYN-A-56642477|Daphne Amberfield: SYN-A-13999886|Alive|SYN-A-704564
+60682|Leila Eastmere|1993-05-24|Female|923 Fictional Wisteria Lane, Montreal|SYN-A-65643175|Camille Heatherford: SYN-A-21163316|Alive|SYN-A-60682
+655620|Inaya Dawnbridge|1975-09-09|Female|175 Fictional Bramble Way, Mexico City|SYN-A-89038104|Clara Laurelford: SYN-A-71306347|Alive|SYN-A-655620
+220560|Lara Hollowmere|1955-02-17|Male|18 Fictional Orchid Road, Chicago|SYN-A-75581894|Dahlia Cedarbrook: SYN-A-41764228|Alive|SYN-A-220560
+672464|Daphne Winterbrook|1957-03-28|Male|617 Fictional Cedar Lane, New York|SYN-A-12773996|Soraya Redfern: SYN-A-32921690|Alive|SYN-A-672464
+415537|Soren Autumnvale|1985-01-09|Male|774 Fictional Iris Road, Mexico City|SYN-A-41995844|Ravi Springford: SYN-A-64812155|Alive|SYN-A-415537
+235095|Inaya Northfern|1952-06-24|Female|951 Fictional Coral Avenue, San Francisco|SYN-A-13606907|Orion Springford: SYN-A-52187527|Alive|SYN-A-235095
+973113|Naya Rosebrook|1999-10-28|Male|661 Fictional Lilac Lane, Montreal|SYN-A-19566143|Idris Brookstone: SYN-A-54092941|Alive|SYN-A-973113
+406166|Aria Ridgefield|not-a-date|Other|800 Fictional Fern Avenue, Vancouver|SYN-A-50653107|Iris Brookstone: SYN-A-31446558|Alive|SYN-A-406166
+38530|Tobias Summerfield|1953-05-31|Male|870 Fictional Reed Avenue, Vancouver|SYN-A-71415615|Bruno O'Fern: SYN-A-98982188|Alive|SYN-A-38530
+972673|Jade Foxmere  |1974-08-02|Other|525 Fictional Moss Road, New York|SYN-A-43191891|Asha Zephyrbrook: SYN-A-26945752|Alive|SYN-A-972673
+90571|Malik Moonbrook|2002-05-27|Male|221 Fictional Lavender Road, Boston|SYN-A-56087291|Alba Bellhaven: SYN-A-67033206|Alive|SYN-A-90571
+643810|Zeno Thornbrook  |1984-04-08|Female|331 Fictional Fern Road, Mexico City|SYN-A-49014878|Kian Primrose: SYN-A-40483764|Alive|SYN-A-643810
+211211|Basil Fernbrook|1982-08-10|Female|333 Fictional Lilac Way, Mexico City|SYN-A-25170679|Beatrice Silverfern: SYN-A-14515368|Alive|SYN-A-211211
+602503|Clara Oceanford|1949-10-10|Female|441 Fictional Violet Road, Mexico City|SYN-A-70646993|Flora Greyhaven: SYN-A-22744568|Alive|SYN-A-602503
+213056|Daphne Goldfern|2002-06-15|Other|382 Fictional Primrose Way, San Francisco|SYN-A-14916777|Basil Yewhaven: SYN-A-53889282|Alive|SYN-A-213056
+202928|Jonas Mapleford|1940-08-21|Female|158 Fictional Olive Way, Boston|SYN-A-93649814|Orion Cedarford: SYN-A-52921374|Alive|SYN-A-202928
+144661|Maia Honeywell|2004-09-04|Male|142 Fictional Orchid Lane, Toronto|SYN-A-34972139|Stefan Cherryvale: SYN-A-39557847|Alive|SYN-A-144661
+268219|Remy Ashgrove|1964-08-23|Male|317 Fictional Fern Lane, Toronto|SYN-A-21784880|Ayla Sagefield: SYN-A-56387950|Alive|SYN-A-268219
+602467|Cian Skyhaven|1984-07-17|Female|872 Fictional Maple Lane, Miami|SYN-A-26688597|Farah Brambleton: SYN-A-66835667|aLIVE|SYN-A-602467
+906963|Saira Highgrove|1983-10-07|Female|130 Fictional Aster Lane, Montreal|SYN-A-13525001|Esme Fairgrove: SYN-A-15758920|Alive|SYN-A-906963
+540281|Petra Bluefern|1970-01-13|Male|190 Fictional Poppy Lane, New York|SYN-A-26635900|Ezra Brambleton: SYN-A-77798665|Alive|SYN-A-540281
+475070|Akira Summerfield|1976-04-17|Other|481 Fictional Violet Road, San Francisco|SYN-A-12006853|Mira Asterford: SYN-A-21384135|Alive|SYN-A-475070
+342918|Marco Greyhaven|1995-08-13|Female|499 Fictional Hazel Avenue, Vancouver|SYN-A-15187173|Tobias Redfern: SYN-A-80825928|Alive|SYN-A-342918
+647551|Naya Baycrest|1986-09-22|Male|615 Fictional Orchid Lane, Miami|SYN-A-70425233|Lucia Cedarbrook: SYN-A-19611736|Alive|SYN-A-647551
+978442|Briar Alderbrook|1968-06-29|Male|467 Fictional Bramble Avenue, Los Angeles|SYN-A-13396267|Sami Willowford: SYN-A-43901582|Alive|SYN-A-978442
+910108|Farah Rowanford|not-a-date|Male|75 Fictional Olive Avenue, Vancouver|SYN-A-40751132|Zane Snowbrook: SYN-A-21027290|Alive|SYN-A-910108
+931402|Julian Laurelford|1996-07-09|Female|616 Fictional Juniper Road, Chicago|N/A|Jade Suncrest: SYN-A-78174982|Alive|SYN-A-931402
+409954|Jade Driftwood|1992-11-17|Other|753 Fictional Iris Avenue, Toronto|SYN-A-23829883|Priya Rowanford: SYN-A-88805609|Alive|SYN-A-409954
+923002|Tomas Greyhaven|1939-10-20|Male|149 Fictional Thistle Way, San Francisco|SYN-A-83339225|Ada Clearbrook: SYN-A-31707212|Alive|SYN-A-923002
+483980|Orla Amberfield|1992-11-02|Female|405 Fictional Magnolia Road, Toronto|SYN-A-44225405|Lara Cedarford: SYN-A-55848355|Alive|SYN-A-483980
+961023|Finn Foxmere|1992-12-05|Other|861 Fictional Orchid Way, Chicago|SYN-A-40294008|Davi Pinehaven: SYN-A-16648620|Alive|SYN-A-961023
+571881|Idris Valecrest|1977-07-05|Male|498 Fictional Sage Lane, Montreal|SYN-A-74025993|Tomas Valecrest: SYN-A-61590590|Alive|SYN-A-571881
+817824|Isla Oceanford|1951-03-20|Other|279 Fictional Iris Way, San Francisco|SYN-A-36516562|Yusuf Cedarbrook: SYN-A-78363076|Alive|SYN-A-817824
+651584|Hazel Emberford|1943-05-14|Female|348 Fictional Spruce Road, Toronto|SYN-A-32835549|Benji Thistledown: SYN-A-10853341|Alive|SYN-A-651584
+201446|Marco Willowford  |1950-08-09|Male|228 Fictional Heather Avenue, Miami|SYN-A-13693544|Nolan Ivybrook: SYN-A-98418066|Alive|SYN-A-201446
+603475|Flora Frostfield|1956-03-10|Female|485 Fictional Rowan Avenue, Montreal|SYN-A-58630584|Sofia Larkspur: SYN-A-48967732|Alive|SYN-A-603475
+985906|Elio Brambleton|1956-02-23|Male|552 Fictional Lilac Lane, Miami|SYN-A-12918906|Arun Honeywell: SYN-A-50147686|Alive|SYN-A-985906
+775559|Milan Glenhaven|1947-12-16|Female|510 Fictional Cedar Way, Chicago|SYN-A-76497297|Basil Baycrest: SYN-A-73666037|Alive|SYN-A-775559
+218098|Mira Clearbrook|1977-06-14|Male|885 Fictional Magnolia Avenue, Toronto|SYN-A-14868651|Nora Thistledown: SYN-A-79633393|Deceased|SYN-A-218098
+315901|Orion Greyhaven  |1956-08-14|Other|356 Fictional Juniper Avenue, Boston|SYN-A-45606592|Arlo Hazelbrook: SYN-A-11461945|Alive|SYN-A-315901
+133221|Rohan Heatherford|1981-10-17|Other|416 Fictional Marigold Lane, San Francisco|SYN-A-98393763|Quinn Southmere: SYN-A-20574069|Alive|SYN-A-133221
+354835|Lina Coppergrove|1981-07-07|Male|151 Fictional Dahlia Lane, San Francisco|SYN-A-96828534|Rowan Foxmere: SYN-A-12491869|Deceased|SYN-A-354835
+908540|Omar Brightmere|1958-03-20|Male|395 Fictional Iris Road, Chicago|SYN-A-34635367|Elias Greenbrook: SYN-A-29407947|Alive|SYN-A-908540
+495216|Asha Greyhaven|2000-06-14|Other|610 Fictional Olive Avenue, Montreal|SYN-A-86476040|Ilya Brambleton: SYN-A-57683251|Alive|SYN-A-495216
+277824|Enzo Brookhaven|2004-11-22|Female|509 Fictional Clover Road, Mexico City|SYN-A-91888897|Soraya Fernbrook: SYN-A-62226911|Alive|SYN-A-277824
+23604|Elodie Asterford|1946-01-08|Other|139 Fictional Wisteria Lane, Boston|SYN-A-72354672|Soraya Glenhaven: SYN-A-26486535|aLIVE|SYN-A-23604
+606915|Mira Winterbrook|1966-05-09|Other|231 Fictional Marigold Avenue, Mexico City|SYN-A-37152235|Astrid Zephyrbrook: SYN-A-29041818|Alive|SYN-A-606915
+412178|Malik Asterford|1942-08-25|Male|903 Fictional Olive Avenue, Mexico City|SYN-A-85769223|Marco Honeywell: SYN-A-23058087|Alive|SYN-A-412178
+869488|Tara Timberford|1946-07-08|Male|171 Fictional Willow Way, Boston|SYN-A-39974735|Aria Zephyrbrook: SYN-A-90511465|Alive|SYN-A-869488
+291180|Naomi Coralhaven|1974-12-06|Female|812 Fictional Thistle Avenue, Boston|SYN-A-54582562|Felix Goldfern: SYN-A-84932375|Alive|SYN-A-291180
+665433|Celia Summerfield|1951-01-25|Male|590 Fictional Hazel Road, Vancouver|SYN-A-43607951|Briar Zephyrbrook: SYN-A-10813248|Alive|SYN-A-665433
+363538|Iris Sagefield|1958-10-28|Male|67 Fictional Olive Avenue, Vancouver|SYN-A-56726955|Lila Redfern: SYN-A-68231373|Alive|SYN-A-363538
+152550|Zoya Autumnvale|1941-03-08|Male|229 Fictional Primrose Way, Chicago|SYN-A-66758020|Oscar Larkspur: SYN-A-49155158|Alive|SYN-A-152550
+22783|Kian Springford|2002-04-21|Other|569 Fictional Oak Road, Mexico City|SYN-A-32969546|Sana Dawnbridge: SYN-A-68057314|Alive|SYN-A-22783
+115014|Alice Winterbrook|1981-05-11|Other|436 Fictional Willow Way, Toronto|SYN-A-80532608|Quinn Brambleton: SYN-A-32720551|Alive|SYN-A-115014
+312086|Tobias Larkhaven|1941-04-05|Female|381 Fictional Thistle Road, Los Angeles|SYN-A-57183463|Davi Oakbridge: SYN-A-47018042|Alive|SYN-A-312086
+387645|Luca Brambleton|1953-03-08|Other|964 Fictional Rowan Avenue, Toronto|SYN-A-45777987|Tariq Hillcrest: SYN-A-59186616|Alive|SYN-A-387645
+101347|Remy Dewberry|1957-01-23|Male|336 Fictional Laurel Avenue, Miami|SYN-A-55714278|Alice Valecrest: SYN-A-74506226|Alive|SYN-A-101347
+190738|Naomi Highgrove|1972-08-13|Male|310 Fictional Birch Lane, Vancouver|SYN-A-47250518|Basil Yewhaven: SYN-A-51989515|Alive|SYN-A-190738
+155791|Mira Northfern|1965-11-02|Male|324 Fictional Rowan Way, New York|SYN-A-28008269|Julian Autumnvale: SYN-A-13375484|Alive|SYN-A-155791
+835132|Naomi Snowbrook|1993-07-10|Male|460 Fictional Heather Lane, Toronto|SYN-A-12438168|Naomi Ashbourne: SYN-A-40330589|Alive|SYN-A-835132
+303159|Dalia Goldfern|1949-08-23|Other|499 Fictional Aster Road, Los Angeles|SYN-A-47783627|Benji Emberford: SYN-A-64851360|Alive|SYN-A-303159
+254625|Mira Suncrest|2000-06-04|Other|458 Fictional Moss Avenue, New York|SYN-A-19386529|Rowan Yewhaven: SYN-A-18760335|Alive|SYN-A-254625
+11809|Ava Westfern|1996-10-16|Other|543 Fictional Dahlia Avenue, Mexico City|SYN-A-96764944|Celia Brightmere: SYN-A-37153534|Alive|SYN-A-11809
+383414|Mateo Hollowmere|1962-09-26|Other|929 Fictional Pine Way, New York|SYN-A-60061242|Micah Starbrook: SYN-A-25187432|Alive|SYN-A-383414
+480458|Wesley Amberfield|1935-10-15|Other|359 Fictional Violet Way, Los Angeles|SYN-A-87920918|Davi Olivebrook: SYN-A-65625231|Alive|SYN-A-480458
+327893|Rhea Honeywell|1965-11-23|Other|544 Fictional Moss Way, Boston|SYN-A-13795747|Sana Mistvale: SYN-A-51028578|aLIVE|SYN-A-327893
+858742|Orla Snowbrook|1943-08-04|Male|493 Fictional Juniper Lane, Boston|SYN-A-64639214|Opal Willowford: SYN-A-78253084|Alive|SYN-A-858742
+422045|Malik Orchardvale|1982-10-17|Female|300 Fictional Heather Avenue, New York|SYN-A-62329784|Mira Greyhaven: SYN-A-68126762|Alive|SYN-A-422045
+298170|Bruno Fieldstone|1948-10-11|Other|185 Fictional Heather Lane, Montreal|SYN-A-98746181|Lina Ridgefield: SYN-A-37986391|Alive|SYN-A-298170
+367494|Lena Cherryvale|1936-04-05|Male|367 Fictional Thistle Way, Chicago|SYN-A-89635417|Arun Ashbourne: SYN-A-77439818|Alive|SYN-A-367494
+206828|Amir Olivebrook|1997-07-18|Other|857 Fictional Magnolia Lane, San Francisco|SYN-A-95615347|Akira Rosebrook: SYN-A-69923811|Alive|SYN-A-206828
+820698|Lila Stonehaven|1993-05-04|Male|839 Fictional Laurel Avenue, San Francisco|SYN-A-58951983|Clara Larkspur: SYN-A-24953705|Alive|SYN-A-820698
+148346|Hugo Fieldstone|1940-12-29|Male|636 Fictional Cypress Lane, Los Angeles|SYN-A-70463410|Nolan Juniperfield: SYN-A-59237364|Alive|SYN-A-148346
+357614|Junia Fieldstone|1985-02-23|Male|889 Fictional Hazel Lane, Los Angeles|SYN-A-95121083|Wesley Oceanford: SYN-A-58650646|Alive|SYN-A-357614
+794464|Nico Highgrove|1955-11-05|Male|942 Fictional Foxglove Lane, Toronto|SYN-A-61311996|Felix Brookhaven: SYN-A-98444881|Alive|SYN-A-794464
+96040|Celia Willowford|1987-02-24|Male|716 Fictional Cypress Avenue, Boston|N/A|Nora Greenbrook: SYN-A-15116660|Alive|SYN-A-96040
+403626|Marco Timberford|1994-09-23|Male|693 Fictional Iris Way, New York|SYN-A-72762754|Tristan Autumnvale: SYN-A-60141413|Alive|SYN-A-403626
+478750|Uma Glenhaven|1971-09-03|Other|338 Fictional Orchid Way, San Francisco|SYN-A-56513093|Elio Whitebrook: SYN-A-19203936|Alive|SYN-A-478750
+742111|Asher Winterbrook|1986-11-22|Male|138 Fictional Poppy Way, Los Angeles|SYN-A-70119316|Naya Fernbrook: SYN-A-22278016|Alive|SYN-A-742111
+882068|Yusuf Cloudmere|1986-02-17|Male|336 Fictional Dahlia Lane, Vancouver|SYN-A-92132392|Freya Honeywell: SYN-A-80164792|Alive|SYN-A-882068
+945414|Cassian Sagefield|1936-11-22|Male|491 Fictional Willow Way, Boston|SYN-A-62297723|Pavel Mapleford: SYN-A-89921380|Alive|SYN-A-945414
+811987|Caleb Lindenbrook|1996-10-25|Male|425 Fictional Spruce Way, Chicago|SYN-A-83310974|Isla Ravenbrook: SYN-A-38722186|Alive|SYN-A-811987
+361704|Nora Eastmere|1935-10-17|Female|529 Fictional Primrose Lane, San Francisco|SYN-A-43353390|Julian Cloverfield: SYN-A-25052081|Alive|SYN-A-361704
+813144|Helena Thistledown|1996-03-26|Female|474 Fictional Rowan Avenue, Miami|SYN-A-20188314|Amir Mossfield: SYN-A-70554585|Alive|SYN-A-813144
+967639|Freya Summerfield|1936-05-20|Male|530 Fictional Wisteria Avenue, Vancouver|SYN-A-96887315|Zane Brambleton: SYN-A-10158478|dECEASED|SYN-A-967639
+765893|Marco Hazelbrook|1943-06-14|Female|884 Fictional Fern Lane, San Francisco|SYN-A-83682719|Wesley Brookstone: SYN-A-71918200|Alive|SYN-A-765893
+68130|Gaia Snowbrook|1936-09-02|Other|240 Fictional Rowan Way, Toronto|SYN-A-69956701|Lila Southmere: SYN-A-29563255|Alive|SYN-A-68130
+947600|Camille Poppyfield|1993-04-20|Female|723 Fictional Oak Avenue, Mexico City|SYN-A-24017999|Nico Fairgrove: SYN-A-34070445|Alive|SYN-A-947600
+988637|Florian Ravenbrook  |1942-04-14|Female|692 Fictional Dahlia Road, New York|SYN-A-70871807|Ravi Ashbourne: SYN-A-17594650|Alive|SYN-A-988637
+374106|Benji Mapleford|1956-10-12|Female|238 Fictional Heather Lane, San Francisco|N/A|Victor Pinehaven: SYN-A-27264744|Alive|SYN-A-374106
+43596|Wesley Fairgrove|1977-05-10|Male|66 Fictional Laurel Lane, Chicago|SYN-A-76281418|Daphne Driftwood: SYN-A-54799653|Unexpected|SYN-A-43596
+999383|Nora Birchford|1943-03-22|Male|667 Fictional Linden Lane, New York|SYN-A-79242202|Priya Dalesworth: SYN-A-84955218|Alive|SYN-A-999383
+471946|Tara Autumnvale|1985-03-30|Male|432 Fictional Willow Lane, Chicago|SYN-A-40795243|Marco Moonbrook: SYN-A-77217012|Alive|SYN-A-471946
+564865|Emilia Coppergrove|2003-09-07|Other|190 Fictional Rowan Road, Montreal|SYN-A-68059216|Ren Pinehaven: SYN-A-41106893|Alive|SYN-A-564865
+407804|Lyra Westfern|1962-11-18|Other|429 Fictional Olive Way, Toronto|SYN-A-16137597|Emre Mistvale: SYN-A-26889383|Alive|SYN-A-407804
+218713|Adrian Honeywell|1943-12-27|Other|171 Fictional Dahlia Road, Miami|SYN-A-60379575|Eamon Dalesworth: SYN-A-50905200|Alive|SYN-A-218713
+48711|Beatrice Brookhaven|1952-04-08|Female|981 Fictional Foxglove Lane, Montreal|SYN-A-87579990|Omar Glenhaven: SYN-A-97330665|Alive|SYN-A-48711
+844311|Remy Thornbrook|1949-08-25|Male|817 Fictional Willow Way, Montreal|SYN-A-83882333|Lyra Zephyrbrook: SYN-A-34448939|Alive|SYN-A-844311
+503244|Audrey Driftwood|1950-09-19|Female|799 Fictional Marigold Road, Montreal|SYN-A-29668824|Ada Poppyfield: SYN-A-86734709|Alive|SYN-A-503244
+617798|Nadia Fernbrook|1945-02-08|Male|31 Fictional Yarrow Avenue, Los Angeles|SYN-A-87276695|Milo Brookstone: SYN-A-77335112|Alive|SYN-A-617798
+655630|Emre Whitebrook|1997-03-01|Female|448 Fictional Juniper Lane, Montreal|SYN-A-86904686|Esme Dawnbridge: SYN-A-81172343|Alive|SYN-A-655630
+247147|Tristan Hollowmere|1954-02-20|Female|48 Fictional Thistle Way, Montreal|SYN-A-79300747|Imran Pinehaven: SYN-A-94989236|Alive|SYN-A-247147
+422779|Leon Highgrove|1976-05-21|Other|747 Fictional Coral Avenue, Los Angeles|SYN-A-44443833|Xavier Ashbourne: SYN-A-73889961|Alive|SYN-A-422779
+301482|Aria Asterford|1936-03-03|Other|966 Fictional Thistle Way, Montreal|SYN-A-57430365|Celia Valecrest: SYN-A-58925423|Alive|SYN-A-301482
+263325|Hazel Moonbrook|1960-12-26|Female|499 Fictional Poppy Avenue, Los Angeles|SYN-A-60293305|Nolan Laurelford: SYN-A-88318075|Alive|SYN-A-263325
+469858|Milan Mossfield|2025-02-30|Male|348 Fictional Aster Lane, New York|SYN-A-41046586|Isaac Larkhaven: SYN-A-97290179|Alive|SYN-A-469858
+49916|Thea Starbrook|2000-08-03|Other|386 Fictional Cedar Road, New York|SYN-A-15576479|Arun O'Fern: SYN-A-32854398|Alive|SYN-A-49916
+103042|Adrian Alderbrook|1988-01-13|Other|982 Fictional Magnolia Road, Chicago|SYN-A-81880129|Freya Greyhaven: SYN-A-80696599|Alive|SYN-A-103042
+772843|Florian Thistledown|1939-01-31|Male|665 Fictional Cypress Avenue, Chicago|N/A|Audrey Bloomwell: SYN-A-11116608|Alive|SYN-A-772843
+870310|Alice Mapleford|1995-08-07|Other|108 Fictional Lavender Road, Toronto|SYN-A-76385144|Lyra Juniperfield: SYN-A-31598417|Alive|SYN-A-870310
+801231|Rhea Zephyrbrook|1938-11-23|Female|108 Fictional Marigold Way, Chicago|SYN-A-72328453|Quinn Goldfern: SYN-A-86680843|Alive|SYN-A-801231
+876341|Kian Hillcrest|1960-10-22|Female|221 Fictional Marigold Lane, Boston|SYN-A-10195022|Tobias Wrenfield: SYN-A-19607371|Alive|SYN-A-876341
+660842|Anika Westfern|1982-12-28|Female|827 Fictional Bramble Avenue, Vancouver|SYN-A-77921634|Soraya Thistledown: SYN-A-76255377|Alive|SYN-A-660842
+205600|Celia Brightmere|1966-02-09|Other|811 Fictional Poppy Way, Los Angeles|SYN-A-59302750|Yara Larkspur: SYN-A-61128976|Alive|SYN-A-205600
+58177|Naya Autumnvale|1938-08-16|Other|64 Fictional Dahlia Avenue, Chicago|SYN-A-46039548|Iris Amberfield: SYN-A-47034791|Deceased|SYN-A-58177
+641171|Soren Goldfern|1991-07-20|Male|316 Fictional Primrose Way, Toronto|SYN-A-96416127|Micah Olivebrook: SYN-A-54294196|Alive|SYN-A-641171
+151271|Helena Larkhaven|1935-07-18|Male|24 Fictional Laurel Lane, Vancouver|SYN-A-64883855|Rafael Olivebrook: SYN-A-38930384|Alive|SYN-A-151271
+468146|Emil Suncrest|1982-10-03|Other|903 Fictional Foxglove Way, Miami|SYN-A-16587388|Mara Hollowmere: SYN-A-83295771|Alive|SYN-A-468146
+948298|Soren Asterford|1981-03-03|Other|336 Fictional Reed Avenue, San Francisco|SYN-A-19304109|Cassian Meadowbrook: SYN-A-44533137|Alive|SYN-A-948298
+100323|Aster Flintvale|2006-01-11|Male|254 Fictional Clover Road, Miami|SYN-A-77635623|Clara O'Fern: SYN-A-68005987|Alive|SYN-A-100323
+22476|Lina Greyhaven|1967-04-02|Female|809 Fictional Magnolia Lane, San Francisco|SYN-A-72049881|Selma Springford: SYN-A-62619911|Alive|SYN-A-22476
+19052|Omar Southmere|1968-02-22|Other|853 Fictional Olive Way, Montreal|SYN-A-95639841|Iris Clearbrook: SYN-A-47393091|Alive|SYN-A-19052
+835572|Mira Violetbrook|1963-09-09|Other|668 Fictional Wisteria Lane, Toronto|SYN-A-30485757|Mara Thistledown: SYN-A-74858679|Alive|SYN-A-835572
+697670|Orla O'Fern|1946-11-09|Female|21 Fictional Juniper Lane, Toronto|SYN-A-88039461|Naya Mapleford: SYN-A-25179596|Alive|SYN-A-697670
+404174|Naomi Silverfern|1964-08-22|Female|194 Fictional Elm Road, Boston|SYN-A-73904997|Karim Mossfield: SYN-A-69015662|Deceased|SYN-A-404174
+249451|Soraya Dawnbridge|1956-01-20|Female|106 Fictional Cedar Lane, Chicago|SYN-A-58005936|Maia Alderbrook: SYN-A-89470763|Alive|SYN-A-249451
+867999|Helena Emberford|2003-11-13|Female|30 Fictional Spruce Avenue, Mexico City|SYN-A-70662108|Soren Violetbrook: SYN-A-29270439|Alive|SYN-A-867999
+548743|Faye Westfern|1960-09-09|Female|566 Fictional Spruce Lane, Toronto|SYN-A-71983756|Emre Highgrove: SYN-A-15209929|Alive|SYN-A-548743
+38284|Tristan Eastmere|1950-01-12|Female|426 Fictional Foxglove Road, Chicago|SYN-A-89183862|Gaia Wrenfield: SYN-A-88517746|Deceased|SYN-A-38284
+86541|Astrid Thistledown|1988-12-29|Male|355 Fictional Heather Lane, Montreal|N/A|Selma Mossfield: SYN-A-96692475|Alive|SYN-A-86541
+318842|Alma Windmere|1945-09-04|Other|197 Fictional Wisteria Way, Montreal|SYN-A-31539970|Mara Suncrest: SYN-A-19316420|Alive|SYN-A-318842
+554334|Leon Riverstone|1998-10-22|Other|587 Fictional Maple Way, Chicago|SYN-A-73796632|Thea Hazelbrook: SYN-A-57458664|Alive|SYN-A-554334
+434444|Arlo Baycrest|1965-09-09|Female|104 Fictional Bramble Way, San Francisco|SYN-A-81142315|Elena Greenbrook: SYN-A-96461020|Alive|SYN-A-434444
+794579|Lara Cedarbrook|1955-06-18|Other|707 Fictional Iris Avenue, Mexico City|SYN-A-70866181|Tobias Brambleton: SYN-A-33918877|Alive|SYN-A-794579
+810047|Vera Ivybrook|1943-11-04|Male|570 Fictional Heather Road, Toronto|SYN-A-91985106|Kaito Bellhaven: SYN-A-26186064|Alive|SYN-A-810047
+166742|Malik Alderbrook|1944-12-08|Other|889 Fictional Aster Lane, Montreal|SYN-A-12875306|Orla Wildfern: SYN-A-19333500|Alive|SYN-A-166742
+871415|Gabriel Wheatfield|1997-05-29|Female|659 Fictional Mimosa Lane, Chicago|SYN-A-89649927|Beatrice Stonehaven: SYN-A-18670186|Alive|SYN-A-871415
+362271|Kian Brookhaven|1952-02-28|Female|617 Fictional Wisteria Avenue, San Francisco|SYN-A-58709642|Uma Ashgrove: SYN-A-34825829|Alive|SYN-A-362271
+491531|Viola Ivybrook|2000-07-24|Male|334 Fictional Meadow Avenue, Vancouver|SYN-A-75129893|Idris Eastmere: SYN-A-39084490|Alive|SYN-A-491531
+472699|Priya Olivebrook|1951-02-15|Female|333 Fictional Wisteria Avenue, Chicago|SYN-A-99832897|Milo Emberford: SYN-A-33495226|Alive|SYN-A-472699
+216080|Quinn Mistvale|1935-11-27|Female|253 Fictional Bramble Way, New York|SYN-A-29835988|Cassian Hillcrest: SYN-A-45317431|Alive|SYN-A-216080
+543135|Victor Whitebrook|1962-10-21|Male|597 Fictional Sage Way, New York|SYN-A-34415945|Priya Laurelford: SYN-A-30565374|Alive|SYN-A-543135
+966447|Tobias Hazelbrook|1942-04-04|Male|363 Fictional Birch Avenue, Chicago|SYN-A-21446900|Adrian Larkhaven: SYN-A-35938829|Alive|SYN-A-966447
+534462|Ava Juniperfield|1950-02-19|Male|621 Fictional Aster Avenue, Montreal|SYN-A-49820400|Ava Larkspur: SYN-A-65064527|Alive|SYN-A-534462
+427297|Wesley Seabrook|1992-06-27|Male|807 Fictional Yarrow Way, Toronto|SYN-A-63277820|Petra Amberfield: SYN-A-38512081|Alive|SYN-A-427297
+775649|Jasper Quartzbrook|1991-02-25|Female|536 Fictional Reed Avenue, Boston|SYN-A-74971902|Julian Autumnvale: SYN-A-77063319|Alive|SYN-A-775649
+829327|Yara Brightmere|1945-12-24|Female|858 Fictional Bramble Lane, New York|SYN-A-20495505|Hazel Moonbrook: SYN-A-89442301|Alive|SYN-A-829327
+27888|Yara Brambleton|1936-05-03|Male|10 Fictional Maple Avenue, Mexico City|SYN-A-96113660|Talia Fieldstone: SYN-A-88122460|Alive|SYN-A-27888
+400726|Kian Reedhaven|2004-12-17|Female|828 Fictional Clover Way, Chicago|SYN-A-75569819|Kaito Juniperfield: SYN-A-25502646|Alive|SYN-A-400726
+612826|Darius Baycrest|1981-01-09|Male|149 Fictional Oak Road, Toronto|SYN-A-57548570|Wesley Poppyfield: SYN-A-29948583|Alive|SYN-A-612826
+860006|Zeno Lakesworth|1979-10-07|Female|751 Fictional Maple Lane, Boston|SYN-A-77741085|Milan Snowbrook: SYN-A-89293945|Deceased|SYN-A-860006
+617612|Kiara Hollowmere|1990-07-23|Other|10 Fictional Juniper Way, San Francisco|SYN-A-68434064|Aster Brambleton: SYN-A-43144213|Alive|SYN-A-617612
+918809|Davi Violetbrook|1944-02-19|Male|635 Fictional Foxglove Lane, Chicago|N/A|Saira Moonbrook: SYN-A-98899794|Alive|SYN-A-918809
+524153|Lina Juniperfield|1981-04-05|Female|854 Fictional Wisteria Way, Montreal|SYN-A-84037400|Amir Hollowmere: SYN-A-50227765|Alive|SYN-A-524153
+309811|Farah Cedarbrook|1978-02-24|Male|601 Fictional Willow Way, Toronto|SYN-A-11469902|Luca Cedarford: SYN-A-59367932|Alive|SYN-A-309811
+377838|Celia Pinehaven|1936-01-20|Male|251 Fictional Maple Way, San Francisco|SYN-A-51901815|Mira Oakbridge: SYN-A-56759700|Deceased|SYN-A-377838
+253310|Helena Eastmere|1965-05-04|Female|746 Fictional Lavender Road, Boston|SYN-A-93002250|Nolan Coralhaven: SYN-A-45437147|Alive|SYN-A-253310
+113425|Vera Ivybrook|1947-01-02|Female|913 Fictional Moss Avenue, Montreal|SYN-A-31337865|Orion Violetbrook: SYN-A-63080899|Alive|SYN-A-113425
+224477|Cian Valecrest|1949-04-26|Other|779 Fictional Sage Way, Vancouver|SYN-A-62031045|Jade Autumnvale: SYN-A-12117807|Alive|SYN-A-224477
+68479|Lila Eastmere|1985-10-23|Female|609 Fictional Laurel Way, New York|SYN-A-80937502|Malik Alderbrook: SYN-A-61807738|Alive|SYN-A-68479
+126998|Elias Coralhaven|1942-11-03|Other|391 Fictional Mimosa Lane, Toronto|SYN-A-59814806|Elena Brightmere: SYN-A-29588141|Alive|SYN-A-126998
+516258|Mateo Mistvale|1936-07-18|Other|729 Fictional Coral Way, Los Angeles|SYN-A-18593147|Tobias Eastmere: SYN-A-48099978|Alive|SYN-A-516258
+104728|Mateo Asterford|1958-11-19|Male|244 Fictional Aster Lane, Los Angeles|SYN-A-41562991|Beatrice Winterbrook: SYN-A-92337988|Alive|SYN-A-104728
+741081|Luca Willowford|1999-12-31|Female|21 Fictional Laurel Road, Vancouver|SYN-A-46470749|Priya Skyhaven: SYN-A-44119479|Alive|SYN-A-741081
+553789|Davi Bloomwell|1968-04-01|Male|912 Fictional Laurel Lane, San Francisco|SYN-A-72180186|Soren Brookhaven: SYN-A-73172141|Alive|SYN-A-553789
+965374|Orion Heatherford|2000-04-17|Other|199 Fictional Olive Road, Boston|SYN-A-91590491|Gaia Poppyfield: SYN-A-54892760|Alive|SYN-A-965374
+896173|Jonas Olivebrook|1971-11-02|Male|503 Fictional Poppy Road, Boston|SYN-A-11244589|Leon Baycrest: SYN-A-21009251|Alive|SYN-A-896173
+508124|Saira Bellhaven|2003-08-09|Female|385 Fictional Aster Road, Miami|SYN-A-52948830|Naya Riverstone: SYN-A-69549793|Alive|SYN-A-508124
+349095|Cian Alderbrook|03/04/05|Male|367 Fictional Magnolia Road, Los Angeles|SYN-A-75729575|Audrey Cherryvale: SYN-A-91557682|Alive|SYN-A-349095
+213899|Ava Marigold|1978-12-27|Other|491 Fictional Spruce Avenue, San Francisco|SYN-A-76416859|Mateo Oakbridge: SYN-A-69100336|Alive|SYN-A-213899
+752538|Uma Cedarbrook|1969-07-21|Male|393 Fictional Mimosa Lane, Chicago|SYN-A-69824462|Viola Thornbrook: SYN-A-49542395|Alive|SYN-A-752538
+353959|Tristan Coralhaven|2006-01-02|Female|72 Fictional Violet Road, Vancouver|SYN-A-70526177|Tariq Thistledown: SYN-A-62354705|Alive|SYN-A-353959
+140837|Nabil Brightmere|1970-09-10|Female|847 Fictional Wisteria Avenue, Los Angeles|SYN-A-46325103|Wesley Riverstone: SYN-A-61417014|Alive|SYN-A-140837
+300519|Hana Willowford|1987-09-17|Other|663 Fictional Rowan Road, San Francisco|SYN-A-60073944|Bruno Ridgefield: SYN-A-55175908|Alive|SYN-A-300519
+399521|Thea Skyhaven|1944-09-21|Female|601 Fictional Lavender Avenue, Los Angeles|SYN-A-50297110|Xavier Pinehaven: SYN-A-72416684|Alive|SYN-A-399521
+37319|Cedric Timberford|2005-09-29|Male|987 Fictional Laurel Way, Chicago|SYN-A-29163460|Clara Rosebrook: SYN-A-56319961|Alive|SYN-A-37319
+286617|Asha Honeywell|2001-07-19|Male|343 Fictional Spruce Avenue, Miami|SYN-A-45305354|Lila Greyhaven: SYN-A-23957617|Alive|SYN-A-286617
+156476|Luca Marigold|1999-07-17|Female|927 Fictional Wisteria Avenue, Mexico City|SYN-A-72887218|Dalia Honeywell: SYN-A-64571241|Alive|SYN-A-156476
+746656|Kian Riverstone|1979-11-20|Other|901 Fictional Oak Avenue, San Francisco|SYN-A-34580281|Rafael Wheatfield: SYN-A-83554791|Alive|SYN-A-746656
+805158|Maeve Lakesworth|2006-05-11|Other|411 Fictional Laurel Way, Chicago|SYN-A-69601184|Felix Olivebrook: SYN-A-98748264|Alive|SYN-A-805158
+531144|Ada Asterford|1944-12-06|Female|103 Fictional Elm Road, Mexico City|SYN-A-43880915|Emre Dalesworth: SYN-A-51677233|Alive|SYN-A-531144
+179892|Clara Bluefern|1970-04-22|Male|261 Fictional Orchid Lane, Miami|SYN-A-87280977|Karim Brookstone: SYN-A-65640647|Alive|SYN-A-179892
+90126|Imran Southmere|1979-02-02|Female|961 Fictional Coral Avenue, Vancouver|SYN-A-29857856|Helena Baycrest: SYN-A-51853934|Alive|SYN-A-90126
+37609|Priya Cloverfield|1960-05-27|Other|218 Fictional Thistle Avenue, Toronto|SYN-A-31413633|Nolan Mistvale: SYN-A-52080882|Alive|SYN-A-37609
+870142|Opal Brookhaven|1939-01-24|Male|564 Fictional Yarrow Avenue, Boston|SYN-A-51713825|Enzo Quartzbrook: SYN-A-43279137|Alive|SYN-A-870142
+349193|Tristan Lindenbrook|1951-05-21|Male|99 Fictional Rowan Lane, Vancouver|SYN-A-31376460|Hugo Brightmere: SYN-A-30899317|Alive|SYN-A-349193
+104324|Vera Juniperfield|1952-12-20|Other|5 Fictional Orchid Road, Miami|SYN-A-90292512|Arun Highgrove: SYN-A-14801977|Alive|SYN-A-104324
+189985|Naya Olivebrook|1988-08-24|Male|343 Fictional Olive Road, Montreal|SYN-A-56837959|Thea Stonehaven: SYN-A-61390259|Alive|SYN-A-189985
+650248|Finn Highgrove|1947-02-21|Other|909 Fictional Rose Way, San Francisco|SYN-A-54674878|Eamon Dewberry: SYN-A-29174086|Alive|SYN-A-650248
+161411|Orion Briarfield|1992-02-23|Other|19 Fictional Rose Lane, Mexico City|SYN-A-36455784|Jonas Marigold: SYN-A-79474804|Alive|SYN-A-161411
+245699|Hugo Larkspur|1949-04-13|Male|502 Fictional Orchid Avenue, San Francisco|SYN-A-76045176|Darius Clearbrook: SYN-A-81649921|Alive|SYN-A-245699
+821750|Davi Fieldstone|1950-12-23|Male|722 Fictional Marigold Road, New York|SYN-A-15915778|Amara Foxmere: SYN-A-34333402|Alive|SYN-A-821750
+602503|Clara Oceanford|1949-10-10|Female|441 Fictional Violet Road, Mexico City|SYN-A-70646993|Flora Greyhaven: SYN-A-22744568|Alive|SYN-A-602503
+104983|Kian Dawnbridge|1971-11-12|Other|981 Fictional Yarrow Lane, Montreal|SYN-A-91903038|Amir Mossfield: SYN-A-26379227|Alive|SYN-A-104983
+810047|Vera Ivybrook|1943-11-04|Male|570 Fictional Heather Road, Toronto|SYN-A-91985106|Kaito Bellhaven: SYN-A-26186064|Alive|SYN-A-810047

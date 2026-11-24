@@ -1,0 +1,450 @@
+record_id,admission_id,responsible_physician_id,discharge_datetime,discharge_destination,patient_condition,prescribed_medications,follow_up_instructions,scheduled_appointments
+815745,580003,927542,03/04/05 08:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,26/02/2025 14:00:00
+953571,988508,738877,28/05/2025 10:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,08/06/2025 10:00:00
+759892,855416,927657,05/09/2025 13:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,23/09/2025 13:00:00
+999921,282832,905042,17/11/2025 13:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,04/12/2025 13:00:00
+767638,784829,889006,30/01/2025 10:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,07/02/2025 10:00:00
+956327,21424,203597,13/05/2025 08:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,27/05/2025 08:00:00
+550680,171521,519209,31/07/2025 18:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,18/08/2025 18:00:00
+840511,574741,367209,25/11/2025 13:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,07/12/2025 13:00:00
+658475,336322,778316,22/02/2026 08:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,10/03/2026 08:00:00
+539318,600839,514120,13/02/2025 12:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,26/02/2025 12:00:00
+585893,649004,905042,21/04/2025 07:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,02/05/2025 07:00:00
+321895,875814,812908,19/08/2025 15:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,01/09/2025 15:00:00
+640588,396536,496137,09/11/2025 13:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,27/11/2025 13:00:00
+618303,581977,903036,05/03/2026 07:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,16/03/2026 07:00:00
+172020,868080,927542,15/01/2025 23:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,05/02/2025 23:00:00
+35922,102391,738877,27/05/2025 13:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,04/06/2025 13:00:00
+407283,694990,105715,04/09/2025 09:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,25/09/2025 09:00:00
+780533,707005,96831,26/11/2025 08:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,16/12/2025 08:00:00
+259209,890986,738877,23/02/2026 13:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,04/03/2026 13:00:00
+227336,17659,227477,23/01/2025 10:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,08/02/2025 10:00:00
+932960,159318,519209,17/04/2025 09:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,29/04/2025 09:00:00
+116729,950424,203597,26/07/2025 13:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,09/08/2025 13:00:00
+962680,75301,903258,24/11/2025 16:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,03/12/2025 16:00:00
+612988,66917,778316,22/02/2026 10:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,13/03/2026 10:00:00
+496795,249531,802867,19/02/2025 12:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,11/03/2025 12:00:00
+604755,198751,889006,13/05/2025 11:00:00,Rehabilitation,Stable,See fictional discharge medication plan,,29/05/2025 11:00:00
+465022,897103,672774,not-a-date,Home,Stable,See fictional discharge medication plan,Attend follow-up review,08/09/2025 09:00:00
+29664,,903036,16/11/2025 06:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,06/12/2025 06:00:00
+710058,277337,94735,22/02/2026 07:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,01/03/2026 07:00:00
+458383,952966,496137,06/01/2025 11:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,23/01/2025 11:00:00
+802081,440204,672774,19/04/2025 19:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,02/05/2025 19:00:00
+466320,835399,927542,17/08/2025 12:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,01/09/2025 12:00:00
+55488,610874,514120,13/12/2025 09:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,28/12/2025 09:00:00
+366639,941219,493485,16/03/2026 15:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,31/03/2026 15:00:00
+267127,704899,96831,23/01/2025 09:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,04/02/2025 09:00:00
+287394,354597,936595,29/04/2025 09:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,15/05/2025 09:00:00
+478437,494274,927542,04/08/2025 08:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,12/08/2025 08:00:00
+230623,817959,203597,13/11/2025 07:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,04/12/2025 07:00:00
+851622,446386,94735,21/02/2026 20:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,09/03/2026 20:00:00
+11622,819778,227477,18/01/2025 09:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,25/01/2025 09:00:00
+683501,235053,514120,01/06/2025 06:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,21/06/2025 06:00:00
+390586,976505,57793,20/08/2025 08:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,29/08/2025 08:00:00
+890106,423171,94735,02/11/2025 10:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,10/11/2025 10:00:00
+662170,601256,738877,28/02/2026 08:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,15/03/2026 08:00:00
+957441,76078,937192,29/01/2025 13:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,18/02/2025 13:00:00
+220277,386274,812908,13/05/2025 11:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,29/05/2025 11:00:00
+402888,335135,802867,18/08/2025 20:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,27/08/2025 20:00:00
+199152,776374,903258,14/12/2025 13:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,22/12/2025 13:00:00
+856551,865954,802867,16/03/2026 09:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,03/04/2026 09:00:00
+153236,819545,514120,08/02/2025 08:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,25/02/2025 08:00:00
+262974,307707,302939,09/05/2025 12:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,25/05/2025 12:00:00
+193702,891955,519209,26/08/2025 12:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,08/09/2025 12:00:00
+696534,560700,367209,07/11/2025 09:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,25/11/2025 09:00:00
+795092,844863,927657,27/01/2025 20:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,13/02/2025 20:00:00
+104287,602827,889006,26/04/2025 08:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,15/05/2025 08:00:00
+640568,556589,903036,29/08/2025 09:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,10/09/2025 09:00:00
+178399,658682,672774,19/11/2025 13:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,05/12/2025 13:00:00
+555318,757083,771240,05/03/2026 12:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,23/03/2026 12:00:00
+991135,598615,738877,14/01/2025 07:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,04/02/2025 07:00:00
+779167,674707,866778,23/04/2025 11:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,08/05/2025 11:00:00
+875431,608035,903258,15/08/2025 11:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,29/08/2025 11:00:00
+494982,257943,936595,25/11/2025 18:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,04/12/2025 18:00:00
+939620,235058,802867,24/03/2026 10:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,10/04/2026 10:00:00
+469279,220755,96831,20/02/2025 13:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,06/03/2025 13:00:00
+194568,241181,937192,25/05/2025 07:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,09/06/2025 07:00:00
+243650,631830,927657,23/07/2025 07:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,09/08/2025 07:00:00
+198758,705685,889006,04/11/2025 13:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,13/11/2025 13:00:00
+496683,776120,170896,11/03/2026 10:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,26/03/2026 10:00:00
+858997,380526,991907,16/01/2025 13:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,29/01/2025 13:00:00
+92973,460317,489154,14/04/2025 23:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,04/05/2025 23:00:00
+153600,236895,778316,14/08/2025 10:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,29/08/2025 10:00:00
+80487,71363,771240,15/11/2025 10:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,03/12/2025 10:00:00
+19240,370745,672774,30/03/2026 09:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,20/04/2026 09:00:00
+130152,347845,672774,21/01/2025 12:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,09/02/2025 12:00:00
+98327,676088,672774,08/05/2025 11:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,22/05/2025 11:00:00
+572436,89140,802867,06/08/2025 07:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,27/08/2025 07:00:00
+924569,416405,96831,13/11/2025 09:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,26/11/2025 09:00:00
+336277,189144,170896,08/02/2026 00:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,21/02/2026 00:00:00
+799052,219640,170896,26/01/2025 09:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,04/02/2025 09:00:00
+967939,830916,170896,21/05/2025 09:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,30/05/2025 09:00:00
+792041,12772,94735,26/08/2025 06:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,09/09/2025 06:00:00
+288688,865781,936595,06/11/2025 10:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,17/11/2025 10:00:00
+614986,393278,496137,23/02/2026 10:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,08/03/2026 10:00:00
+915326,294357,57793,2025-01-29T17:30:00+05:30,Home,Stable,See fictional discharge medication plan,Attend follow-up review,15/02/2025 12:00:00
+651177,306184,170896,08/05/2025 10:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,29/05/2025 10:00:00
+687791,781769,905042,07/08/2025 17:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,14/08/2025 17:00:00
+548670,290386,302939,30/11/2025 14:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,10/12/2025 14:00:00
+294628,356559,514120,02/03/2026 10:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,11/03/2026 10:00:00
+892873,778000,889006,02/02/2025 09:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,09/02/2025 09:00:00
+492332,67473,94735,12/05/2025 10:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,30/05/2025 10:00:00
+831942,144770,903036,13/08/2025 11:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,23/08/2025 11:00:00
+494685,353035,905042,16/11/2025 08:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,06/12/2025 08:00:00
+187883,231859,105715,03/03/2026 08:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,22/03/2026 08:00:00
+317787,148280,927657,28/01/2025 19:00:00,Home,Stable,See fictional discharge medication plan,,08/02/2025 19:00:00
+152905,,170896,19/05/2025 09:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,06/06/2025 09:00:00
+376841,708729,812908,24/08/2025 13:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,13/09/2025 13:00:00
+204969,891230,94735,27/11/2025 08:00:00,Rehabilitation  ,Improved,See fictional discharge medication plan,Attend follow-up review,06/12/2025 08:00:00
+867576,472441,105715,18/02/2026 06:00:00,Home,Stable,See fictional discharge medication plan,,03/03/2026 06:00:00
+667090,622963,519209,07/01/2025 12:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,18/01/2025 12:00:00
+221064,46330,514120,16/04/2025 14:00:00,Rehabilitation  ,Improved,See fictional discharge medication plan,Attend follow-up review,07/05/2025 14:00:00
+291655,288581,903036,12/08/2025 12:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,20/08/2025 12:00:00
+845550,783524,489154,26/11/2025 18:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,07/12/2025 18:00:00
+311058,656791,903258,24/01/2025 14:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,04/02/2025 14:00:00
+47828,46145,936595,11/05/2025 13:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,01/06/2025 13:00:00
+894928,457121,927542,08/08/2025 08:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,16/08/2025 08:00:00
+168892,112075,889006,12/11/2025 14:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,01/12/2025 14:00:00
+803611,159857,991907,08/03/2026 09:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,25/03/2026 09:00:00
+413922,924184,778316,03/02/2025 08:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,18/02/2025 08:00:00
+916342,555564,812908,18/04/2025 20:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,07/05/2025 20:00:00
+198849,99984,302939,05/09/2025 10:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,23/09/2025 10:00:00
+10845,162827,991907,19/11/2025 12:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,02/12/2025 12:00:00
+549471,862099,493485,16/03/2026 12:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,06/04/2026 12:00:00
+441041,689668,170896,08/01/2025 10:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,17/01/2025 10:00:00
+44830,866095,927657,2025-02-30,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,01/05/2025 13:00:00
+924001,773620,866778,06/08/2025 10:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,25/08/2025 10:00:00
+315000,520427,738877,12/11/2025 14:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,01/12/2025 14:00:00
+445442,576253,367209,20/03/2026 08:00:00,Mortuary,Deceased,,,
+568510,562714,927657,08/02/2025 07:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,28/02/2025 07:00:00
+814188,162015,514120,21/05/2025 10:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,07/06/2025 10:00:00
+797424,899929,802867,2025-02-30,Home,Stable,See fictional discharge medication plan,Attend follow-up review,14/08/2025 07:00:00
+679029,748615,903036,07/11/2025 08:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,14/11/2025 08:00:00
+877168,876792,519209,21/02/2026 13:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,08/03/2026 13:00:00
+531389,735178,905042,15/01/2025 13:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,23/01/2025 13:00:00
+386151,763587,927657,01/05/2025 14:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,20/05/2025 14:00:00
+198467,596811,227477,11/08/2025 22:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,28/08/2025 22:00:00
+952863,386032,489154,16/12/2025 15:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,23/12/2025 15:00:00
+845755,695375,519209,18/03/2026 12:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,05/04/2026 12:00:00
+454485,869766,927657,2025-02-30,Home,Improved,See fictional discharge medication plan,Attend follow-up review,12/02/2025 12:00:00
+925803,371928,771240,03/05/2025 13:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,24/05/2025 13:00:00
+785201,997150,903258,2025-08-11T18:30:00+05:30,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,18/08/2025 13:00:00
+639026,33904,94735,26/11/2025 09:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,09/12/2025 09:00:00
+291940,770474,105715,27/02/2026 10:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,08/03/2026 10:00:00
+105647,233969,105715,not-a-date,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,18/02/2025 17:00:00
+408788,841061,94735,09/05/2025 11:00:00,Home,Improved,See fictional discharge medication plan,,26/05/2025 11:00:00
+16682,603343,367209,08/08/2025 09:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,19/08/2025 09:00:00
+145601,690947,96831,2025-02-30,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,24/12/2025 06:00:00
+989687,,937192,13/03/2026 09:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,21/03/2026 09:00:00
+455393,776659,514120,15/01/2025 09:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,04/02/2025 09:00:00
+508973,361668,927657,17/05/2025 11:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,04/06/2025 11:00:00
+644851,346262,493485,02/08/2025 10:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,21/08/2025 10:00:00
+531282,974417,489154,24/11/2025 16:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,13/12/2025 16:00:00
+277160,286972,866778,28/02/2026 10:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,07/03/2026 10:00:00
+161611,718320,937192,03/04/05 08:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,09/03/2025 07:00:00
+969691,581494,170896,13/05/2025 08:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,20/05/2025 08:00:00
+453718,351912,203597,03/04/05 08:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,24/08/2025 14:00:00
+292777,950257,802867,10/11/2025 09:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,21/11/2025 09:00:00
+65298,701941,738877,09/02/2026 14:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,26/02/2026 14:00:00
+58254,377080,496137,30/03/2026 19:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,09/04/2026 19:00:00
+919676,315297,991907,18/06/2025 13:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,01/07/2025 13:00:00
+695908,875539,514120,12/07/2025 11:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,22/07/2025 11:00:00
+73991,876248,489154,05/02/2025 10:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,23/02/2025 10:00:00
+165338,782445,170896,14/10/2025 10:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,29/10/2025 10:00:00
+259832,516306,991907,26/09/2025 06:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,09/10/2025 06:00:00
+963073,376584,812908,13/05/2026 11:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,20/05/2026 11:00:00
+521112,997633,936595,18/11/2025 09:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,29/11/2025 09:00:00
+504159,529613,105715,06/02/2026 00:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,17/02/2026 00:00:00
+658884,953534,991907,05/04/2026 12:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,24/04/2026 12:00:00
+273691,603911,672774,21/06/2026 08:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,03/07/2026 08:00:00
+898288,413534,96831,07/11/2025 12:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,26/11/2025 12:00:00
+711059,989735,812908,21/02/2026 13:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,08/03/2026 13:00:00
+945737,791184,927657,27/06/2025 09:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,14/07/2025 09:00:00
+742359,131898,105715,29/01/2025 14:00:00,Mortuary,Deceased,,,
+590899,623113,889006,09/07/2025 23:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,21/07/2025 23:00:00
+748056,297950,203597,16/03/2025 11:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,06/04/2025 11:00:00
+791436,676962,496137,23/09/2025 09:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,04/10/2025 09:00:00
+118359,116153,937192,26/01/2025 08:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,12/02/2025 08:00:00
+423558,209321,302939,08/12/2025 08:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,24/12/2025 08:00:00
+742509,208246,514120,06/07/2025 09:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,19/07/2025 09:00:00
+303530,232580,936595,29/01/2026 13:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,07/02/2026 13:00:00
+79820,638937,738877,14/05/2026 16:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,02/06/2026 16:00:00
+206073,216485,812908,18/09/2025 11:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,30/09/2025 11:00:00
+973405,682092,493485,06/05/2026 10:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,18/05/2026 10:00:00
+25474,964952,493485,2025-06-30T05:00:00-04:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,16/07/2025 09:00:00
+26525,761725,94735,28/09/2025 10:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,13/10/2025 10:00:00
+539562,114185,519209,02/07/2025 11:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,11/07/2025 11:00:00
+230298,324265,496137,13/10/2025 13:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,29/10/2025 13:00:00
+778509,845375,203597,12/03/2025 20:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,24/03/2025 20:00:00
+46070,933848,905042,13/10/2025 07:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,29/10/2025 07:00:00
+552837,45657,866778,11/03/2026 09:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,30/03/2026 09:00:00
+804432,373964,672774,17/05/2026 09:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,24/05/2026 09:00:00
+745895,667734,227477,08/02/2025 12:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,25/02/2025 12:00:00
+787452,838923,927657,19/01/2026 10:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,01/02/2026 10:00:00
+843240,718771,991907,07/07/2026 10:00:00,Mortuary,Deceased,,,
+685672,634737,778316,16/02/2025 17:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,04/03/2025 17:00:00
+452201,308649,802867,28/07/2026 10:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,06/08/2026 10:00:00
+626875,12405,170896,15/04/2026 09:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,29/04/2026 09:00:00
+790612,126893,802867,03/04/05 08:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,04/02/2026 08:00:00
+39395,970570,672774,02/08/2025 12:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,17/08/2025 12:00:00
+510716,202642,302939,28/02/2026 12:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,16/03/2026 12:00:00
+280356,132668,905042,11/05/2025 11:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,21/05/2025 11:00:00
+648505,770988,903258,04/11/2025 11:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,24/11/2025 11:00:00
+143348,719536,936595,29/11/2025 18:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,09/12/2025 18:00:00
+413369,640880,94735,2026-05-19T07:00:00-04:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,01/06/2026 11:00:00
+236253,780866,367209,21/07/2025 13:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,06/08/2025 13:00:00
+849021,453301,519209,30/07/2025 09:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,20/08/2025 09:00:00
+719208,895101,493485,30/05/2025 13:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,19/06/2025 13:00:00
+234919,763905,866778,07/05/2025 10:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,20/05/2025 10:00:00
+588893,61257,738877,15/05/2026 08:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,24/05/2026 08:00:00
+710872,219782,94735,12/02/2026 16:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,23/02/2026 16:00:00
+806203,936204,936595,01/08/2026 09:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,20/08/2026 09:00:00
+190136,681993,936595,05/06/2026 13:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,26/06/2026 13:00:00
+382398,706442,802867,27/04/2025 09:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,05/05/2025 09:00:00
+964023,944316,94735,27/05/2025 12:00:00,Mortuary,Deceased,,,
+465559,858525,927542,03/08/2025 12:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,18/08/2025 12:00:00
+606917,227084,170896,03/05/2026 12:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,13/05/2026 12:00:00
+884551,718000,903036,05/11/2025 00:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,25/11/2025 00:00:00
+605904,301268,105715,11/05/2026 08:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,25/05/2026 08:00:00
+460589,864916,96831,09/04/2026 10:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,26/04/2026 10:00:00
+473387,825083,802867,26/04/2026 06:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,08/05/2026 06:00:00
+717554,567452,489154,29/03/2026 10:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,06/04/2026 10:00:00
+992035,207833,738877,17/07/2025 12:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,04/08/2025 12:00:00
+684956,26669,493485,2025-02-30,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,25/01/2025 10:00:00
+547308,720048,203597,27/04/2025 18:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,18/05/2025 18:00:00
+672744,291075,905042,23/01/2026 10:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,04/02/2026 10:00:00
+303809,301034,493485,25/02/2025 13:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,09/03/2025 13:00:00
+144541,419303,927657,25/10/2025 12:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,09/11/2025 12:00:00
+420527,459041,738877,10/09/2025 14:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,24/09/2025 14:00:00
+572969,924178,496137,13/01/2025 13:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,24/01/2025 13:00:00
+592949,748295,170896,25/07/2025 06:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,04/08/2025 06:00:00
+39155,299280,514120,23/01/2025 22:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,01/02/2025 22:00:00
+881041,283581,496137,15/11/2025 13:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,06/12/2025 13:00:00
+393952,993955,927542,22/07/2026 12:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,03/08/2026 12:00:00
+897744,768634,94735,06/05/2026 10:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,14/05/2026 10:00:00
+400458,54742,489154,2025-02-30,Mortuary,Deceased,,,
+841890,350047,496137,20/07/2025 11:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,05/08/2025 11:00:00
+574334,198004,672774,08/02/2026 09:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,18/02/2026 09:00:00
+482429,802970,94735,16/02/2025 09:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,01/03/2025 09:00:00
+790024,801323,57793,29/03/2025 19:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,18/04/2025 19:00:00
+436262,924131,738877,05/02/2026 14:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,19/02/2026 14:00:00
+215345,167128,96831,30/04/2026 15:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,16/05/2026 15:00:00
+274948,935351,367209,28/05/2025 10:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,12/06/2025 10:00:00
+465523,199341,903258,12/07/2025 14:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,30/07/2025 14:00:00
+384514,78908,866778,11/04/2025 10:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,21/04/2025 10:00:00
+752955,613828,493485,10/06/2026 10:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,17/06/2026 10:00:00
+178243,527168,672774,13/01/2026 20:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,27/01/2026 20:00:00
+821542,746827,57793,13/08/2025 11:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,27/08/2025 11:00:00
+406539,779947,94735,28/04/2026 14:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,07/05/2026 14:00:00
+329477,673643,57793,18/03/2025 11:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,26/03/2025 11:00:00
+491567,66843,936595,04/02/2026 14:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,21/02/2026 14:00:00
+553352,352260,94735,07/06/2025 11:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,14/06/2025 11:00:00
+40495,698778,802867,08/06/2026 12:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,17/06/2026 12:00:00
+867227,80237,203597,12/04/2026 21:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,23/04/2026 21:00:00
+552783,510959,302939,12/06/2025 14:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,19/06/2025 14:00:00
+129556,799201,514120,10/01/2026 07:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,27/01/2026 07:00:00
+604450,876738,927657,04/07/2025 13:00:00,Mortuary,Deceased,,,
+894165,383657,802867,30/05/2025 14:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,18/06/2025 14:00:00
+861176,520710,991907,12/01/2026 07:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,20/01/2026 07:00:00
+762894,491280,96831,24/02/2025 10:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,05/03/2025 10:00:00
+388251,668457,367209,09/02/2025 20:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,18/02/2025 20:00:00
+611196,531903,905042,05/02/2026 10:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,22/02/2026 10:00:00
+944993,445022,927542,31/10/2025 10:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,19/11/2025 10:00:00
+401312,291657,57793,02/03/2026 12:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,09/03/2026 12:00:00
+554444,46060,367209,07/02/2026 09:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,24/02/2026 09:00:00
+86342,397092,493485,06/01/2026 07:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,23/01/2026 07:00:00
+958196,118804,802867,26/01/2025 13:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,11/02/2025 13:00:00
+233693,355670,96831,29/12/2025 00:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,06/01/2026 00:00:00
+591816,572942,905042,28/11/2025 11:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,06/12/2025 11:00:00
+249479,319752,991907,08/10/2025 11:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,22/10/2025 11:00:00
+614088,892575,771240,08/03/2025 14:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,29/03/2025 14:00:00
+570687,824688,302939,26/06/2026 07:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,09/07/2026 07:00:00
+396736,370165,519209,14/09/2025 11:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,24/09/2025 11:00:00
+150430,413234,302939,07/10/2025 07:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,22/10/2025 07:00:00
+944201,63685,170896,03/07/2025 11:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,12/07/2025 11:00:00
+589718,629101,514120,29/01/2026 19:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,09/02/2026 19:00:00
+442134,376036,514120,19/07/2025 11:00:00,Mortuary,Deceased,,,
+475711,999821,514120,14/04/2025 12:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,05/05/2025 12:00:00
+477538,290988,866778,27/11/2025 12:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,17/12/2025 12:00:00
+685993,575101,493485,05/03/2026 11:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,19/03/2026 11:00:00
+630599,726155,927657,09/11/2025 13:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,29/11/2025 13:00:00
+536722,853458,514120,04/03/2025 13:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,21/03/2025 13:00:00
+168395,643807,738877,24/01/2025 18:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,05/02/2025 18:00:00
+241264,241223,991907,11/05/2026 10:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,23/05/2026 10:00:00
+912656,374965,203597,01/06/2026 12:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,16/06/2026 12:00:00
+90610,247824,514120,11/07/2026 08:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,23/07/2026 08:00:00
+531208,51372,227477,30/03/2025 06:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,07/04/2025 06:00:00
+772220,628033,514120,15/11/2025 09:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,26/11/2025 09:00:00
+541946,185821,991907,07/07/2025 14:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,16/07/2025 14:00:00
+537089,912377,57793,12/11/2025 21:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,28/11/2025 21:00:00
+660141,528911,802867,27/05/2025 11:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,13/06/2025 11:00:00
+420216,101305,519209,28/04/2025 07:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,09/05/2025 07:00:00
+776245,18518,738877,22/04/2026 12:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,06/05/2026 12:00:00
+939912,830594,203597,22/11/2025 12:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,06/12/2025 12:00:00
+423743,562406,866778,13/07/2025 10:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,20/07/2025 10:00:00
+650640,156146,738877,11/10/2025 10:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,26/10/2025 10:00:00
+622979,693574,519209,27/05/2026 23:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,07/06/2026 23:00:00
+458983,494906,227477,2025-09-06T15:30:00+05:30,Mortuary,Deceased,,,
+185140,155756,203597,29/12/2025 10:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,06/01/2026 10:00:00
+84908,404932,738877,03/06/2026 10:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,20/06/2026 10:00:00
+110364,145787,866778,20/03/2025 13:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,04/04/2025 13:00:00
+595984,698594,778316,17/12/2025 10:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,27/12/2025 10:00:00
+281327,419783,672774,25/01/2025 10:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,05/02/2025 10:00:00
+342808,169043,514120,22/02/2025 22:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,01/03/2025 22:00:00
+95196,444661,57793,17/05/2025 12:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,04/06/2025 12:00:00
+159560,200631,519209,2026-07-14T14:30:00+05:30,Home,Improved,See fictional discharge medication plan,Attend follow-up review,22/07/2026 09:00:00
+655836,810820,812908,05/05/2026 08:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,22/05/2026 08:00:00
+865800,324003,672774,17/01/2026 12:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,29/01/2026 12:00:00
+578620,267754,105715,05/04/2025 09:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,25/04/2025 09:00:00
+135835,455522,227477,15/12/2025 14:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,22/12/2025 14:00:00
+317421,49128,496137,16/08/2025 09:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,25/08/2025 09:00:00
+831239,871648,302939,01/12/2025 17:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,19/12/2025 17:00:00
+779379,237624,57793,01/05/2026 11:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,18/05/2026 11:00:00
+390669,613146,905042,05/09/2025 11:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,23/09/2025 11:00:00
+633065,648957,94735,24/05/2026 07:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,10/06/2026 07:00:00
+73648,535769,991907,31/05/2026 07:00:00,Home  ,Improved,See fictional discharge medication plan,Attend follow-up review,10/06/2026 07:00:00
+50321,761576,227477,02/02/2025 09:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,16/02/2025 09:00:00
+102929,13567,812908,27/01/2026 10:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,11/02/2026 10:00:00
+184181,733933,802867,25/01/2026 06:00:00,Mortuary,Deceased,,,
+989963,904963,738877,31/01/2026 09:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,10/02/2026 09:00:00
+652056,460197,778316,18/08/2025 10:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,08/09/2025 10:00:00
+23016,504851,489154,27/03/2026 10:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,09/04/2026 10:00:00
+264809,541057,889006,09/01/2026 11:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,17/01/2026 11:00:00
+239885,163614,927657,2025-06-26T16:30:00+05:30,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,03/07/2025 11:00:00
+635329,834757,927542,22/04/2025 11:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,13/05/2025 11:00:00
+919282,629043,936595,14/05/2025 16:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,31/05/2025 16:00:00
+28872,398205,903036,24/10/2025 09:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,03/11/2025 09:00:00
+849586,42020,302939,27/05/2025 10:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,10/06/2025 10:00:00
+158040,161517,937192,18/08/2025 12:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,07/09/2025 12:00:00
+745749,403081,889006,04/07/2025 11:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,15/07/2025 11:00:00
+96024,172558,866778,17/12/2025 09:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,25/12/2025 09:00:00
+149744,865863,936595,06/02/2025 06:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,16/02/2025 06:00:00
+665863,431353,812908,19/03/2026 19:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,28/03/2026 19:00:00
+757099,221749,812908,23/06/2025 11:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,04/07/2025 11:00:00
+987716,926072,802867,01/01/2026 08:00:00,Rehabilitation,Improved,See fictional discharge medication plan,,15/01/2026 08:00:00
+780328,785891,496137,26/12/2025 12:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,15/01/2026 12:00:00
+633389,,778316,30/05/2025 08:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,20/06/2025 08:00:00
+889757,169209,889006,19/02/2026 09:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,27/02/2026 09:00:00
+720562,696281,771240,12/01/2025 06:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,28/01/2025 06:00:00
+537050,645956,738877,13/04/2025 19:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,26/04/2025 19:00:00
+147045,192149,227477,18/04/2026 12:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,28/04/2026 12:00:00
+103274,632945,227477,16/11/2025 11:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,05/12/2025 11:00:00
+718142,129595,802867,17/06/2025 08:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,07/07/2025 08:00:00
+536219,862824,778316,10/03/2026 08:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,21/03/2026 08:00:00
+59285,814717,991907,16/05/2025 10:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,03/06/2025 10:00:00
+783444,568016,866778,30/08/2025 10:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,19/09/2025 10:00:00
+44968,942611,903258,03/03/2026 10:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,11/03/2026 10:00:00
+467420,173100,778316,11/08/2025 21:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,25/08/2025 21:00:00
+346962,527663,489154,02/10/2025 06:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,22/10/2025 06:00:00
+437019,415377,889006,06/08/2025 08:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,23/08/2025 08:00:00
+117398,949758,672774,26/12/2025 12:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,11/01/2026 12:00:00
+429904,927532,170896,10/05/2025 08:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,19/05/2025 08:00:00
+567048,797253,96831,06/04/2026 13:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,23/04/2026 13:00:00
+82595,376181,802867,19/05/2026 13:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,30/05/2026 13:00:00
+435313,469833,927542,10/02/2025 21:00:00,Rehabilitation,Stable,See fictional discharge medication plan,,25/02/2025 21:00:00
+48365,39835,802867,12/11/2025 11:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,01/12/2025 11:00:00
+478729,676616,738877,03/04/2026 09:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,24/04/2026 09:00:00
+435378,72960,771240,15/12/2025 13:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,05/01/2026 13:00:00
+58128,357951,889006,04/07/2026 07:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,16/07/2026 07:00:00
+554490,500400,302939,23/01/2025 11:00:00,Mortuary,Deceased,,,
+36790,598538,778316,03/04/05 08:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,25/08/2025 12:00:00
+169973,507113,771240,24/09/2025 20:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,13/10/2025 20:00:00
+196452,294827,496137,28/04/2026 14:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,15/05/2026 14:00:00
+764903,740206,496137,06/06/2025 09:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,15/06/2025 09:00:00
+535814,610761,905042,16/03/2025 10:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,01/04/2025 10:00:00
+205611,912474,778316,17/01/2026 08:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,02/02/2026 08:00:00
+246022,296272,94735,25/02/2026 08:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,15/03/2026 08:00:00
+218374,471899,866778,19/04/2025 09:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,30/04/2025 09:00:00
+428448,365577,812908,28/11/2025 23:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,12/12/2025 23:00:00
+384149,523215,672774,15/04/2026 10:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,24/04/2026 10:00:00
+261807,406938,812908,10/11/2025 11:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,18/11/2025 11:00:00
+472618,554382,57793,03/04/05 08:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,25/07/2026 10:00:00
+822210,849272,493485,09/03/2025 10:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,23/03/2025 10:00:00
+392210,815650,493485,26/06/2025 08:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,11/07/2025 08:00:00
+647171,294951,94735,05/04/2025 07:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,15/04/2025 07:00:00
+154586,449245,367209,2026-05-24T05:30:00+05:30,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,05/06/2026 00:00:00
+654544,462065,367209,16/06/2026 11:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,03/07/2026 11:00:00
+169465,353093,889006,14/10/2025 13:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,03/11/2025 13:00:00
+670202,627192,57793,09/05/2026 13:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,22/05/2026 13:00:00
+638122,224080,936595,27/01/2026 13:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,04/02/2026 13:00:00
+872440,927779,496137,20/02/2025 09:00:00,Mortuary,Deceased,,,
+826037,92882,738877,07/05/2026 13:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,18/05/2026 13:00:00
+527573,470120,302939,23/12/2025 13:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,02/01/2026 13:00:00
+967602,934096,936595,14/04/2025 20:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,02/05/2025 20:00:00
+220110,942139,778316,03/04/05 08:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,23/01/2026 12:00:00
+594527,960928,771240,22/04/2026 11:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,02/05/2026 11:00:00
+642208,53691,802867,31/05/2026 09:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,10/06/2026 09:00:00
+497059,458261,227477,06/11/2025 13:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,21/11/2025 13:00:00
+635780,287206,927657,16/04/2026 14:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,26/04/2026 14:00:00
+695153,961674,936595,22/07/2025 11:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,03/08/2025 11:00:00
+372187,534322,302939,13/01/2025 17:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,20/01/2025 17:00:00
+754010,483099,496137,24/09/2025 11:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,12/10/2025 11:00:00
+19662,510149,672774,15/06/2026 06:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,03/07/2026 06:00:00
+584522,981129,812908,22/07/2025 11:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,05/08/2025 11:00:00
+993314,672135,94735,26/04/2025 07:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,14/05/2025 07:00:00
+705770,911006,489154,10/01/2026 11:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,31/01/2026 11:00:00
+986950,263425,927542,06/03/2026 13:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,23/03/2026 13:00:00
+567080,221499,903036,31/05/2025 01:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,21/06/2025 01:00:00
+973925,309472,991907,29/05/2025 08:00:00,Home  ,Stable,See fictional discharge medication plan,Attend follow-up review,11/06/2025 08:00:00
+191767,,105715,11/03/2025 11:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,30/03/2025 11:00:00
+447813,731967,802867,14/06/2026 13:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,27/06/2026 13:00:00
+816257,760987,866778,08/08/2026 10:00:00,Mortuary,Deceased,,,
+49245,729167,493485,15/09/2025 09:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,26/09/2025 09:00:00
+659494,103063,94735,26/01/2026 11:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,04/02/2026 11:00:00
+224400,666168,496137,05/12/2025 22:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,19/12/2025 22:00:00
+280423,629503,302939,25/03/2026 09:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,07/04/2026 09:00:00
+839491,604511,778316,30/04/2026 07:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,21/05/2026 07:00:00
+15661,93960,94735,30/07/2026 11:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,18/08/2026 11:00:00
+494231,374664,519209,14/11/2025 10:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,29/11/2025 10:00:00
+97114,779949,771240,03/03/2026 11:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,16/03/2026 11:00:00
+147350,225999,203597,10/01/2026 08:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,29/01/2026 08:00:00
+78007,516296,937192,24/05/2026 21:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,10/06/2026 21:00:00
+778222,261132,367209,03/08/2025 14:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,12/08/2025 14:00:00
+679268,817162,489154,21/06/2026 09:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,03/07/2026 09:00:00
+484729,690922,105715,17/01/2025 12:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,30/01/2025 12:00:00
+941589,481390,96831,04/11/2025 15:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,18/11/2025 15:00:00
+643075,649646,227477,26/06/2025 09:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,06/07/2025 09:00:00
+436712,387525,903258,12/06/2025 10:00:00,Rehabilitation,Stable,See fictional discharge medication plan,,23/06/2025 10:00:00
+557633,328084,778316,23/05/2025 11:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,01/06/2025 11:00:00
+73167,47261,903036,12/03/2025 23:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,31/03/2025 23:00:00
+472033,91095,519209,29/09/2025 07:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,12/10/2025 07:00:00
+685207,625390,889006,11/06/2025 10:00:00,Mortuary,Deceased,,,
+543364,194201,367209,not-a-date,Home,Stable,See fictional discharge medication plan,Attend follow-up review,12/03/2026 12:00:00
+728166,61118,302939,07/07/2025 10:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,25/07/2025 10:00:00
+60498,26479,927542,20/10/2025 13:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,31/10/2025 13:00:00
+480355,671049,496137,05/10/2025 11:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,16/10/2025 11:00:00
+641957,34958,94735,21/02/2026 18:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,09/03/2026 18:00:00
+20878,279089,936595,13/01/2026 14:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,27/01/2026 14:00:00
+171029,756812,170896,06/11/2025 13:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,27/11/2025 13:00:00
+860742,553933,105715,21/10/2025 11:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,07/11/2025 11:00:00
+311966,929593,489154,04/07/2026 12:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,17/07/2026 12:00:00
+269975,275550,903036,21/12/2025 08:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,04/01/2026 08:00:00
+976284,836076,493485,24/05/2025 11:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,10/06/2025 11:00:00
+242682,299921,496137,02/05/2025 22:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,09/05/2025 22:00:00
+249875,697238,771240,07/09/2025 11:00:00,Rehabilitation,Stable,See fictional discharge medication plan,,19/09/2025 11:00:00
+403567,978383,937192,20/04/2026 12:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,10/05/2026 12:00:00
+362100,613863,927657,10/09/2025 08:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,28/09/2025 08:00:00
+256997,509576,203597,2025-02-30,Home,Improved,See fictional discharge medication plan,Attend follow-up review,08/05/2026 12:00:00
+896714,660909,227477,not-a-date,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,22/12/2025 09:00:00
+709161,699934,889006,23/09/2025 06:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,10/10/2025 06:00:00
+385264,64622,672774,25/12/2025 18:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,14/01/2026 18:00:00
+90846,127365,927657,22/09/2025 09:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,07/10/2025 09:00:00
+275137,673878,105715,09/11/2025 14:00:00,Mortuary,Deceased,,,
+72459,935284,496137,23/11/2025 12:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,06/12/2025 12:00:00
+442289,600133,812908,24/08/2025 09:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,14/09/2025 09:00:00
+179363,599693,519209,14/04/2026 11:00:00,Home,Stable,See fictional discharge medication plan,,26/04/2026 11:00:00
+502244,150574,519209,28/08/2025 09:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,05/09/2025 09:00:00
+674439,415590,905042,31/03/2026 17:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,13/04/2026 17:00:00
+389979,706683,493485,22/12/2025 08:00:00,Rehabilitation  ,Improved,See fictional discharge medication plan,Attend follow-up review,04/01/2026 08:00:00
+189888,42702,927657,25/05/2025 14:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,01/06/2025 14:00:00
+189093,901325,778316,04/06/2026 14:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,17/06/2026 14:00:00
+355950,295065,302939,30/08/2025 14:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,19/09/2025 14:00:00
+257243,476101,203597,08/11/2025 10:00:00,Rehabilitation,Stable,See fictional discharge medication plan,Attend follow-up review,25/11/2025 10:00:00
+54527,914921,203597,18/12/2025 11:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,02/01/2026 11:00:00
+13889,340593,105715,18/11/2025 10:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,25/11/2025 10:00:00
+783766,730134,771240,16/10/2025 18:00:00,Rehabilitation,Improved,See fictional discharge medication plan,Attend follow-up review,28/10/2025 18:00:00
+475711,999821,514120,14/04/2025 12:00:00,Home,Improved,See fictional discharge medication plan,Attend follow-up review,05/05/2025 12:00:00
+778509,845375,203597,12/03/2025 20:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,24/03/2025 20:00:00
+494231,374664,519209,14/11/2025 10:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,29/11/2025 10:00:00
+764903,740206,496137,06/06/2025 09:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,15/06/2025 09:00:00
+552837,45657,866778,11/03/2026 09:00:00,Home,Stable,See fictional discharge medication plan,Attend follow-up review,30/03/2026 09:00:00

@@ -1,0 +1,1291 @@
+<?xml version='1.0' encoding='utf-8'?>
+<records>
+  <record>
+    <procedure_id>996737</procedure_id>
+    <admission_id>580003</admission_id>
+    <professional_id>641618</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-01-30 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>277980</procedure_id>
+    <admission_id>855416</admission_id>
+    <professional_id>414879</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-08-18 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>27419</procedure_id>
+    <admission_id>98819</admission_id>
+    <professional_id>414879</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-10-23 17:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>243482</procedure_id>
+    <admission_id>21424</admission_id>
+    <professional_id>113266</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-04-11 09:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>797367</procedure_id>
+    <admission_id>574741</admission_id>
+    <professional_id>414879</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>not-a-date</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>952555</procedure_id>
+    <admission_id>875814</admission_id>
+    <professional_id>196629</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-08-19 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>460979</procedure_id>
+    <admission_id>396536</admission_id>
+    <professional_id>113266</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-11-14 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>723718</procedure_id>
+    <admission_id>102391</admission_id>
+    <professional_id>414879</professional_id>
+    <procedure_type>Appendectomy  </procedure_type>
+    <procedure_datetime>2025-04-29 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>915961</procedure_id>
+    <admission_id>17659</admission_id>
+    <professional_id>299532</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-01-14 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>392601</procedure_id>
+    <admission_id>66917</admission_id>
+    <professional_id>641618</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2026-02-26 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>594829</procedure_id>
+    <admission_id>249531</admission_id>
+    <professional_id>73259</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-01-19 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>517438</procedure_id>
+    <admission_id>747182</admission_id>
+    <professional_id>319608</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-11-14 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>347524</procedure_id>
+    <admission_id>835399</admission_id>
+    <professional_id>73259</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-07-27 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>275446</procedure_id>
+    <admission_id>354597</admission_id>
+    <professional_id>414879</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-04-13 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>112256</procedure_id>
+    <admission_id>819778</admission_id>
+    <professional_id>73259</professional_id>
+    <procedure_type>Appendectomy  </procedure_type>
+    <procedure_datetime>2025-01-10 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>225257</procedure_id>
+    <admission_id>601256</admission_id>
+    <professional_id>602031</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-02-23 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>240989</procedure_id>
+    <admission_id>386274</admission_id>
+    <professional_id>894957</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-04-27 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>761257</procedure_id>
+    <admission_id>776374</admission_id>
+    <professional_id>951099</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-11-03 13:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>338393</procedure_id>
+    <admission_id>891955</admission_id>
+    <professional_id>113266</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-08-02 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>657260</procedure_id>
+    <admission_id>602827</admission_id>
+    <professional_id>894957</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-04-24 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>384309</procedure_id>
+    <admission_id>556589</admission_id>
+    <professional_id>894957</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-07-25 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>729026</procedure_id>
+    <admission_id>598615</admission_id>
+    <professional_id>73259</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-01-29 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>623548</procedure_id>
+    <admission_id>235058</admission_id>
+    <professional_id>113266</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2026-02-19 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>847154</procedure_id>
+    <admission_id>241181</admission_id>
+    <professional_id>73259</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-05-10 13:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>295390</procedure_id>
+    <admission_id>705685</admission_id>
+    <professional_id>414879</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-11-04 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>915876</procedure_id>
+    <admission_id>236895</admission_id>
+    <professional_id>602031</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-08-09T17:30:00+05:30</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>929763</procedure_id>
+    <admission_id>71363</admission_id>
+    <professional_id>951099</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-11-24 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>512918</procedure_id>
+    <admission_id>676088</admission_id>
+    <professional_id>113266</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-05-09 13:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>638501</procedure_id>
+    <admission_id>416405</admission_id>
+    <professional_id>641618</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-11-11 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>546905</procedure_id>
+    <admission_id>219640</admission_id>
+    <professional_id>602031</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-01-10 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>841491</procedure_id>
+    <admission_id>393278</admission_id>
+    <professional_id>113266</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-02-19 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>435503</procedure_id>
+    <admission_id>294357</admission_id>
+    <professional_id>319608</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-01-28 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>472151</procedure_id>
+    <admission_id>290386</admission_id>
+    <professional_id>414879</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-11-26 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>282453</procedure_id>
+    <admission_id>144770</admission_id>
+    <professional_id>73259</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-02-30</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>685900</procedure_id>
+    <admission_id>785370</admission_id>
+    <professional_id>73259</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-04-30 13:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>61728</procedure_id>
+    <admission_id>708729</admission_id>
+    <professional_id>641618</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-07-31 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>853343</procedure_id>
+    <admission_id>622963</admission_id>
+    <professional_id>641618</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-01-28 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>121928</procedure_id>
+    <admission_id>95575</admission_id>
+    <professional_id>299532</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2026-10-17 18:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>815957</procedure_id>
+    <admission_id>112075</admission_id>
+    <professional_id>894957</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-11-18 13:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>245379</procedure_id>
+    <admission_id>159857</admission_id>
+    <professional_id>951099</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-03-03 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>535792</procedure_id>
+    <admission_id>924184</admission_id>
+    <professional_id>894957</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-01-02 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>798127</procedure_id>
+    <admission_id>99984</admission_id>
+    <professional_id>299532</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-08-10 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>244652</procedure_id>
+    <admission_id>866095</admission_id>
+    <professional_id>414879</professional_id>
+    <procedure_type null="true" />
+    <procedure_datetime>2025-04-24 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>755928</procedure_id>
+    <admission_id>520427</admission_id>
+    <professional_id>113266</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-11-27 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>272509</procedure_id>
+    <admission_id>562714</admission_id>
+    <professional_id>319608</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-01-05 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>898493</procedure_id>
+    <admission_id>748615</admission_id>
+    <professional_id>602031</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-10-29 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>62775</procedure_id>
+    <admission_id>876792</admission_id>
+    <professional_id>894957</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-02-17 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>275600</procedure_id>
+    <admission_id>386032</admission_id>
+    <professional_id>894957</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-11-12 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>554073</procedure_id>
+    <admission_id>997150</admission_id>
+    <professional_id>319608</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-08-16 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>77809</procedure_id>
+    <admission_id>33904</admission_id>
+    <professional_id>73259</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-11-05 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>618572</procedure_id>
+    <admission_id>841061</admission_id>
+    <professional_id>641618</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-04-13 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>206718</procedure_id>
+    <admission_id>47479</admission_id>
+    <professional_id>299532</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-02-23 13:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>145159</procedure_id>
+    <admission_id>776659</admission_id>
+    <professional_id>196629</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-01-12 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>810820</procedure_id>
+    <admission_id>346262</admission_id>
+    <professional_id>894957</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-08-09 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>703547</procedure_id>
+    <admission_id>286972</admission_id>
+    <professional_id>951099</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2026-02-08 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>859230</procedure_id>
+    <admission_id>950257</admission_id>
+    <professional_id>951099</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-10-28 13:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>849015</procedure_id>
+    <admission_id>237369</admission_id>
+    <professional_id>73259</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2026-10-24 17:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>304185</procedure_id>
+    <admission_id>315297</admission_id>
+    <professional_id>894957</professional_id>
+    <procedure_type>Appendectomy  </procedure_type>
+    <procedure_datetime>2025-01-09 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>946534</procedure_id>
+    <admission_id>876248</admission_id>
+    <professional_id>113266</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-05-12 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>65499</procedure_id>
+    <admission_id>516306</admission_id>
+    <professional_id>641618</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-07-05 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>68161</procedure_id>
+    <admission_id>419207</admission_id>
+    <professional_id>641618</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2026-10-12 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>917834</procedure_id>
+    <admission_id>413534</admission_id>
+    <professional_id>951099</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-11-17 13:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>351074</procedure_id>
+    <admission_id>989735</admission_id>
+    <professional_id>894957</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-01-27 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>89636</procedure_id>
+    <admission_id>297950</admission_id>
+    <professional_id>319608</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-04-08 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>405865</procedure_id>
+    <admission_id>116153</admission_id>
+    <professional_id>951099</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>03/04/05 08:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>563523</procedure_id>
+    <admission_id>209321</admission_id>
+    <professional_id>641618</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-06-12 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>816990</procedure_id>
+    <admission_id>216485</admission_id>
+    <professional_id>894957</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2026-02-07 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>671006</procedure_id>
+    <admission_id>761725</admission_id>
+    <professional_id>641618</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-01-26 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>86082</procedure_id>
+    <admission_id>811865</admission_id>
+    <professional_id>641618</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>not-a-date</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>46109</procedure_id>
+    <admission_id>933848</admission_id>
+    <professional_id>113266</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-08-07 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>584317</procedure_id>
+    <admission_id>838923</admission_id>
+    <professional_id>894957</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-12-31 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>95517</procedure_id>
+    <admission_id>370899</admission_id>
+    <professional_id>113266</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-10-08 13:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>650684</procedure_id>
+    <admission_id>308649</admission_id>
+    <professional_id>602031</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-05-21 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>650048</procedure_id>
+    <admission_id>202642</admission_id>
+    <professional_id>602031</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-11-11 13:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>994866</procedure_id>
+    <admission_id>642092</admission_id>
+    <professional_id>196629</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2026-10-14 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>115747</procedure_id>
+    <admission_id>640880</admission_id>
+    <professional_id>951099</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-01-04 13:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>820013</procedure_id>
+    <admission_id>895101</admission_id>
+    <professional_id>319608</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-01-31 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>87502</procedure_id>
+    <admission_id>936204</admission_id>
+    <professional_id>414879</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-11-26 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>707165</procedure_id>
+    <admission_id>858525</admission_id>
+    <professional_id>602031</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-01-03 13:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>171692</procedure_id>
+    <admission_id>301268</admission_id>
+    <professional_id>196629</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-02-08 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>680501</procedure_id>
+    <admission_id>433999</admission_id>
+    <professional_id>894957</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-10-25 18:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>997068</procedure_id>
+    <admission_id>207833</admission_id>
+    <professional_id>414879</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-02-30</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>760616</procedure_id>
+    <admission_id>26669</admission_id>
+    <professional_id>641618</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-07-04 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>552375</procedure_id>
+    <admission_id>291075</admission_id>
+    <professional_id>196629</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-12-15 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>757138</procedure_id>
+    <admission_id>419303</admission_id>
+    <professional_id>113266</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-08-29 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>276962</procedure_id>
+    <admission_id>924178</admission_id>
+    <professional_id>414879</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-04-05 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>413307</procedure_id>
+    <admission_id>283581</admission_id>
+    <professional_id>299532</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-07-20 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>877796</procedure_id>
+    <admission_id>768634</admission_id>
+    <professional_id>641618</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-07-19 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>22917</procedure_id>
+    <admission_id>350047</admission_id>
+    <professional_id>319608</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-03-29 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>433446</procedure_id>
+    <admission_id>344094</admission_id>
+    <professional_id>894957</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2026-10-05 13:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>744458</procedure_id>
+    <admission_id>924131</admission_id>
+    <professional_id>641618</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-07-22 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>738692</procedure_id>
+    <admission_id>167128</admission_id>
+    <professional_id>894957</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-07-06 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>804791</procedure_id>
+    <admission_id>935351</admission_id>
+    <professional_id>299532</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-04-03 13:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>12377</procedure_id>
+    <admission_id>199341</admission_id>
+    <professional_id>951099</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-05-22 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>821504</procedure_id>
+    <admission_id>746827</admission_id>
+    <professional_id>414879</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-12-01 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>151488</procedure_id>
+    <admission_id>64621</admission_id>
+    <professional_id>951099</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-10-03 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>923204</procedure_id>
+    <admission_id>66843</admission_id>
+    <professional_id>113266</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-04-17 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>301346</procedure_id>
+    <admission_id>352260</admission_id>
+    <professional_id>894957</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-05-08 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>205667</procedure_id>
+    <admission_id>510959</admission_id>
+    <professional_id>319608</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-01-16 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>264329</procedure_id>
+    <admission_id>383657</admission_id>
+    <professional_id>196629</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-05-10 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>582668</procedure_id>
+    <admission_id>72970</admission_id>
+    <professional_id>641618</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-10-11 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>514716</procedure_id>
+    <admission_id>491280</admission_id>
+    <professional_id>299532</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-02-05 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>610279</procedure_id>
+    <admission_id>531903</admission_id>
+    <professional_id>641618</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-04-25 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>565292</procedure_id>
+    <admission_id>291657</admission_id>
+    <professional_id>894957</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-09-11 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>944596</procedure_id>
+    <admission_id>397092</admission_id>
+    <professional_id>196629</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-10-31 13:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>536179</procedure_id>
+    <admission_id>118804</admission_id>
+    <professional_id>319608</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-10-28 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>420293</procedure_id>
+    <admission_id>572942</admission_id>
+    <professional_id>951099</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-10-31 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>714902</procedure_id>
+    <admission_id>370165</admission_id>
+    <professional_id>319608</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-06-21 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>798162</procedure_id>
+    <admission_id>127809</admission_id>
+    <professional_id>602031</professional_id>
+    <procedure_type>Appendectomy  </procedure_type>
+    <procedure_datetime>2026-10-17 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>570993</procedure_id>
+    <admission_id>575101</admission_id>
+    <professional_id>319608</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-11-03 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>877553</procedure_id>
+    <admission_id>853458</admission_id>
+    <professional_id>196629</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-03-20 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>845590</procedure_id>
+    <admission_id>241223</admission_id>
+    <professional_id>414879</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-11-26 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>836132</procedure_id>
+    <admission_id>998004</admission_id>
+    <professional_id>951099</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2026-10-20 18:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>350455</procedure_id>
+    <admission_id>51372</admission_id>
+    <professional_id>414879</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-09-21 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>856513</procedure_id>
+    <admission_id>185821</admission_id>
+    <professional_id>414879</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-12-24 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>159705</procedure_id>
+    <admission_id>528911</admission_id>
+    <professional_id>602031</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-08-07 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>81181</procedure_id>
+    <admission_id>876870</admission_id>
+    <professional_id>414879</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-10-20 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>461689</procedure_id>
+    <admission_id>404932</admission_id>
+    <professional_id>602031</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2026-04-21 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>957214</procedure_id>
+    <admission_id>698594</admission_id>
+    <professional_id>299532</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-03-31 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>324518</procedure_id>
+    <admission_id>444661</admission_id>
+    <professional_id>196629</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2026-04-29 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>899380</procedure_id>
+    <admission_id>267754</admission_id>
+    <professional_id>113266</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-09-15 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>904889</procedure_id>
+    <admission_id>884320</admission_id>
+    <professional_id>951099</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2026-10-03 13:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>149739</procedure_id>
+    <admission_id>648957</admission_id>
+    <professional_id>602031</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2026-07-15 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>264136</procedure_id>
+    <admission_id>535769</admission_id>
+    <professional_id>602031</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-04-25 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>134967</procedure_id>
+    <admission_id>904963</admission_id>
+    <professional_id>196629</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-07-07 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>618304</procedure_id>
+    <admission_id>504851</admission_id>
+    <professional_id>299532</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-02-26 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>513399</procedure_id>
+    <admission_id>541057</admission_id>
+    <professional_id>894957</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-03-16 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>371413</procedure_id>
+    <admission_id>834757</admission_id>
+    <professional_id>299532</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-08-08 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>208244</procedure_id>
+    <admission_id>398205</admission_id>
+    <professional_id>414879</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2026-03-11T09:00:00-04:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>260200</procedure_id>
+    <admission_id>42020</admission_id>
+    <professional_id>951099</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-03-15 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>293599</procedure_id>
+    <admission_id>37138</admission_id>
+    <professional_id>602031</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-10-10 13:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>216896</procedure_id>
+    <admission_id>865863</admission_id>
+    <professional_id>414879</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-09-01 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>173600</procedure_id>
+    <admission_id>221749</admission_id>
+    <professional_id>319608</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2026-02-14 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>601668</procedure_id>
+    <admission_id>926072</admission_id>
+    <professional_id>319608</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-08-10 13:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>680230</procedure_id>
+    <admission_id>169209</admission_id>
+    <professional_id>319608</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-06-16 13:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>780415</procedure_id>
+    <admission_id>696281</admission_id>
+    <professional_id>113266</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-08-13 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>455938</procedure_id>
+    <admission_id>192149</admission_id>
+    <professional_id>951099</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-02-04 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>989335</procedure_id>
+    <admission_id>814717</admission_id>
+    <professional_id>73259</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-09-21 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>732935</procedure_id>
+    <admission_id>568016</admission_id>
+    <professional_id>894957</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-07-03 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>416935</procedure_id>
+    <admission_id>942611</admission_id>
+    <professional_id>73259</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-03-08 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>532507</procedure_id>
+    <admission_id>284125</admission_id>
+    <professional_id>196629</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>03/04/05 08:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>442596</procedure_id>
+    <admission_id>527663</admission_id>
+    <professional_id>319608</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-03-12 13:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>206476</procedure_id>
+    <admission_id>949758</admission_id>
+    <professional_id>894957</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-10-16 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>884716</procedure_id>
+    <admission_id>927532</admission_id>
+    <professional_id>196629</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-03-30 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>640432</procedure_id>
+    <admission_id>39835</admission_id>
+    <professional_id>196629</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-09-09 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>202092</procedure_id>
+    <admission_id>357951</admission_id>
+    <professional_id>414879</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-06-16 13:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>905379</procedure_id>
+    <admission_id>294827</admission_id>
+    <professional_id>951099</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-10-06 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>208362</procedure_id>
+    <admission_id>740206</admission_id>
+    <professional_id>196629</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-01-14 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>174091</procedure_id>
+    <admission_id>610761</admission_id>
+    <professional_id>894957</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-01-01 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>115924</procedure_id>
+    <admission_id>15502</admission_id>
+    <professional_id>641618</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-10-19 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>482290</procedure_id>
+    <admission_id>296272</admission_id>
+    <professional_id>602031</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-06-20T11:00:00-04:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>145513</procedure_id>
+    <admission_id>523215</admission_id>
+    <professional_id>73259</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2026-01-31 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>146889</procedure_id>
+    <admission_id>815650</admission_id>
+    <professional_id>951099</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-06-28 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>48163</procedure_id>
+    <admission_id>462065</admission_id>
+    <professional_id>113266</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-12-09 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>848109</procedure_id>
+    <admission_id>353093</admission_id>
+    <professional_id>319608</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-04-04 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>438549</procedure_id>
+    <admission_id>666300</admission_id>
+    <professional_id>602031</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2026-10-08 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>821161</procedure_id>
+    <admission_id>458261</admission_id>
+    <professional_id>319608</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-05-10 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>774900</procedure_id>
+    <admission_id>483099</admission_id>
+    <professional_id>73259</professional_id>
+    <procedure_type null="true" />
+    <procedure_datetime>2025-10-29 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>552910</procedure_id>
+    <admission_id>672135</admission_id>
+    <professional_id>414879</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-03-12 13:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>877962</procedure_id>
+    <admission_id>309472</admission_id>
+    <professional_id>951099</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-06-07 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>198604</procedure_id>
+    <admission_id>731967</admission_id>
+    <professional_id>73259</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-08-23 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>531018</procedure_id>
+    <admission_id>986232</admission_id>
+    <professional_id>196629</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-10-07 18:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>996349</procedure_id>
+    <admission_id>629503</admission_id>
+    <professional_id>319608</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-07-31 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>459488</procedure_id>
+    <admission_id>779949</admission_id>
+    <professional_id>602031</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-11-25 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>649750</procedure_id>
+    <admission_id>261132</admission_id>
+    <professional_id>894957</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2026-02-10 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>376913</procedure_id>
+    <admission_id>649646</admission_id>
+    <professional_id>602031</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-09-06 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>86523</procedure_id>
+    <admission_id>328084</admission_id>
+    <professional_id>894957</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-03-10 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>260828</procedure_id>
+    <admission_id>873003</admission_id>
+    <professional_id>641618</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2026-10-13 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>24095</procedure_id>
+    <admission_id>61118</admission_id>
+    <professional_id>319608</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-10-16 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>964954</procedure_id>
+    <admission_id>279089</admission_id>
+    <professional_id>319608</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-05-15 13:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>130892</procedure_id>
+    <admission_id>929593</admission_id>
+    <professional_id>196629</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-08-13 06:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>598263</procedure_id>
+    <admission_id>275550</admission_id>
+    <professional_id>73259</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-02-15 12:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>79945</procedure_id>
+    <admission_id>836076</admission_id>
+    <professional_id>641618</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-05-08 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>600176</procedure_id>
+    <admission_id>697238</admission_id>
+    <professional_id>414879</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-01-24 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>670344</procedure_id>
+    <admission_id>978383</admission_id>
+    <professional_id>641618</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-01-08 13:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>640031</procedure_id>
+    <admission_id>613863</admission_id>
+    <professional_id>414879</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-09-13 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>984402</procedure_id>
+    <admission_id>509576</admission_id>
+    <professional_id>196629</professional_id>
+    <procedure_type null="true" />
+    <procedure_datetime>2025-07-22 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>421903</procedure_id>
+    <admission_id>961767</admission_id>
+    <professional_id>196629</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-10-24 13:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>141353</procedure_id>
+    <admission_id>127365</admission_id>
+    <professional_id>299532</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-03-30 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>698813</procedure_id>
+    <admission_id>599693</admission_id>
+    <professional_id>602031</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-02-30</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>546697</procedure_id>
+    <admission_id>706683</admission_id>
+    <professional_id>319608</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2026-05-02 15:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>525871</procedure_id>
+    <admission_id>476101</admission_id>
+    <professional_id>299532</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2025-03-28 16:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>618304</procedure_id>
+    <admission_id>504851</admission_id>
+    <professional_id>299532</professional_id>
+    <procedure_type>Cholecystectomy</procedure_type>
+    <procedure_datetime>2026-02-26 14:00:00</procedure_datetime>
+  </record>
+  <record>
+    <procedure_id>905379</procedure_id>
+    <admission_id>294827</admission_id>
+    <professional_id>951099</professional_id>
+    <procedure_type>Appendectomy</procedure_type>
+    <procedure_datetime>2025-10-06 14:00:00</procedure_datetime>
+  </record>
+</records>

@@ -1,0 +1,80 @@
+[
+  {
+    "icd9_code": "038.9",
+    "diagnosis_title": "Unspecified septicemia",
+    "description": "Educational reference: Unspecified septicemia.",
+    "disease_category": "Infectious diseases"
+  },
+  {
+    "icd9_code": "244.9",
+    "diagnosis_title": "Unspecified acquired hypothyroidism",
+    "description": "Educational reference: Unspecified acquired hypothyroidism.",
+    "disease_category": "Endocrine diseases"
+  },
+  {
+    "icd9_code": "250.00",
+    "diagnosis_title": "Diabetes mellitus without mention of complication, type II or unspecified type, not stated as uncontrolled",
+    "description": "Educational reference: Diabetes mellitus without mention of complication, type II or unspecified type, not stated as uncontrolled.",
+    "disease_category": "Endocrine diseases"
+  },
+  {
+    "icd9_code": "272.4",
+    "diagnosis_title": "Other and unspecified hyperlipidemia",
+    "description": "Educational reference: Other and unspecified hyperlipidemia.",
+    "disease_category": "Metabolic diseases"
+  },
+  {
+    "icd9_code": "401.9",
+    "diagnosis_title": "Unspecified essential hypertension",
+    "description": "Educational reference: Unspecified essential hypertension.",
+    "disease_category": "Circulatory diseases"
+  },
+  {
+    "icd9_code": "427.31",
+    "diagnosis_title": "Atrial fibrillation",
+    "description": "Educational reference: Atrial fibrillation.",
+    "disease_category": "Circulatory diseases"
+  },
+  {
+    "icd9_code": "486",
+    "diagnosis_title": "Pneumonia, organism unspecified",
+    "description": "Educational reference: Pneumonia, organism unspecified.",
+    "disease_category": "Respiratory diseases"
+  },
+  {
+    "icd9_code": "493.90",
+    "diagnosis_title": "Asthma, unspecified type, unspecified",
+    "description": "Educational reference: Asthma, unspecified type, unspecified.",
+    "disease_category": "Respiratory diseases"
+  },
+  {
+    "icd9_code": "540.9",
+    "diagnosis_title": "Acute appendicitis without mention of peritonitis",
+    "description": "Educational reference: Acute appendicitis without mention of peritonitis.",
+    "disease_category": "Digestive diseases"
+  },
+  {
+    "icd9_code": "574.20",
+    "diagnosis_title": "Calculus of gallbladder without mention of cholecystitis, without mention of obstruction",
+    "description": "Educational reference: Calculus of gallbladder without mention of cholecystitis, without mention of obstruction.",
+    "disease_category": "Digestive diseases"
+  },
+  {
+    "icd9_code": "584.9",
+    "diagnosis_title": "Acute kidney failure, unspecified",
+    "description": "Educational reference: Acute kidney failure, unspecified.",
+    "disease_category": "Genitourinary diseases"
+  },
+  {
+    "icd9_code": "786.50",
+    "diagnosis_title": "Chest pain, unspecified",
+    "description": "Educational reference: Chest pain, unspecified.",
+    "disease_category": "Symptoms"
+  },
+  {
+    "icd9_code": "427.31",
+    "diagnosis_title": "Atrial fibrillation",
+    "description": "Educational reference: Atrial fibrillation.",
+    "disease_category": "Circulatory diseases"
+  }
+]

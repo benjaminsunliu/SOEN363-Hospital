@@ -1,0 +1,653 @@
+order_id,patient_id,admission_id,requesting_physician_id,requested_examination,request_datetime,clinical_reason,priority,order_status
+63972,404174,580003,927542,CT abdomen,23/01/2025 11:00:00,Acute lower abdominal pain,Urgent,Completed
+712810,404174,988508,738877,Chest X-ray,06/05/2025 08:00:00,Chest discomfort requiring assessment,Urgent,Completed
+206366,404174,855416,927657,Chest X-ray,13/08/2025 10:00:00,Fever and systemic illness,Urgent,Completed
+315184,404174,282832,905042,Chest X-ray  ,15/11/2025 10:00:00,Fever and systemic illness,Routine,Completed
+881041,404174,282832,905042,,15/11/2025 10:15:00,Fever and systemic illness,Routine,Completed
+598934,404174,98819,927542,Abdominal ultrasound,05/10/2026 09:00:00,Recurrent upper abdominal pain,Routine,Completed
+148025,404174,98819,927542,Abdominal ultrasound,05/10/2026 09:15:00,Recurrent upper abdominal pain,Routine,Completed
+85705,600432,784829,889006,Chest X-ray,26/01/2025 09:00:00,Wheezing and breathlessness,Routine,Completed
+223151,600432,171521,519209,Chest X-ray,31/07/2025 10:00:00,Chest discomfort requiring assessment,Routine,Completed
+605081,600432,574741,367209,CT abdomen,31/10/2025 09:00:00,Acute lower abdominal pain,Urgent,Completed
+902441,600432,336322,778316,Chest X-ray,05/02/2026 07:00:00,Fever and systemic illness,Urgent,Completed
+73620,896173,600839,514120,Chest X-ray,20/01/2025 09:00:00,Chest discomfort requiring assessment,Urgent,Completed
+599000,896173,649004,905042,Chest X-ray,16/04/2025 07:00:00,"Fever, cough and breathlessness",Routine,Completed
+333338,896173,649004,905042,Chest X-ray,16/04/2025 07:15:00,"Fever, cough and breathlessness",Routine,Completed
+274629,896173,875814,812908,Abdominal ultrasound,16/08/2025 11:00:00,Recurrent upper abdominal pain,Routine,Completed
+859342,896173,875814,812908,Abdominal ultrasound,16/08/2025 11:15:00,Recurrent upper abdominal pain,Routine,Completed
+277550,896173,396536,496137,CT abdomen,05/11/2025 09:00:00,Acute lower abdominal pain,Routine,Completed
+405726,896173,396536,496137,CT abdomen,05/11/2025 09:15:00,Acute lower abdominal pain,Routine,Completed
+45954,896173,581977,903036,CT abdomen,03/03/2026 08:00:00,Acute lower abdominal pain,Routine,Completed
+837877,876341,868080,927542,Chest X-ray,15/01/2025 09:00:00,Chest discomfort requiring assessment,Routine,Completed
+38623,876341,102391,738877,CT abdomen,10/05/2025 11:00:00,Acute lower abdominal pain,Urgent,Completed
+728272,876341,102391,738877,CT abdomen,10/05/2025 11:15:00,Acute lower abdominal pain,Urgent,Completed
+968981,876341,694990,105715,Chest X-ray,11/08/2025 08:00:00,Fever and systemic illness,Urgent,Completed
+884775,876341,694990,105715,Chest X-ray,11/08/2025 08:15:00,Fever and systemic illness,Urgent,Completed
+11228,876341,707005,96831,Chest X-ray,01/11/2025 07:00:00,Wheezing and breathlessness,Urgent,Completed
+944327,876341,707005,96831,Chest X-ray,01/11/2025 07:15:00,Wheezing and breathlessness,Urgent,Completed
+467892,876341,890986,738877,Chest X-ray,19/02/2026 09:00:00,Palpitations and dizziness,Routine,Completed
+209787,312086,17659,227477,Abdominal ultrasound,21/01/2025 07:00:00,Recurrent upper abdominal pain,Routine,Completed
+891552,312086,159318,519209,Chest X-ray,12/04/2025 07:00:00,Palpitations and dizziness,Routine,Completed
+18071,312086,159318,519209,Chest X-ray,12/04/2025 07:15:00,Palpitations and dizziness,Routine,Completed
+251577,312086,75301,903258,Chest X-ray,24/11/2025 08:00:00,Chest discomfort requiring assessment,Routine,Completed
+78764,312086,66917,778316,CT abdomen,06/02/2026 09:00:00,Acute lower abdominal pain,Urgent,Completed
+236971,312086,66917,778316,CT abdomen,06/02/2026 09:15:00,Acute lower abdominal pain,Urgent,Completed
+926787,346772,249531,802867,Chest X-ray,31/01/2025 10:00:00,Palpitations and dizziness,Urgent,Completed
+498914,346772,198751,889006,Abdominal ultrasound,20/04/2025 09:00:00,,Urgent,Completed
+370894,346772,897103,672774,,11/08/2025 10:00:00,Reduced urine output and fatigue,Routine,Completed
+178069,346772,747182,903036,Abdominal ultrasound,11/11/2025 07:00:00,Recurrent upper abdominal pain,Routine,Completed
+992135,346772,747182,903036,Abdominal ultrasound,11/11/2025 07:15:00,Recurrent upper abdominal pain,Routine,Completed
+574635,346772,277337,94735,Abdominal ultrasound,20/02/2026 08:00:00,Recurrent upper abdominal pain,Routine,Completed
+454191,346772,277337,94735,Abdominal ultrasound,20/02/2026 08:15:00,Recurrent upper abdominal pain,Routine,Completed
+302785,694681,440204,672774,Chest X-ray,19/04/2025 10:00:00,Chest discomfort requiring assessment,Routine,Completed
+807603,694681,835399,927542,CT abdomen,26/07/2025 09:00:00,Acute lower abdominal pain,Urgent,Completed
+963869,694681,610874,514120,Chest X-ray,18/11/2025 07:00:00,Palpitations and dizziness,Urgent,Completed
+32710,694681,610874,514120,Chest X-ray,18/11/2025 07:15:00,Palpitations and dizziness,Urgent,Completed
+617235,694681,941219,493485,Chest X-ray,01/03/2026 11:00:00,Wheezing and breathlessness,Urgent,Completed
+964835,155485,704899,96831,Chest X-ray,18/01/2025 09:00:00,Chest discomfort requiring assessment,Routine,Completed
+779876,155485,704899,96831,Chest X-ray,18/01/2025 09:15:00,Chest discomfort requiring assessment,Routine,Completed
+136200,155485,354597,936595,Abdominal ultrasound,22/04/2025 10:00:00,Recurrent upper abdominal pain,Routine,Completed
+34234,155485,494274,927542,Chest X-ray,30/07/2025 07:00:00,Fever and systemic illness,Routine,Completed
+837782,155485,446386,94735,Chest X-ray,21/02/2026 08:00:00,Chest discomfort requiring assessment,Routine,Completed
+111358,704564,819778,227477,CT abdomen,03/01/2025 09:00:00,Acute lower abdominal pain,Urgent,Completed
+680370,704564,819778,227477,CT abdomen,03/01/2025 09:15:00,Acute lower abdominal pain,Urgent,Completed
+152568,704564,235053,514120,Renal ultrasound,10/05/2025 07:00:00,Reduced urine output and fatigue,Urgent,Completed
+800655,704564,976505,57793,Chest X-ray,28/07/2025 08:00:00,Fever and systemic illness,Urgent,Completed
+612636,704564,976505,57793,Chest X-ray,28/07/2025 08:15:00,Fever and systemic illness,Urgent,Completed
+103236,704564,423171,94735,Chest X-ray,31/10/2025 07:00:00,Palpitations and dizziness,Routine,Completed
+193965,704564,423171,94735,Chest X-ray,31/10/2025 07:15:00,Palpitations and dizziness,Routine,Completed
+779495,704564,601256,738877,Abdominal ultrasound,24/02/2026 08:00:00,Recurrent upper abdominal pain,Routine,Completed
+670587,220873,76078,937192,Chest X-ray,22/01/2025 09:00:00,Palpitations and dizziness,Routine,Completed
+118129,220873,386274,812908,CT abdomen,09/05/2025 11:00:00,Acute lower abdominal pain,Routine,Completed
+729455,220873,335135,802867,Chest X-ray,18/08/2025 08:00:00,Chest discomfort requiring assessment,Routine,Completed
+302709,220873,335135,802867,Chest X-ray,18/08/2025 08:15:00,Chest discomfort requiring assessment,Routine,Completed
+487477,220873,776374,903258,CT abdomen,25/11/2025 11:00:00,Acute lower abdominal pain,Urgent,Completed
+946331,220873,865954,802867,Abdominal ultrasound,25/02/2026 10:00:00,Recurrent upper abdominal pain,Urgent,Completed
+720502,220873,865954,802867,Abdominal ultrasound,25/02/2026 10:15:00,Recurrent upper abdominal pain,Urgent,Completed
+364588,499360,819545,514120,,17/01/2025 09:00:00,"Fever, cough and breathlessness",Urgent,Completed
+629365,499360,819545,514120,Chest X-ray,17/01/2025 09:15:00,"Fever, cough and breathlessness",Urgent,Completed
+274082,499360,307707,302939,CT abdomen,02/05/2025 08:00:00,Acute lower abdominal pain,Routine,Completed
+876710,499360,891955,519209,Abdominal ultrasound,19/08/2025 09:00:00,Recurrent upper abdominal pain,Routine,Completed
+271454,499360,891955,519209,Abdominal ultrasound,19/08/2025 09:15:00,Recurrent upper abdominal pain,Routine,Completed
+856100,499360,560700,367209,Chest X-ray,not-a-date,Chest discomfort requiring assessment,Routine,Completed
+167180,499360,560700,367209,Chest X-ray,05/11/2025 09:15:00,Chest discomfort requiring assessment,Routine,Completed
+389475,814237,844863,927657,Chest X-ray,27/01/2025 09:00:00,Chest discomfort requiring assessment,Routine,Completed
+726379,814237,844863,927657,Chest X-ray,27/01/2025 09:15:00,Chest discomfort requiring assessment,Routine,Completed
+290421,814237,602827,889006,CT abdomen,11/04/2025 08:00:00,Acute lower abdominal pain,Urgent,Completed
+261180,814237,556589,903036,Chest X-ray,14/08/2025 07:00:00,Fever and systemic illness,Urgent,Completed
+829943,814237,658682,672774,Chest X-ray,01/11/2025 10:00:00,Wheezing and breathlessness,Urgent,Completed
+933353,814237,658682,672774,Chest X-ray,01/11/2025 10:15:00,Wheezing and breathlessness,Urgent,Completed
+268682,814237,757083,771240,Chest X-ray,28/02/2026 11:00:00,Wheezing and breathlessness,Routine,Completed
+646355,22783,598615,738877,Abdominal ultrasound,11/01/2025 07:00:00,Recurrent upper abdominal pain,Routine,Completed
+421096,22783,674707,866778,Chest X-ray,17/04/2025 09:00:00,Fever and systemic illness,Routine,Completed
+986219,22783,257943,936595,Chest X-ray,25/11/2025 08:00:00,Chest discomfort requiring assessment,Routine,Completed
+179649,22783,257943,936595,Chest X-ray,25/11/2025 08:15:00,Chest discomfort requiring assessment,Routine,Completed
+740875,22783,235058,802867,CT abdomen,27/02/2026 09:00:00,Acute lower abdominal pain,Urgent,Completed
+919190,22783,235058,802867,CT abdomen,27/02/2026 09:15:00,Acute lower abdominal pain,Urgent,Completed
+131852,941807,220755,96831,Chest X-ray,29/01/2025 09:00:00,Wheezing and breathlessness,Urgent,Completed
+705355,941807,241181,937192,Chest X-ray,01/05/2025 08:00:00,Chest discomfort requiring assessment,Urgent,Completed
+530834,941807,241181,937192,Chest X-ray,01/05/2025 08:15:00,Chest discomfort requiring assessment,Urgent,Completed
+633703,941807,631830,927657,CT abdomen,21/07/2025 08:00:00,Acute lower abdominal pain,Routine,Completed
+313162,941807,705685,889006,Abdominal ultrasound,31/10/2025 09:00:00,Recurrent upper abdominal pain,Routine,Completed
+635993,941807,705685,889006,Abdominal ultrasound,31/10/2025 09:15:00,Recurrent upper abdominal pain,Routine,Completed
+894898,941807,776120,170896,Renal ultrasound,04/03/2026 08:00:00,Reduced urine output and fatigue,Routine,Completed
+52989,941807,776120,170896,Renal ultrasound,04/03/2026 08:15:00,Reduced urine output and fatigue,Routine,Completed
+810351,257469,380526,991907,Abdominal ultrasound,11/01/2025 09:00:00,Recurrent upper abdominal pain,Routine,Completed
+556575,257469,460317,489154,Chest X-ray,14/04/2025 09:00:00,Chest discomfort requiring assessment,Routine,Completed
+276589,257469,236895,778316,CT abdomen,20/07/2025 10:00:00,Acute lower abdominal pain,Urgent,Completed
+323100,257469,71363,771240,Abdominal ultrasound,28/10/2025 07:00:00,Recurrent upper abdominal pain,Urgent,Completed
+72510,257469,370745,672774,Renal ultrasound,05/03/2026 07:00:00,Reduced urine output and fatigue,Urgent,Completed
+346549,349193,347845,672774,Abdominal ultrasound,15/01/2025 10:00:00,Recurrent upper abdominal pain,Routine,Completed
+363973,349193,347845,672774,Abdominal ultrasound,15/01/2025 10:15:00,Recurrent upper abdominal pain,Routine,Completed
+917809,349193,676088,672774,Abdominal ultrasound,04/05/2025 09:00:00,Recurrent upper abdominal pain,Routine,Completed
+27212,349193,676088,672774,Abdominal ultrasound,04/05/2025 09:15:00,Recurrent upper abdominal pain,Routine,Completed
+43008,349193,89140,802867,Chest X-ray,04/08/2025 08:00:00,Fever and systemic illness,Routine,Completed
+59518,349193,89140,802867,Chest X-ray,04/08/2025 08:15:00,Fever and systemic illness,Routine,Completed
+108432,349193,189144,170896,Chest X-ray,07/02/2026 11:00:00,Chest discomfort requiring assessment,Routine,Completed
+891524,858742,219640,170896,CT abdomen,06/01/2025 09:00:00,Acute lower abdominal pain,Urgent,Completed
+149530,858742,830916,170896,Chest X-ray,04/05/2025 08:00:00,Fever and systemic illness,Urgent,Completed
+350261,858742,830916,170896,Chest X-ray,04/05/2025 08:15:00,Fever and systemic illness,Urgent,Completed
+497695,858742,12772,94735,Renal ultrasound,06/08/2025 07:00:00,Reduced urine output and fatigue,Urgent,Completed
+200899,858742,12772,94735,Renal ultrasound,06/08/2025 07:15:00,Reduced urine output and fatigue,Urgent,Completed
+282821,858742,865781,936595,CT abdomen,02/11/2025 09:00:00,Acute lower abdominal pain,Routine,Completed
+289163,858742,865781,936595,CT abdomen,02/11/2025 09:15:00,Acute lower abdominal pain,Routine,Completed
+555582,858742,393278,496137,Abdominal ultrasound,19/02/2026 07:00:00,Recurrent upper abdominal pain,Routine,Completed
+404798,247147,294357,57793,Chest X-ray,25/01/2025 10:00:00,"Fever, cough and breathlessness",Routine,Completed
+815459,247147,294357,57793,Chest X-ray,25/01/2025 10:15:00,"Fever, cough and breathlessness",Routine,Completed
+887604,247147,781769,905042,Chest X-ray,07/08/2025 09:00:00,Chest discomfort requiring assessment,Routine,Completed
+634991,247147,781769,905042,Chest X-ray,03/04/05 08:00,Chest discomfort requiring assessment,Routine,Completed
+444054,247147,290386,302939,CT abdomen,2025-02-30,Acute lower abdominal pain,Urgent,Completed
+523647,247147,290386,302939,CT abdomen,10/11/2025 11:15:00,Acute lower abdominal pain,Urgent,Completed
+991823,247147,356559,514120,,14/02/2026 10:00:00,Wheezing and breathlessness,Urgent,Completed
+354919,247147,356559,514120,Chest X-ray,14/02/2026 10:15:00,Wheezing and breathlessness,Urgent,Completed
+650890,30062,778000,889006,Renal ultrasound,12/01/2025 09:00:00,Reduced urine output and fatigue,Urgent,Completed
+382662,30062,778000,889006,Renal ultrasound,12/01/2025 09:15:00,Reduced urine output and fatigue,Urgent,Completed
+150294,30062,67473,94735,Abdominal ultrasound,08/05/2025 10:00:00,Recurrent upper abdominal pain,Routine,Completed
+105657,30062,67473,94735,Abdominal ultrasound,08/05/2025 10:15:00,Recurrent upper abdominal pain,Routine,Completed
+652402,30062,144770,903036,Abdominal ultrasound,08/08/2025 10:00:00,Recurrent upper abdominal pain,Routine,Completed
+790774,30062,144770,903036,Abdominal ultrasound,08/08/2025 10:15:00,Recurrent upper abdominal pain,Routine,Completed
+484995,30062,353035,905042,Chest X-ray,09/11/2025 07:00:00,Fever and systemic illness,Routine,Completed
+952925,360177,148280,927657,Chest X-ray,28/01/2025 09:00:00,Chest discomfort requiring assessment,Routine,Completed
+695536,360177,148280,927657,Chest X-ray,28/01/2025 09:15:00,Chest discomfort requiring assessment,Routine,Completed
+583124,360177,785370,170896,CT abdomen,25/04/2025 08:00:00,Acute lower abdominal pain,Urgent,Completed
+950704,360177,785370,170896,CT abdomen,25/04/2025 08:15:00,Acute lower abdominal pain,Urgent,Completed
+917889,360177,708729,812908,Renal ultrasound,07/08/2025 11:00:00,Reduced urine output and fatigue,Urgent,Completed
+817241,360177,891230,94735,CT abdomen,10/11/2025 08:00:00,Acute lower abdominal pain,Urgent,Completed
+656024,360177,472441,105715,Renal ultrasound,not-a-date,Reduced urine output and fatigue,Routine,Completed
+792151,81912,622963,519209,Abdominal ultrasound,05/01/2025 11:00:00,Recurrent upper abdominal pain,Routine,Completed
+546336,81912,46330,514120,Chest X-ray,13/04/2025 11:00:00,Palpitations and dizziness,Routine,Completed
+284146,81912,783524,489154,Chest X-ray,26/11/2025 07:00:00,Chest discomfort requiring assessment,Routine,Completed
+748934,81912,95575,302939,CT abdomen,13/10/2026 11:00:00,Acute lower abdominal pain,Urgent,Completed
+320827,81912,95575,302939,CT abdomen,13/10/2026 11:15:00,Acute lower abdominal pain,Urgent,Completed
+23243,622534,656791,903258,CT abdomen,07/01/2025 10:00:00,Acute lower abdominal pain,Urgent,Completed
+250277,622534,656791,903258,CT abdomen,07/01/2025 10:15:00,Acute lower abdominal pain,Urgent,Completed
+553149,622534,46145,936595,Chest X-ray,23/04/2025 11:00:00,Chest discomfort requiring assessment,Urgent,Completed
+792454,622534,46145,936595,Chest X-ray,23/04/2025 11:15:00,Chest discomfort requiring assessment,Urgent,Completed
+636698,622534,457121,927542,CT abdomen,05/08/2025 07:00:00,Acute lower abdominal pain,Routine,Completed
+22215,622534,457121,927542,CT abdomen,05/08/2025 07:15:00,Acute lower abdominal pain,Routine,Completed
+720348,622534,112075,889006,Abdominal ultrasound,07/11/2025 10:00:00,Recurrent upper abdominal pain,Routine,Completed
+33900,622534,112075,889006,Abdominal ultrasound,07/11/2025 10:15:00,Recurrent upper abdominal pain,Routine,Completed
+262999,622534,159857,991907,Chest X-ray,03/03/2026 09:00:00,Wheezing and breathlessness,Routine,Completed
+32378,622534,159857,991907,Chest X-ray,03/03/2026 09:15:00,Wheezing and breathlessness,Routine,Completed
+312181,844311,555564,812908,Chest X-ray,18/04/2025 08:00:00,Chest discomfort requiring assessment,Routine,Completed
+907225,844311,555564,812908,Chest X-ray,18/04/2025 08:15:00,Chest discomfort requiring assessment,Routine,Completed
+37813,844311,99984,302939,CT abdomen,18/08/2025 07:00:00,Acute lower abdominal pain,Urgent,Completed
+703407,844311,162827,991907,Renal ultrasound,28/10/2025 10:00:00,Reduced urine output and fatigue,Urgent,Completed
+626236,844311,862099,493485,CT abdomen,28/02/2026 11:00:00,Acute lower abdominal pain,Urgent,Completed
+270034,844311,862099,493485,CT abdomen,28/02/2026 11:15:00,Acute lower abdominal pain,Urgent,Completed
+224553,223318,689668,170896,Renal ultrasound,05/01/2025 10:00:00,Reduced urine output and fatigue,Routine,Completed
+601957,223318,866095,927657,Abdominal ultrasound,14/04/2025 09:00:00,Recurrent upper abdominal pain,Routine,Completed
+533294,223318,773620,866778,CT abdomen,02/08/2025 11:00:00,Acute lower abdominal pain,Routine,Completed
+952380,223318,576253,367209,Chest X-ray,02/03/2026 08:00:00,Fever and systemic illness,Urgent,Completed
+227752,309811,562714,927657,CT abdomen,17/01/2025 08:00:00,Acute lower abdominal pain,Urgent,Completed
+66571,309811,162015,514120,Chest X-ray,29/04/2025 08:00:00,Palpitations and dizziness,Urgent,Completed
+222370,309811,899929,802867,Chest X-ray,22/07/2025 07:00:00,Palpitations and dizziness,Urgent,Completed
+343431,309811,748615,903036,Chest X-ray,31/10/2025 09:00:00,"Fever, cough and breathlessness",Routine,Completed
+370722,309811,876792,519209,Abdominal ultrasound,not-a-date,Recurrent upper abdominal pain,Routine,Completed
+123493,37609,735178,905042,Chest X-ray,12/01/2025 10:00:00,Fever and systemic illness,Routine,Completed
+907160,37609,735178,905042,Chest X-ray,12/01/2025 10:15:00,Fever and systemic illness,Routine,Completed
+232873,37609,596811,227477,Chest X-ray,11/08/2025 10:00:00,Chest discomfort requiring assessment,Routine,Completed
+436229,37609,386032,489154,CT abdomen,26/11/2025 11:00:00,Acute lower abdominal pain,Urgent,Completed
+368108,37609,695375,519209,Chest X-ray,21/02/2026 10:00:00,Wheezing and breathlessness,Urgent,Completed
+575813,220560,869766,927657,Chest X-ray,04/01/2025 09:00:00,Wheezing and breathlessness,Urgent,Completed
+484575,220560,371928,771240,Abdominal ultrasound,26/04/2025 10:00:00,Recurrent upper abdominal pain,Routine,Completed
+586510,220560,997150,903258,Abdominal ultrasound,03/04/05 08:00,Recurrent upper abdominal pain,Routine,Completed
+787241,220560,997150,903258,Abdominal ultrasound,05/08/2025 11:15:00,,Routine,Completed
+932519,220560,33904,94735,Chest X-ray,not-a-date,Chest discomfort requiring assessment,Routine,Completed
+217427,220560,770474,105715,Abdominal ultrasound,21/02/2026 09:00:00,Recurrent upper abdominal pain,Routine,Completed
+196956,251572,233969,105715,Chest X-ray,30/01/2025 09:00:00,Chest discomfort requiring assessment,Routine,Completed
+606543,251572,841061,94735,CT abdomen,24/04/2025 10:00:00,Acute lower abdominal pain,Urgent,Completed
+24682,251572,841061,94735,CT abdomen,24/04/2025 10:15:00,Acute lower abdominal pain,Urgent,Completed
+194506,251572,603343,367209,Renal ultrasound,20/07/2025 07:00:00,Reduced urine output and fatigue,Urgent,Completed
+670407,251572,603343,367209,Renal ultrasound,20/07/2025 07:15:00,Reduced urine output and fatigue,Urgent,Completed
+596887,251572,690947,96831,Renal ultrasound,24/11/2025 07:00:00,Reduced urine output and fatigue,uRGENT,Completed
+513277,251572,690947,96831,Renal ultrasound,24/11/2025 07:15:00,Reduced urine output and fatigue,Urgent,Completed
+905890,251572,47479,937192,Chest X-ray,2025-02-30,Palpitations and dizziness,Routine,Completed
+517281,144661,776659,514120,Abdominal ultrasound,10/01/2025 07:00:00,Recurrent upper abdominal pain,Routine,Completed
+326559,144661,776659,514120,Abdominal ultrasound,10/01/2025 07:15:00,Recurrent upper abdominal pain,Routine,Completed
+816891,144661,361668,927657,Chest X-ray,11/05/2025 09:00:00,Palpitations and dizziness,Routine,Completed
+985810,144661,361668,927657,Chest X-ray,11/05/2025 09:15:00,Palpitations and dizziness,Routine,Completed
+704857,144661,974417,489154,Chest X-ray,24/11/2025 08:00:00,Chest discomfort requiring assessment,Routine,Completed
+113412,144661,974417,489154,Chest X-ray,24/11/2025 08:15:00,Chest discomfort requiring assessment,Routine,Completed
+314528,144661,286972,866778,CT abdomen,08/02/2026 09:00:00,Acute lower abdominal pain,Urgent,Completed
+944530,144661,286972,866778,CT abdomen,08/02/2026 09:15:00,Acute lower abdominal pain,Urgent,Completed
+488137,374106,718320,937192,Chest X-ray,2025-01-28T04:00:00-04:00,Palpitations and dizziness,Urgent,Completed
+326022,374106,718320,937192,Chest X-ray  ,28/01/2025 08:15:00,Palpitations and dizziness,Urgent,Completed
+363181,374106,581494,170896,Abdominal ultrasound,18/04/2025 07:00:00,Recurrent upper abdominal pain,Urgent,Completed
+236801,374106,581494,170896,Abdominal ultrasound,18/04/2025 07:15:00,Recurrent upper abdominal pain,Urgent,Completed
+61145,374106,351912,203597,Renal ultrasound,12/08/2025 11:00:00,Reduced urine output and fatigue,Routine,Completed
+793532,374106,950257,802867,Abdominal ultrasound,03/04/05 08:00,Recurrent upper abdominal pain,Routine,Completed
+617342,374106,950257,802867,Abdominal ultrasound,08/11/2025 09:15:00,Recurrent upper abdominal pain,rOUTINE,Completed
+331985,374106,701941,738877,Chest X-ray,07/02/2026 10:00:00,Wheezing and breathlessness,Routine,Completed
+941963,434444,377080,496137,Chest X-ray,30/03/2026 10:00:00,Chest discomfort requiring assessment,Routine,Completed
+84826,434444,377080,496137,Chest X-ray,30/03/2026 10:15:00,Chest discomfort requiring assessment,Routine,Completed
+722780,617612,315297,991907,CT abdomen,28/05/2025 10:00:00,Acute lower abdominal pain,Urgent,Completed
+386075,779813,875539,514120,Chest X-ray,21/06/2025 09:00:00,Palpitations and dizziness,Urgent,Completed
+219959,779813,875539,514120,Chest X-ray,21/06/2025 09:15:00,Palpitations and dizziness,Urgent,Completed
+784293,585798,876248,489154,Chest X-ray,16/01/2025 08:00:00,Palpitations and dizziness,Urgent,Completed
+238790,585798,876248,489154,Chest X-ray,16/01/2025 08:15:00,Palpitations and dizziness,Urgent,Completed
+363019,387645,782445,170896,Chest X-ray,12/10/2025 09:00:00,"Fever, cough and breathlessness",Routine,Completed
+911627,585085,516306,991907,Abdominal ultrasound,22/09/2025 07:00:00,Recurrent upper abdominal pain,Routine,Completed
+407942,585085,516306,991907,Abdominal ultrasound,22/09/2025 07:15:00,Recurrent upper abdominal pain,Routine,Completed
+422094,100323,376584,812908,Chest X-ray,06/05/2026 07:00:00,Chest discomfort requiring assessment,Routine,Completed
+934621,603475,529613,105715,Chest X-ray,05/02/2026 10:00:00,Chest discomfort requiring assessment,Routine,Completed
+529814,602503,419207,170896,CT abdomen,20/10/2026 09:00:00,Acute lower abdominal pain,Urgent,Completed
+925230,602503,419207,170896,CT abdomen,20/10/2026 09:15:00,Acute lower abdominal pain,Urgent,Completed
+891696,647277,953534,991907,Renal ultrasound,14/03/2026 10:00:00,Reduced urine output and fatigue,Urgent,Completed
+271827,553789,603911,672774,Abdominal ultrasound,31/05/2026 07:00:00,Recurrent upper abdominal pain,Urgent,Completed
+455337,553789,603911,672774,Abdominal ultrasound,31/05/2026 07:15:00,Recurrent upper abdominal pain,Urgent,Completed
+629808,61929,413534,96831,Abdominal ultrasound,01/11/2025 11:00:00,Recurrent upper abdominal pain,Routine,Completed
+31535,961023,989735,812908,Abdominal ultrasound,19/02/2026 09:00:00,Recurrent upper abdominal pain,Routine,Completed
+68787,961023,989735,812908,Abdominal ultrasound,19/02/2026 09:15:00,Recurrent upper abdominal pain,Routine,Completed
+581937,811987,791184,927657,CT abdomen,25/06/2025 09:00:00,Acute lower abdominal pain,Routine,Completed
+186776,966103,131898,105715,Chest X-ray,04/01/2025 10:00:00,Fever and systemic illness,Urgent,Completed
+666824,572144,623113,889006,Chest X-ray,09/07/2025 10:00:00,Chest discomfort requiring assessment,Routine,Completed
+199421,391453,297950,203597,CT abdomen,28/02/2025 10:00:00,Acute lower abdominal pain,Urgent,Completed
+357830,674180,676962,496137,Chest X-ray,03/04/05 08:00,Wheezing and breathlessness,Urgent,Completed
+672415,202928,37948,936595,Abdominal ultrasound,08/10/2026 08:00:00,Recurrent upper abdominal pain,Urgent,Completed
+328593,433571,116153,937192,Chest X-ray,23/01/2025 07:00:00,Fever and systemic illness,Routine,Completed
+269473,524814,209321,302939,Abdominal ultrasound,06/12/2025 07:00:00,Recurrent upper abdominal pain,Routine,Completed
+715014,524814,209321,302939,Abdominal ultrasound,06/12/2025 07:15:00,Recurrent upper abdominal pain,Routine,Completed
+764335,612826,208246,514120,Chest X-ray,04/07/2025 10:00:00,Chest discomfort requiring assessment,Routine,Completed
+974293,844300,638937,738877,Chest X-ray,14/05/2026 08:00:00,Chest discomfort requiring assessment,Routine,Completed
+831776,844300,638937,738877,Chest X-ray,14/05/2026 08:15:00,Chest discomfort requiring assessment,Routine,Completed
+498728,973113,216485,812908,CT abdomen,26/08/2025 09:00:00,Acute lower abdominal pain,Urgent,Completed
+809821,973113,216485,812908,CT abdomen,26/08/2025 09:15:00,Acute lower abdominal pain,Urgent,Completed
+301142,330236,682092,493485,Chest X-ray,20/04/2026 11:00:00,Wheezing and breathlessness,Urgent,Completed
+208445,330236,682092,493485,Chest X-ray,20/04/2026 11:15:00,Wheezing and breathlessness,Urgent,Completed
+950633,775649,964952,493485,Chest X-ray,11/06/2025 07:00:00,Wheezing and breathlessness,Urgent,Completed
+366083,775649,964952,493485,Chest X-ray,11/06/2025 07:15:00,Wheezing and breathlessness,Urgent,Completed
+337600,104728,761725,94735,Chest X-ray,23/09/2025 11:00:00,Chest discomfort requiring assessment,Routine,Completed
+856861,104728,761725,94735,Chest X-ray,23/09/2025 11:15:00,Chest discomfort requiring assessment,Routine,Completed
+305475,327893,811865,514120,Abdominal ultrasound,17/10/2026 08:00:00,Recurrent upper abdominal pain,Routine,Completed
+402511,327893,811865,514120,Abdominal ultrasound,17/10/2026 08:15:00,Recurrent upper abdominal pain,Routine,Completed
+18621,44407,114185,519209,Renal ultrasound,30/06/2025 08:00:00,Reduced urine output and fatigue,Routine,Completed
+204003,775559,324265,496137,CT abdomen,2025-02-30,Acute lower abdominal pain,Routine,Completed
+457293,342476,845375,203597,Chest X-ray,12/03/2025 07:00:00,Chest discomfort requiring assessment,Routine,Completed
+465773,358908,933848,905042,CT abdomen,28/09/2025 07:00:00,Acute lower abdominal pain,Urgent,Completed
+61188,358908,933848,905042,CT abdomen,28/09/2025 07:15:00,Acute lower abdominal pain,Urgent,Completed
+584478,691959,45657,866778,Chest X-ray,21/02/2026 09:00:00,Chest discomfort requiring assessment,Urgent,Completed
+952979,691959,45657,866778,Chest X-ray,21/02/2026 09:15:00,Chest discomfort requiring assessment,Urgent,Completed
+832993,253310,373964,672774,Abdominal ultrasound,03/04/05 08:00,Recurrent upper abdominal pain,Urgent,Completed
+174755,253310,373964,672774,Abdominal ultrasound,26/04/2026 07:15:00,Recurrent upper abdominal pain,Urgent,Completed
+158250,772843,667734,227477,Abdominal ultrasound,04/02/2025 11:00:00,Recurrent upper abdominal pain,Routine,Completed
+113048,772843,667734,227477,Abdominal ultrasound,04/02/2025 11:15:00,Recurrent upper abdominal pain,Routine,Completed
+320902,179892,838923,927657,Abdominal ultrasound,15/01/2026 07:00:00,Recurrent upper abdominal pain,Routine,Completed
+921550,108132,718771,991907,,16/06/2026 08:00:00,Fever and systemic illness,Urgent,Completed
+265187,108132,718771,991907,Chest X-ray,16/06/2026 08:15:00,Fever and systemic illness,Urgent,Completed
+809591,158058,634737,778316,Chest X-ray,16/02/2025 09:00:00,Chest discomfort requiring assessment,Routine,Completed
+887599,158058,634737,778316,Chest X-ray,16/02/2025 09:15:00,Chest discomfort requiring assessment,Routine,Completed
+781360,253001,308649,802867,CT abdomen  ,07/07/2026 08:00:00,Acute lower abdominal pain,Urgent,Completed
+449514,253001,308649,802867,CT abdomen,07/07/2026 08:15:00,Acute lower abdominal pain,Urgent,Completed
+435428,770645,12405,170896,Chest X-ray,30/03/2026 09:00:00,Chest discomfort requiring assessment,Urgent,Completed
+991430,436172,126893,802867,,07/01/2026 07:00:00,Recurrent upper abdominal pain,Urgent,Completed
+657289,213056,970570,672774,Chest X-ray,28/07/2025 11:00:00,"Fever, cough and breathlessness",Routine,Completed
+524620,213056,970570,672774,Chest X-ray,28/07/2025 11:15:00,"Fever, cough and breathlessness",Routine,Completed
+844662,573409,202642,302939,Abdominal ultrasound,24/02/2026 11:00:00,Recurrent upper abdominal pain,Routine,Completed
+858530,573409,202642,302939,Abdominal ultrasound,24/02/2026 11:15:00,Recurrent upper abdominal pain,Routine,Completed
+125985,773327,132668,905042,Chest X-ray,08/05/2025 08:00:00,Wheezing and breathlessness,Routine,Completed
+109563,966447,719536,936595,Chest X-ray,29/11/2025 08:00:00,Chest discomfort requiring assessment,Routine,Completed
+174215,98433,642092,493485,CT abdomen,05/10/2026 07:00:00,Acute lower abdominal pain,Urgent,Completed
+643810,985906,640880,94735,,03/05/2026 09:00:00,Reduced urine output and fatigue,Urgent,Completed
+881841,757470,780866,367209,,26/06/2025 11:00:00,Recurrent upper abdominal pain,Urgent,Completed
+153632,93889,453301,519209,Chest X-ray,26/07/2025 09:00:00,Fever and systemic illness,Routine,Completed
+985036,872588,895101,493485,Abdominal ultrasound,25/05/2025 10:00:00,Recurrent upper abdominal pain,Routine,Completed
+74052,947600,763905,866778,Abdominal ultrasound,04/05/2025 08:00:00,Recurrent upper abdominal pain,Routine,Completed
+983847,399521,61257,738877,Abdominal ultrasound,11/05/2026 08:00:00,Recurrent upper abdominal pain,Routine,Completed
+815031,399521,61257,738877,Abdominal ultrasound,11/05/2026 08:15:00,Recurrent upper abdominal pain,Routine,Completed
+131758,470692,219782,94735,Chest X-ray,12/02/2026 08:00:00,Chest discomfort requiring assessment,Routine,Completed
+12997,230839,936204,936595,CT abdomen,08/07/2026 10:00:00,Acute lower abdominal pain,Urgent,Completed
+593749,535342,681993,936595,Abdominal ultrasound,20/05/2026 11:00:00,Recurrent upper abdominal pain,Urgent,Completed
+450135,468146,53017,94735,Abdominal ultrasound,19/10/2026 12:00:00,Recurrent upper abdominal pain,Urgent,Completed
+94957,821750,706442,802867,Chest X-ray,21/04/2025 07:00:00,Fever and systemic illness,Routine,Completed
+719755,869488,944316,94735,Chest X-ray,03/05/2025 08:00:00,Fever and systemic illness,Urgent,Completed
+891947,869488,944316,94735,Chest X-ray,03/05/2025 08:15:00,Fever and systemic illness,Urgent,Completed
+242229,298170,858525,927542,Chest X-ray,28/07/2025 11:00:00,Chest discomfort requiring assessment,Routine,Completed
+122465,298170,858525,927542,Chest X-ray,28/07/2025 11:15:00,Chest discomfort requiring assessment,Routine,Completed
+670728,277824,718000,903036,Chest X-ray,04/11/2025 10:00:00,Chest discomfort requiring assessment,Routine,Completed
+567077,184977,301268,105715,CT abdomen,18/04/2026 08:00:00,Acute lower abdominal pain,Urgent,Completed
+175968,424147,864916,96831,Chest X-ray,21/03/2026 09:00:00,"Fever, cough and breathlessness",Urgent,Completed
+440700,484894,825083,802867,CT abdomen,11/04/2026 07:00:00,Acute lower abdominal pain,Urgent,Completed
+43539,566484,567452,489154,CT abdomen,03/04/05 08:00,Acute lower abdominal pain,Routine,Completed
+270559,813144,433999,927542,Abdominal ultrasound,12/10/2026 08:00:00,Recurrent upper abdominal pain,Routine,Completed
+639751,813144,433999,927542,Abdominal ultrasound,12/10/2026 08:15:00,Recurrent upper abdominal pain,Routine,Completed
+55838,148346,207833,738877,Chest X-ray,13/07/2025 11:00:00,Chest discomfort requiring assessment,Routine,Completed
+156279,650248,720048,203597,Chest X-ray,27/04/2025 07:00:00,Chest discomfort requiring assessment,Routine,Completed
+587237,650248,720048,203597,Chest X-ray,27/04/2025 07:15:00,Chest discomfort requiring assessment,Routine,Completed
+447620,752538,291075,905042,CT abdomen,08/01/2026 09:00:00,Acute lower abdominal pain,Urgent,Completed
+260462,490619,301034,493485,Chest X-ray,03/02/2025 11:00:00,Wheezing and breathlessness,Urgent,Completed
+119556,490619,301034,493485,Chest X-ray,03/02/2025 11:15:00,Wheezing and breathlessness,Urgent,Completed
+742695,988380,419303,927657,Chest X-ray,01/10/2025 08:00:00,Wheezing and breathlessness,Urgent,Completed
+156217,988380,419303,927657,Chest X-ray,01/10/2025 08:15:00,Wheezing and breathlessness,Urgent,Completed
+704099,855659,459041,738877,Chest X-ray,05/09/2025 11:00:00,"Fever, cough and breathlessness",Routine,Completed
+198473,855659,459041,738877,Chest X-ray,05/09/2025 11:15:00,"Fever, cough and breathlessness",Routine,Completed
+996449,798617,924178,496137,Abdominal ultrasound,08/01/2025 11:00:00,Recurrent upper abdominal pain,Routine,Completed
+414069,798617,924178,496137,Abdominal ultrasound,08/01/2025 11:15:00,Recurrent upper abdominal pain,Routine,Completed
+901074,166742,748295,170896,CT abdomen,18/07/2025 07:00:00,Acute lower abdominal pain,Routine,Completed
+793797,166742,748295,170896,CT abdomen,18/07/2025 07:15:00,Acute lower abdominal pain,Routine,Completed
+512850,867999,299280,514120,Chest X-ray,23/01/2025 10:00:00,Chest discomfort requiring assessment,Routine,Completed
+898788,698066,283581,496137,CT abdomen,21/10/2025 09:00:00,Acute lower abdominal pain,Urgent,Completed
+281265,698066,283581,496137,CT abdomen,21/10/2025 09:15:00,Acute lower abdominal pain,Urgent,Completed
+522999,224477,993955,927542,Chest X-ray,27/06/2026 08:00:00,Wheezing and breathlessness,Urgent,Completed
+88684,349095,768634,94735,Renal ultrasound,17/04/2026 08:00:00,Reduced urine output and fatigue,Urgent,Completed
+612229,765300,54742,489154,Chest X-ray,2025-02-30,Fever and systemic illness,Urgent,Completed
+725841,765300,54742,489154,Chest X-ray,22/03/2026 09:15:00,,Urgent,Completed
+706211,531144,350047,496137,Abdominal ultrasound,15/07/2025 08:00:00,Recurrent upper abdominal pain,Routine,Completed
+706022,531144,350047,496137,Abdominal ultrasound,15/07/2025 08:15:00,Recurrent upper abdominal pain,Routine,Completed
+883805,115014,198004,672774,Chest X-ray,01/02/2026 08:00:00,Chest discomfort requiring assessment,Routine,Completed
+489347,68479,801323,57793,Chest X-ray,29/03/2025 10:00:00,Chest discomfort requiring assessment,Routine,Completed
+358727,96040,344094,367209,CT abdomen,21/10/2026 07:00:00,Acute lower abdominal pain,Urgent,Completed
+741688,96040,344094,367209,CT abdomen,21/10/2026 07:15:00,Acute lower abdominal pain,Urgent,Completed
+921041,516258,924131,738877,Renal ultrasound,17/01/2026 10:00:00,Reduced urine output and fatigue,Urgent,Completed
+730905,47769,167128,96831,Chest X-ray,09/04/2026 11:00:00,"Fever, cough and breathlessness",Urgent,Completed
+362989,362271,935351,367209,Chest X-ray,22/05/2025 10:00:00,"Fever, cough and breathlessness",Routine,Completed
+825456,362271,935351,367209,Chest X-ray,22/05/2025 10:15:00,"Fever, cough and breathlessness",Routine,Completed
+111250,571881,199341,903258,Abdominal ultrasound,05/07/2025 11:00:00,Recurrent upper abdominal pain,Routine,Completed
+198978,471946,78908,866778,Chest X-ray,08/04/2025 07:00:00,Fever and systemic illness,Routine,Completed
+510804,670100,527168,672774,Chest X-ray,13/01/2026 09:00:00,Chest discomfort requiring assessment,Routine,Completed
+766115,670100,527168,672774,Chest X-ray,13/01/2026 09:15:00,Chest discomfort requiring assessment,Routine,Completed
+896244,860006,746827,57793,CT abdomen,23/07/2025 07:00:00,Acute lower abdominal pain,Urgent,Completed
+732578,409954,779947,94735,Abdominal ultrasound,10/04/2026 10:00:00,Recurrent upper abdominal pain,Urgent,Completed
+808402,409954,779947,94735,Abdominal ultrasound,10/04/2026 10:15:00,Recurrent upper abdominal pain,Urgent,Completed
+691229,790632,64621,203597,Abdominal ultrasound,21/10/2026 13:00:00,Recurrent upper abdominal pain,Urgent,Completed
+955894,790632,64621,203597,Abdominal ultrasound,21/10/2026 13:15:00,Recurrent upper abdominal pain,Urgent,Completed
+464147,805158,673643,57793,Chest X-ray,16/03/2025 10:00:00,Palpitations and dizziness,Routine,Completed
+114844,908540,66843,936595,Abdominal ultrasound,2025-02-30,Recurrent upper abdominal pain,Routine,Completed
+326749,908540,66843,936595,Abdominal ultrasound,not-a-date,Recurrent upper abdominal pain,Routine,Completed
+294300,705990,352260,94735,Chest X-ray,02/06/2025 10:00:00,Chest discomfort requiring assessment,Routine,Completed
+797715,705990,352260,94735,Chest X-ray,02/06/2025 10:15:00,Chest discomfort requiring assessment,Routine,Completed
+825211,952258,698778,802867,Abdominal ultrasound,01/06/2026 08:00:00,Recurrent upper abdominal pain,Routine,Completed
+964150,152550,80237,203597,Chest X-ray,12/04/2026 11:00:00,Chest discomfort requiring assessment,Routine,Completed
+679993,906963,510959,302939,CT abdomen,20/05/2025 11:00:00,Acute lower abdominal pain,Urgent,Completed
+651159,746656,799201,514120,Chest X-ray,20/12/2025 07:00:00,Chest discomfort requiring assessment,Urgent,Completed
+645224,746656,799201,514120,Chest X-ray,20/12/2025 07:15:00,Chest discomfort requiring assessment,Urgent,Completed
+357290,953726,876738,927657,Chest X-ray,12/06/2025 10:00:00,Fever and systemic illness,Urgent,Completed
+35794,953726,876738,927657,Chest X-ray,12/06/2025 10:15:00,Fever and systemic illness,Urgent,Completed
+18423,801229,383657,802867,Chest X-ray,27/05/2025 10:00:00,Wheezing and breathlessness,Routine,Completed
+380329,126998,72970,170896,Abdominal ultrasound,2026-10-16T16:30:00+05:30,Recurrent upper abdominal pain,Routine,Completed
+187255,126998,72970,170896,Abdominal ultrasound,16/10/2026 11:15:00,Recurrent upper abdominal pain,Routine,Completed
+948591,74667,520710,991907,Chest X-ray,08/01/2026 08:00:00,"Fever, cough and breathlessness",Routine,Completed
+618031,74667,520710,991907,Chest X-ray  ,08/01/2026 08:15:00,"Fever, cough and breathlessness",Routine,Completed
+828284,398993,491280,96831,Abdominal ultrasound,21/02/2025 08:00:00,Recurrent upper abdominal pain,Routine,Completed
+244728,398993,491280,96831,Abdominal ultrasound  ,21/02/2025 08:15:00,Recurrent upper abdominal pain,Routine,Completed
+136834,742111,668457,367209,Chest X-ray,09/02/2025 07:00:00,Chest discomfort requiring assessment,Routine,Completed
+263077,742111,668457,367209,Chest X-ray  ,09/02/2025 07:15:00,Chest discomfort requiring assessment,Routine,Completed
+210100,367494,531903,905042,CT abdomen,13/01/2026 10:00:00,,Urgent,Completed
+107472,367494,531903,905042,CT abdomen,13/01/2026 10:15:00,Acute lower abdominal pain,Urgent,Completed
+440288,76283,445022,927542,Chest X-ray,14/10/2025 08:00:00,Wheezing and breathlessness,Urgent,Completed
+665464,76283,445022,927542,Chest X-ray,14/10/2025 08:15:00,Wheezing and breathlessness,Urgent,Completed
+136170,741081,291657,57793,Abdominal ultrasound,09/02/2026 09:00:00,Recurrent upper abdominal pain,Urgent,Completed
+318042,741081,291657,57793,Abdominal ultrasound,09/02/2026 09:15:00,Recurrent upper abdominal pain,Urgent,Completed
+870744,442808,46060,367209,Renal ultrasound,01/02/2026 08:00:00,Reduced urine output and fatigue,Routine,Completed
+889748,442808,46060,367209,Renal ultrasound,01/02/2026 08:15:00,Reduced urine output and fatigue,Routine,Completed
+913685,597712,397092,493485,Abdominal ultrasound,02/01/2026 07:00:00,Recurrent upper abdominal pain,Routine,Completed
+432495,68130,118804,802867,Abdominal ultrasound,22/01/2025 09:00:00,Recurrent upper abdominal pain,Routine,Completed
+685474,342918,355670,96831,Chest X-ray,28/12/2025 10:00:00,Chest discomfort requiring assessment,Routine,Completed
+351265,435847,572942,905042,CT abdomen,08/11/2025 08:00:00,Acute lower abdominal pain,Urgent,Completed
+273545,435847,572942,905042,CT abdomen,08/11/2025 08:15:00,Acute lower abdominal pain,Urgent,Completed
+275410,617798,319752,991907,Chest X-ray,15/09/2025 11:00:00,Wheezing and breathlessness,Urgent,Completed
+292021,617798,319752,991907,Chest X-ray,15/09/2025 11:15:00,Wheezing and breathlessness,Urgent,Completed
+910589,427297,892575,771240,Chest X-ray,13/02/2025 10:00:00,"Fever, cough and breathlessness",Urgent,Completed
+763290,171094,824688,302939,Chest X-ray,23/06/2026 07:00:00,Wheezing and breathlessness,rOUTINE,Completed
+334112,171094,824688,302939,Chest X-ray,23/06/2026 07:15:00,Wheezing and breathlessness,Routine,Completed
+550953,845428,370165,519209,Abdominal ultrasound,08/09/2025 07:00:00,Recurrent upper abdominal pain,Routine,Completed
+410635,791702,413234,302939,Chest X-ray,30/09/2025 07:00:00,Palpitations and dizziness,Routine,Completed
+229669,11809,629101,514120,Chest X-ray,29/01/2026 10:00:00,Chest discomfort requiring assessment,Routine,Completed
+204365,11809,629101,514120,Chest X-ray,29/01/2026 10:15:00,Chest discomfort requiring assessment,Routine,Completed
+767325,301482,127809,903036,CT abdomen,05/10/2026 07:00:00,Acute lower abdominal pain,Urgent,Completed
+507444,103042,376036,514120,Chest X-ray,02/07/2025 07:00:00,Fever and systemic illness,Urgent,Completed
+824250,190794,999821,514120,Chest X-ray,24/03/2025 09:00:00,Chest discomfort requiring assessment,Urgent,Completed
+162894,492939,290988,866778,Chest X-ray,24/11/2025 08:00:00,"Fever, cough and breathlessness",Routine,Completed
+359656,22476,575101,493485,Abdominal ultrasound,27/02/2026 11:00:00,Recurrent upper abdominal pain,rOUTINE,Completed
+704665,672464,726155,927657,Chest X-ray,02/11/2025 09:00:00,Fever and systemic illness,Routine,Completed
+200909,945414,853458,514120,Abdominal ultrasound,28/02/2025 11:00:00,Recurrent upper abdominal pain,Routine,Completed
+748741,945414,853458,514120,Abdominal ultrasound,28/02/2025 11:15:00,Recurrent upper abdominal pain,Routine,Completed
+334080,47397,643807,738877,Chest X-ray,24/01/2025 09:00:00,Chest discomfort requiring assessment,Routine,Completed
+797648,782652,241223,991907,CT abdomen,21/04/2026 11:00:00,Acute lower abdominal pain,Urgent,Completed
+96390,422927,374965,203597,Chest X-ray,07/05/2026 10:00:00,Palpitations and dizziness,Urgent,Completed
+372436,422927,374965,203597,Chest X-ray,07/05/2026 10:15:00,Palpitations and dizziness,Urgent,Completed
+47807,697670,998004,866778,Chest X-ray,27/10/2026 09:00:00,"Fever, cough and breathlessness",Urgent,Completed
+791008,278258,247824,514120,Renal ultrasound,09/07/2026 07:00:00,Reduced urine output and fatigue,Routine,Completed
+525207,38530,51372,227477,Abdominal ultrasound,28/03/2025 07:00:00,Recurrent upper abdominal pain,Routine,Completed
+888166,82735,628033,514120,Chest X-ray,11/11/2025 08:00:00,Palpitations and dizziness,Routine,Completed
+653104,353743,912377,57793,Chest X-ray,12/11/2025 09:00:00,Chest discomfort requiring assessment,Routine,Completed
+318883,197246,528911,802867,CT abdomen,12/05/2025 10:00:00,Acute lower abdominal pain,Urgent,Completed
+133859,197246,528911,802867,CT abdomen,12/05/2025 10:15:00,Acute lower abdominal pain,Urgent,Completed
+334003,965374,101305,519209,Renal ultrasound,10/04/2025 07:00:00,Reduced urine output and fatigue,Urgent,Completed
+292097,49916,18518,738877,CT abdomen,07/04/2026 08:00:00,Acute lower abdominal pain,Urgent,Completed
+509742,49916,18518,738877,CT abdomen,07/04/2026 08:15:00,Acute lower abdominal pain,Urgent,Completed
+619374,271722,830594,203597,Chest X-ray,15/11/2025 08:00:00,Palpitations and dizziness,Routine,Completed
+393639,185261,876870,905042,Abdominal ultrasound,05/10/2026 13:00:00,Recurrent upper abdominal pain,Routine,Completed
+378310,185261,876870,905042,Abdominal ultrasound,05/10/2026 13:15:00,Recurrent upper abdominal pain,Routine,Completed
+571791,665433,562406,866778,Chest X-ray,06/07/2025 07:00:00,"Fever, cough and breathlessness",Routine,Completed
+200500,665433,562406,866778,Chest X-ray,06/07/2025 07:15:00,"Fever, cough and breathlessness",Routine,Completed
+715966,643810,693574,519209,Chest X-ray,27/05/2026 11:00:00,Chest discomfort requiring assessment,rOUTINE,Completed
+143040,764777,494906,227477,Chest X-ray,22/08/2025 10:00:00,Fever and systemic illness,Urgent,Completed
+877578,139478,155756,203597,Chest X-ray,10/12/2025 07:00:00,Fever and systemic illness,Urgent,Completed
+994726,139478,155756,203597,Chest X-ray,10/12/2025 07:15:00,Fever and systemic illness,Urgent,Completed
+16215,988014,404932,738877,Abdominal ultrasound,19/05/2026 08:00:00,Recurrent upper abdominal pain,Urgent,Completed
+895118,216080,145787,866778,Chest X-ray,16/03/2025 10:00:00,Fever and systemic illness,Routine,Completed
+360533,216080,145787,866778,Chest X-ray,16/03/2025 10:15:00,Fever and systemic illness,Routine,Completed
+773774,655620,698594,778316,Abdominal ultrasound,14/12/2025 09:00:00,Recurrent upper abdominal pain,Routine,Completed
+550853,655620,698594,778316,Abdominal ultrasound,14/12/2025 09:15:00,Recurrent upper abdominal pain,Routine,Completed
+505846,526991,419783,672774,Chest X-ray,18/01/2025 07:00:00,"Fever, cough and breathlessness",Routine,Completed
+65424,526991,419783,672774,Chest X-ray,18/01/2025 07:15:00,"Fever, cough and breathlessness",Routine,Completed
+392831,668759,169043,514120,Chest X-ray,22/02/2025 09:00:00,Chest discomfort requiring assessment,Routine,Completed
+465739,415537,444661,57793,CT abdomen,23/04/2025 09:00:00,Acute lower abdominal pain,Urgent,Completed
+328057,415537,444661,57793,CT abdomen,23/04/2025 09:15:00,Acute lower abdominal pain,Urgent,Completed
+555004,315879,200631,519209,Chest X-ray,19/06/2026 07:00:00,Palpitations and dizziness,Urgent,Completed
+727951,537002,810820,812908,Chest X-ray,03/04/05 08:00,Palpitations and dizziness,Urgent,Completed
+307947,537002,810820,812908,Chest X-ray,not-a-date,Palpitations and dizziness,Urgent,Completed
+350362,60682,324003,672774,Renal ultrasound,15/01/2026 10:00:00,Reduced urine output and fatigue,Routine,Completed
+46270,60682,324003,672774,Renal ultrasound,15/01/2026 10:15:00,Reduced urine output and fatigue,Routine,Completed
+445173,865717,267754,105715,Abdominal ultrasound,30/03/2025 10:00:00,,Routine,Completed
+450950,865717,267754,105715,Abdominal ultrasound,30/03/2025 10:15:00,Recurrent upper abdominal pain,Routine,Completed
+670666,286617,455522,227477,Chest X-ray,11/12/2025 10:00:00,"Fever, cough and breathlessness",Routine,Completed
+165484,336748,871648,302939,Chest X-ray,01/12/2025 07:00:00,Chest discomfort requiring assessment,Routine,Completed
+124586,153327,884320,866778,CT abdomen,07/10/2026 13:00:00,Acute lower abdominal pain,Urgent,Completed
+13233,153327,884320,866778,CT abdomen,07/10/2026 13:15:00,Acute lower abdominal pain,Urgent,Completed
+852059,388307,237624,57793,Chest X-ray,06/04/2026 09:00:00,Palpitations and dizziness,Urgent,Completed
+592291,388307,237624,57793,Chest X-ray,06/04/2026 09:15:00,Palpitations and dizziness,Urgent,Completed
+918158,810690,613146,905042,Chest X-ray,17/08/2025 07:00:00,Palpitations and dizziness,Urgent,Completed
+739773,647551,648957,94735,Abdominal ultrasound,20/05/2026 07:00:00,Recurrent upper abdominal pain,Routine,Completed
+882446,816618,535769,991907,Abdominal ultrasound,25/05/2026 07:00:00,Recurrent upper abdominal pain,Routine,Completed
+703566,816618,535769,991907,Abdominal ultrasound  ,25/05/2026 07:15:00,Recurrent upper abdominal pain,Routine,Completed
+868493,474304,761576,227477,Chest X-ray,27/01/2025 07:00:00,Chest discomfort requiring assessment,Routine,Completed
+630887,478750,733933,802867,Chest X-ray,02/01/2026 07:00:00,Fever and systemic illness,Urgent,Completed
+965921,478750,733933,802867,Chest X-ray,02/01/2026 07:15:00,Fever and systemic illness,Urgent,Completed
+612849,829327,904963,738877,CT abdomen,08/01/2026 07:00:00,Acute lower abdominal pain,Urgent,Completed
+185478,829327,904963,738877,CT abdomen,08/01/2026 07:15:00,Acute lower abdominal pain,Urgent,Completed
+427094,972800,460197,778316,Chest X-ray,03/08/2025 09:00:00,"Fever, cough and breathlessness",Urgent,Completed
+866086,972800,460197,778316,Chest X-ray,03/08/2025 09:15:00,"Fever, cough and breathlessness",Urgent,Completed
+777499,923002,289519,738877,Abdominal ultrasound,26/10/2026 13:00:00,Recurrent upper abdominal pain,Urgent,Completed
+78537,567304,504851,489154,CT abdomen,24/03/2026 08:00:00,Acute lower abdominal pain,Routine,Completed
+300404,405378,541057,889006,Abdominal ultrasound,06/01/2026 07:00:00,Recurrent upper abdominal pain,Routine,Completed
+778523,460085,163614,927657,Chest X-ray,23/06/2025 11:00:00,Wheezing and breathlessness,Routine,Completed
+508543,460085,163614,927657,Chest X-ray,not-a-date,Wheezing and breathlessness,Routine,Completed
+514780,999383,629043,936595,Chest X-ray,14/05/2025 08:00:00,Chest discomfort requiring assessment,Routine,Completed
+617937,999383,629043,936595,Chest X-ray,14/05/2025 08:15:00,Chest discomfort requiring assessment,Routine,Completed
+772284,756222,398205,903036,CT abdomen,09/10/2025 10:00:00,Acute lower abdominal pain,Urgent,Completed
+932205,756222,398205,903036,CT abdomen,09/10/2025 10:15:00,Acute lower abdominal pain,Urgent,Completed
+208698,23604,42020,302939,Abdominal ultrasound,04/05/2025 09:00:00,Recurrent upper abdominal pain,Urgent,Completed
+744208,823822,161517,937192,Chest X-ray,24/07/2025 09:00:00,Palpitations and dizziness,Urgent,Completed
+868499,303159,403081,889006,Chest X-ray,01/07/2025 11:00:00,"Fever, cough and breathlessness",Routine,Completed
+859729,104324,37138,738877,Abdominal ultrasound,23/10/2026 11:00:00,Recurrent upper abdominal pain,Routine,Completed
+419072,104324,37138,738877,Abdominal ultrasound,23/10/2026 11:15:00,Recurrent upper abdominal pain,Routine,Completed
+912707,994531,172558,866778,Chest X-ray,03/04/05 08:00,Fever and systemic illness,Routine,Completed
+719970,240177,431353,812908,Chest X-ray,19/03/2026 10:00:00,Chest discomfort requiring assessment,Routine,Completed
+876136,240177,431353,812908,Chest X-ray,19/03/2026 10:15:00,Chest discomfort requiring assessment,Routine,Completed
+182425,549731,221749,812908,CT abdomen,04/06/2025 09:00:00,Acute lower abdominal pain,Urgent,Completed
+384384,549731,221749,812908,CT abdomen,04/06/2025 09:15:00,Acute lower abdominal pain,Urgent,Completed
+191194,300519,926072,802867,,14/12/2025 09:00:00,Acute lower abdominal pain,Urgent,Completed
+722454,20259,785891,496137,Chest X-ray,01/12/2025 10:00:00,Fever and systemic illness,Urgent,Completed
+565433,685138,52590,778316,Abdominal ultrasound,03/04/05 08:00,Recurrent upper abdominal pain,Routine,Completed
+576260,685138,52590,778316,Abdominal ultrasound,26/05/2025 09:15:00,Recurrent upper abdominal pain,Routine,Completed
+776683,412178,169209,889006,Abdominal ultrasound,17/02/2026 08:00:00,Recurrent upper abdominal pain,Routine,Completed
+328355,19052,696281,771240,Renal ultrasound,08/01/2025 07:00:00,Reduced urine output and fatigue,Routine,Completed
+753591,19052,696281,771240,Renal ultrasound,08/01/2025 07:15:00,Reduced urine output and fatigue,Routine,Completed
+192462,719773,645956,738877,Chest X-ray,13/04/2025 10:00:00,Chest discomfort requiring assessment,Routine,Completed
+884877,719773,645956,738877,Chest X-ray,13/04/2025 10:15:00,Chest discomfort requiring assessment,Routine,Completed
+879678,641171,192149,227477,CT abdomen,25/03/2026 10:00:00,Acute lower abdominal pain,Urgent,Completed
+382699,641171,192149,227477,CT abdomen,25/03/2026 10:15:00,Acute lower abdominal pain,Urgent,Completed
+109059,213899,632945,227477,Chest X-ray,01/11/2025 11:00:00,"Fever, cough and breathlessness",Urgent,Completed
+521007,213899,632945,227477,Chest X-ray,01/11/2025 11:15:00,"Fever, cough and breathlessness",Urgent,Completed
+403094,469858,129595,802867,CT abdomen,24/05/2025 09:00:00,Acute lower abdominal pain,Urgent,Completed
+285175,95931,862824,778316,Chest X-ray,08/03/2026 07:00:00,Palpitations and dizziness,Routine,Completed
+905696,496555,814717,991907,Abdominal ultrasound,09/05/2025 10:00:00,Recurrent upper abdominal pain,Routine,Completed
+971188,496555,814717,991907,Abdominal ultrasound,09/05/2025 10:15:00,Recurrent upper abdominal pain,Routine,Completed
+502828,458254,568016,866778,Chest X-ray,23/08/2025 11:00:00,Chest discomfort requiring assessment,Routine,Completed
+672891,458254,568016,866778,Chest X-ray,23/08/2025 11:15:00,Chest discomfort requiring assessment,Routine,Completed
+957050,737617,173100,778316,Chest X-ray,11/08/2025 11:00:00,Chest discomfort requiring assessment,Routine,Completed
+250265,737617,173100,778316,Chest X-ray,11/08/2025 11:15:00,Chest discomfort requiring assessment,Routine,Completed
+136880,353959,284125,302939,CT abdomen,27/10/2026 11:00:00,Acute lower abdominal pain,Urgent,Completed
+251440,353959,284125,302939,CT abdomen,2025-02-30,Acute lower abdominal pain,Urgent,Completed
+834919,575375,527663,489154,Renal ultrasound,08/09/2025 07:00:00,Reduced urine output and fatigue,Urgent,Completed
+715720,220815,415377,889006,,18/07/2025 07:00:00,Acute lower abdominal pain,Urgent,Completed
+560479,156476,949758,672774,Chest X-ray,21/12/2025 09:00:00,Palpitations and dizziness,Routine,Completed
+707412,159697,927532,170896,Abdominal ultrasound,04/05/2025 07:00:00,Recurrent upper abdominal pain,Routine,Completed
+24950,602467,797253,96831,Chest X-ray,31/03/2026 09:00:00,Palpitations and dizziness,Routine,Completed
+596244,602467,797253,96831,Chest X-ray,31/03/2026 09:15:00,Palpitations and dizziness,Routine,Completed
+135836,685698,469833,927542,Chest X-ray,10/02/2025 09:00:00,Chest discomfort requiring assessment,Routine,Completed
+539147,363538,39835,802867,CT abdomen,21/10/2025 10:00:00,Acute lower abdominal pain,Urgent,Completed
+827674,363538,39835,802867,CT abdomen,21/10/2025 10:15:00,Acute lower abdominal pain,Urgent,Completed
+266492,235095,676616,738877,Abdominal ultrasound,10/03/2026 10:00:00,Recurrent upper abdominal pain,Urgent,Completed
+566039,235095,676616,738877,Abdominal ultrasound,10/03/2026 10:15:00,Recurrent upper abdominal pain,Urgent,Completed
+257311,715521,538390,905042,Chest X-ray,17/10/2026 11:00:00,Fever and systemic illness,Urgent,Completed
+757770,715521,538390,905042,Chest X-ray,17/10/2026 11:15:00,Fever and systemic illness,Urgent,Completed
+143504,198923,72960,771240,Chest X-ray,11/12/2025 10:00:00,"Fever, cough and breathlessness",Routine,Completed
+156070,606915,357951,889006,Abdominal ultrasound,27/06/2026 07:00:00,Recurrent upper abdominal pain,Routine,Completed
+502256,549165,500400,302939,Chest X-ray,08/01/2025 11:00:00,Fever and systemic illness,Urgent,Completed
+913606,549165,500400,302939,Chest X-ray,08/01/2025 11:15:00,Fever and systemic illness,Urgent,Completed
+648971,871415,507113,771240,Chest X-ray,24/09/2025 11:00:00,Chest discomfort requiring assessment,Routine,Completed
+127194,871415,507113,771240,Chest X-ray,24/09/2025 11:15:00,Chest discomfort requiring assessment,Routine,Completed
+468875,101556,294827,496137,CT abdomen,07/04/2026 11:00:00,Acute lower abdominal pain,Urgent,Completed
+647887,480458,740206,496137,CT abdomen,14/05/2025 10:00:00,Acute lower abdominal pain,Urgent,Completed
+604049,480458,740206,496137,,14/05/2025 10:15:00,Acute lower abdominal pain,Urgent,Completed
+560715,554334,610761,905042,Renal ultrasound,19/02/2025 10:00:00,Reduced urine output and fatigue,Urgent,Completed
+532444,273555,912474,778316,Renal ultrasound,15/01/2026 08:00:00,Reduced urine output and fatigue,Routine,Completed
+117415,273555,912474,778316,Renal ultrasound,15/01/2026 08:15:00,Reduced urine output and fatigue,Routine,Completed
+83200,268219,15502,991907,Abdominal ultrasound,20/10/2026 08:00:00,Recurrent upper abdominal pain,Routine,Completed
+877466,268219,15502,991907,Abdominal ultrasound,20/10/2026 08:15:00,Recurrent upper abdominal pain,Routine,Completed
+461620,902094,296272,94735,Chest X-ray,18/02/2026 08:00:00,"Fever, cough and breathlessness",Routine,Completed
+975420,902094,296272,94735,Chest X-ray,18/02/2026 08:15:00,"Fever, cough and breathlessness",Routine,Completed
+450762,643290,471899,866778,Abdominal ultrasound,14/04/2025 10:00:00,Recurrent upper abdominal pain,Routine,Completed
+969127,643290,471899,866778,Abdominal ultrasound,14/04/2025 10:15:00,Recurrent upper abdominal pain,Routine,Completed
+439269,828298,365577,812908,Chest X-ray,28/11/2025 11:00:00,Chest discomfort requiring assessment,Routine,Completed
+795561,828298,365577,812908,Chest X-ray,28/11/2025 11:15:00,Chest discomfort requiring assessment,Routine,Completed
+260318,193657,523215,672774,CT abdomen,21/03/2026 09:00:00,Acute lower abdominal pain,Urgent,Completed
+534842,193657,523215,672774,CT abdomen,21/03/2026 09:15:00,Acute lower abdominal pain,Urgent,Completed
+269658,632978,406938,812908,Chest X-ray,16/10/2025 10:00:00,Palpitations and dizziness,Urgent,Completed
+599755,972673,554382,57793,Chest X-ray,13/06/2026 09:00:00,Fever and systemic illness,Urgent,Completed
+21310,655630,849272,493485,Abdominal ultrasound,04/03/2025 07:00:00,,Routine,Completed
+804296,255477,815650,493485,Abdominal ultrasound,20/06/2025 07:00:00,Recurrent upper abdominal pain,Routine,Completed
+197131,255477,815650,493485,Abdominal ultrasound,20/06/2025 07:15:00,Recurrent upper abdominal pain,Routine,Completed
+19951,37319,294951,94735,Chest X-ray,02/04/2025 08:00:00,Chest discomfort requiring assessment,Routine,Completed
+696606,403626,449245,367209,Chest X-ray,23/05/2026 10:00:00,Chest discomfort requiring assessment,Routine,Completed
+407324,403626,449245,367209,Chest X-ray,03/04/05 08:00,Chest discomfort requiring assessment,Routine,Completed
+230481,540281,462065,367209,CT abdomen,30/05/2026 10:00:00,Acute lower abdominal pain,Urgent,Completed
+396681,383414,353093,889006,CT abdomen,20/09/2025 09:00:00,Acute lower abdominal pain,Urgent,Completed
+687392,383414,353093,889006,CT abdomen,20/09/2025 09:15:00,Acute lower abdominal pain,Urgent,Completed
+413984,82743,627192,57793,Chest X-ray,17/04/2026 11:00:00,Wheezing and breathlessness,Urgent,Completed
+727020,82743,627192,57793,Chest X-ray,17/04/2026 11:15:00,Wheezing and breathlessness,Urgent,Completed
+579375,245699,224080,936595,Chest X-ray,24/01/2026 11:00:00,Wheezing and breathlessness,Routine,Completed
+518574,245699,224080,936595,Chest X-ray,24/01/2026 11:15:00,Wheezing and breathlessness,Routine,Completed
+546875,201446,927779,496137,Chest X-ray,29/01/2025 09:00:00,Fever and systemic illness,Urgent,Completed
+226617,201446,927779,496137,Chest X-ray,29/01/2025 09:15:00,Fever and systemic illness,Urgent,Completed
+997557,922769,92882,738877,Chest X-ray,05/05/2026 09:00:00,"Fever, cough and breathlessness",Routine,Completed
+567908,630898,934096,936595,Chest X-ray,14/04/2025 10:00:00,Chest discomfort requiring assessment,Routine,Completed
+637045,140356,666300,489154,CT abdomen,25/10/2026 13:00:00,Acute lower abdominal pain,Urgent,Completed
+629476,575789,942139,778316,Chest X-ray,28/12/2025 10:00:00,Palpitations and dizziness,Urgent,Completed
+303475,575789,942139,778316,Chest X-ray,28/12/2025 10:15:00,Palpitations and dizziness,Urgent,Completed
+299726,189985,960928,771240,Chest X-ray,06/04/2026 08:00:00,Chest discomfort requiring assessment,Urgent,Completed
+379611,318842,53691,802867,Chest X-ray,2026-05-28T03:00:00-04:00,"Fever, cough and breathlessness",Routine,Completed
+69980,318842,53691,802867,Chest X-ray,28/05/2026 07:15:00,"Fever, cough and breathlessness",Routine,Completed
+461274,90126,458261,227477,Abdominal ultrasound,31/10/2025 10:00:00,Recurrent upper abdominal pain,Routine,Completed
+947857,882068,287206,927657,Abdominal ultrasound,14/04/2026 10:00:00,Recurrent upper abdominal pain,Routine,Completed
+733090,882068,287206,927657,Abdominal ultrasound,14/04/2026 10:15:00,Recurrent upper abdominal pain,Routine,Completed
+805223,495216,534322,302939,Chest X-ray,13/01/2025 09:00:00,Chest discomfort requiring assessment,Routine,Completed
+387934,495216,534322,302939,Chest X-ray,13/01/2025 09:15:00,Chest discomfort requiring assessment,Routine,Completed
+822037,218713,483099,496137,CT abdomen,03/09/2025 10:00:00,Acute lower abdominal pain,Urgent,Completed
+303790,218713,483099,496137,CT abdomen,03/09/2025 10:15:00,Acute lower abdominal pain,Urgent,Completed
+216424,570919,510149,672774,Chest X-ray,27/05/2026 07:00:00,Wheezing and breathlessness,Urgent,Completed
+313498,722859,136326,170896,Chest X-ray,23/10/2026 09:00:00,Palpitations and dizziness,Urgent,Completed
+600970,722859,136326,170896,Chest X-ray,23/10/2026 09:15:00,Palpitations and dizziness,Urgent,Completed
+327673,357614,981129,812908,Chest X-ray,16/07/2025 08:00:00,Wheezing and breathlessness,Routine,Completed
+631227,690742,672135,94735,Abdominal ultrasound,24/04/2025 08:00:00,Recurrent upper abdominal pain,Routine,Completed
+214601,690742,672135,94735,Abdominal ultrasound,24/04/2025 08:15:00,Recurrent upper abdominal pain,Routine,Completed
+313677,315901,911006,489154,Chest X-ray,05/01/2026 09:00:00,Fever and systemic illness,Routine,Completed
+855912,755815,221499,903036,Chest X-ray,30/05/2025 11:00:00,Chest discomfort requiring assessment,Routine,Completed
+710978,653151,309472,991907,CT abdomen,03/04/05 08:00,Acute lower abdominal pain,Urgent,Completed
+967909,653151,309472,991907,CT abdomen,2025-05-11T03:15:00-04:00,Acute lower abdominal pain,Urgent,Completed
+772214,151271,828116,105715,Chest X-ray,24/02/2025 10:00:00,Palpitations and dizziness,Urgent,Completed
+880684,151271,828116,105715,Chest X-ray,24/02/2025 10:15:00,Palpitations and dizziness,Urgent,Completed
+285831,58177,731967,802867,Chest X-ray,30/05/2026 09:00:00,Fever and systemic illness,Urgent,Completed
+982076,58177,731967,802867,Chest X-ray  ,30/05/2026 09:15:00,Fever and systemic illness,Urgent,Completed
+196176,517307,760987,866778,Chest X-ray,14/07/2026 07:00:00,Fever and systemic illness,Urgent,Completed
+720354,517307,760987,866778,Chest X-ray,14/07/2026 07:15:00,Fever and systemic illness,Urgent,Completed
+740177,967639,986232,672774,Abdominal ultrasound,17/10/2026 08:00:00,Recurrent upper abdominal pain,Routine,Completed
+796722,218098,729167,493485,Chest X-ray,10/09/2025 08:00:00,Fever and systemic illness,Routine,Completed
+652917,857471,666168,496137,Chest X-ray,03/04/05 08:00,Chest discomfort requiring assessment,Routine,Completed
+937192,820698,629503,302939,CT abdomen,05/03/2026 08:00:00,Acute lower abdominal pain,Urgent,Completed
+653115,820698,629503,302939,CT abdomen,05/03/2026 08:15:00,Acute lower abdominal pain,Urgent,Completed
+112693,651584,604511,778316,CT abdomen,10/04/2026 08:00:00,Acute lower abdominal pain,Urgent,Completed
+873676,370418,93960,94735,Renal ultrasound,05/07/2026 11:00:00,Reduced urine output and fatigue,Urgent,Completed
+512056,616183,374664,519209,Chest X-ray,10/11/2025 09:00:00,"Fever, cough and breathlessness",Routine,Completed
+818144,616183,374664,519209,,10/11/2025 09:15:00,"Fever, cough and breathlessness",Routine,Completed
+849016,265287,779949,771240,Abdominal ultrasound,24/02/2026 10:00:00,Recurrent upper abdominal pain,Routine,Completed
+170617,835572,225999,203597,Renal ultrasound,07/01/2026 09:00:00,Reduced urine output and fatigue,Routine,Completed
+810230,988637,519851,905042,,02/10/2026 11:00:00,Acute lower abdominal pain,Routine,Completed
+862297,988637,519851,905042,CT abdomen,02/10/2026 11:15:00,Acute lower abdominal pain,Routine,Completed
+268232,94521,516296,937192,Chest X-ray,24/05/2026 11:00:00,Chest discomfort requiring assessment,Routine,Completed
+295059,94521,516296,937192,Chest X-ray,24/05/2026 11:15:00,Chest discomfort requiring assessment,Routine,Completed
+734046,682290,261132,367209,CT abdomen,10/07/2025 10:00:00,Acute lower abdominal pain,Urgent,Completed
+830582,205600,817162,489154,Renal ultrasound,06/06/2026 07:00:00,Reduced urine output and fatigue,Urgent,Completed
+401327,205600,817162,489154,Renal ultrasound,06/06/2026 07:15:00,Reduced urine output and fatigue,Urgent,Completed
+968798,937560,690922,105715,CT abdomen,02/01/2025 09:00:00,Acute lower abdominal pain,Urgent,Completed
+551326,937560,690922,105715,CT abdomen,02/01/2025 09:15:00,Acute lower abdominal pain,Urgent,Completed
+434975,475070,481390,96831,Renal ultrasound,28/10/2025 11:00:00,Reduced urine output and fatigue,Routine,Completed
+92292,475070,481390,96831,,28/10/2025 11:15:00,Reduced urine output and fatigue,Routine,Completed
+599820,422779,649646,227477,Abdominal ultrasound,24/06/2025 07:00:00,Recurrent upper abdominal pain,rOUTINE,Completed
+238658,508124,387525,903258,Chest X-ray,09/06/2025 08:00:00,Wheezing and breathlessness,Routine,Completed
+920853,508124,387525,903258,Chest X-ray,09/06/2025 08:15:00,Wheezing and breathlessness,Routine,Completed
+92074,405174,47261,903036,Chest X-ray,12/03/2025 10:00:00,Chest discomfort requiring assessment,Routine,Completed
+803829,405174,47261,903036,Chest X-ray,12/03/2025 10:15:00,Chest discomfort requiring assessment,Routine,Completed
+331942,483980,873003,903036,CT abdomen,13/10/2026 13:00:00,Acute lower abdominal pain,Urgent,Completed
+598346,483980,873003,903036,CT abdomen,13/10/2026 13:15:00,Acute lower abdominal pain,Urgent,Completed
+407795,291180,91095,519209,Renal ultrasound,04/09/2025 07:00:00,Reduced urine output and fatigue,Urgent,Completed
+143975,101347,625390,889006,Chest X-ray,25/05/2025 08:00:00,Fever and systemic illness,Urgent,Completed
+762778,101347,625390,889006,Chest X-ray,25/05/2025 08:15:00,Fever and systemic illness,Urgent,Completed
+243161,133221,194201,367209,Abdominal ultrasound,22/02/2026 11:00:00,Recurrent upper abdominal pain,Routine,Completed
+896870,503244,61118,302939,Abdominal ultrasound,05/07/2025 07:00:00,Recurrent upper abdominal pain,Routine,Completed
+155506,503244,61118,302939,Abdominal ultrasound,05/07/2025 07:15:00,Recurrent upper abdominal pain,Routine,Completed
+873422,578242,26479,927542,Renal ultrasound,16/10/2025 10:00:00,Reduced urine output and fatigue,Routine,Completed
+479326,578242,26479,927542,Renal ultrasound,16/10/2025 10:15:00,Reduced urine output and fatigue,Routine,Completed
+543083,355648,34958,94735,Chest X-ray,21/02/2026 07:00:00,Chest discomfort requiring assessment,Routine,Completed
+278398,505309,279089,936595,CT abdomen,27/12/2025 10:00:00,Acute lower abdominal pain,Urgent,Completed
+602079,505309,279089,936595,CT abdomen,27/12/2025 10:15:00,Acute lower abdominal pain,Urgent,Completed
+271250,190738,756812,170896,Abdominal ultrasound,21/10/2025 11:00:00,Recurrent upper abdominal pain,Urgent,Completed
+514225,179370,678977,889006,Renal ultrasound,24/10/2026 07:00:00,Reduced urine output and fatigue,Urgent,Completed
+894910,602941,553933,105715,Chest X-ray,17/10/2025 11:00:00,Wheezing and breathlessness,Routine,Completed
+699306,828537,929593,489154,Abdominal ultrasound,29/06/2026 11:00:00,Recurrent upper abdominal pain,Routine,Completed
+538319,422045,275550,903036,Abdominal ultrasound,14/12/2025 07:00:00,Recurrent upper abdominal pain,Routine,Completed
+134146,422045,275550,903036,Abdominal ultrasound,14/12/2025 07:15:00,Recurrent upper abdominal pain,Routine,Completed
+99695,254625,299921,496137,Chest X-ray,02/05/2025 08:00:00,Chest discomfort requiring assessment,Routine,Completed
+902847,377838,697238,771240,CT abdomen  ,18/08/2025 10:00:00,Acute lower abdominal pain,Urgent,Completed
+493924,377838,697238,771240,CT abdomen,18/08/2025 10:15:00,Acute lower abdominal pain,Urgent,Completed
+676190,718060,978383,937192,Abdominal ultrasound,04/04/2026 09:00:00,Recurrent upper abdominal pain,Urgent,Completed
+790395,645426,613863,927657,Chest X-ray,20/08/2025 07:00:00,Fever and systemic illness,Urgent,Completed
+343474,645426,613863,927657,Chest X-ray,20/08/2025 07:15:00,Fever and systemic illness,Urgent,Completed
+175801,835132,509576,203597,Chest X-ray,27/04/2026 08:00:00,"Fever, cough and breathlessness",Routine,Completed
+642591,910243,961767,903258,Abdominal ultrasound,24/10/2026 08:00:00,Recurrent upper abdominal pain,Routine,Completed
+324908,910243,961767,903258,Abdominal ultrasound,24/10/2026 08:15:00,Recurrent upper abdominal pain,Routine,Completed
+281820,48711,660909,227477,Chest X-ray,05/12/2025 10:00:00,Wheezing and breathlessness,Routine,Completed
+96583,832700,64622,672774,Chest X-ray,25/12/2025 10:00:00,Chest discomfort requiring assessment,Routine,Completed
+549298,832700,64622,672774,Chest X-ray,25/12/2025 10:15:00,Chest discomfort requiring assessment,Routine,Completed
+504239,281442,127365,927657,CT abdomen,28/08/2025 08:00:00,Acute lower abdominal pain,Urgent,Completed
+684599,281442,127365,927657,CT abdomen,28/08/2025 08:15:00,Acute lower abdominal pain,Urgent,Completed
+283093,270297,673878,105715,Chest X-ray,22/10/2025 10:00:00,Fever and systemic illness,Urgent,Completed
+234564,270297,673878,105715,Chest X-ray,22/10/2025 10:15:00,Fever and systemic illness,Urgent,Completed
+103254,548743,935284,496137,Chest X-ray,06/11/2025 08:00:00,Wheezing and breathlessness,Urgent,Completed
+258180,920580,600133,812908,Chest X-ray,22/08/2025 07:00:00,"Fever, cough and breathlessness",Routine,Completed
+165070,978442,599693,519209,Abdominal ultrasound,10/04/2026 10:00:00,Recurrent upper abdominal pain,Routine,Completed
+938710,978442,599693,519209,Abdominal ultrasound,10/04/2026 10:15:00,Recurrent upper abdominal pain,Routine,Completed
+357781,885452,150574,519209,Renal ultrasound,25/08/2025 09:00:00,Reduced urine output and fatigue,Routine,Completed
+337039,885452,150574,519209,Renal ultrasound,25/08/2025 09:15:00,Reduced urine output and fatigue,Routine,Completed
+722961,795743,415590,905042,Chest X-ray,31/03/2026 09:00:00,Chest discomfort requiring assessment,Routine,Completed
+633318,86541,706683,493485,CT abdomen,27/11/2025 09:00:00,Acute lower abdominal pain,Urgent,Completed
+969833,43596,42702,927657,Chest X-ray,10/05/2025 10:00:00,"Fever, cough and breathlessness",Urgent,Completed
+647097,295921,901325,778316,Chest X-ray,13/05/2026 11:00:00,Fever and systemic illness,Urgent,Completed
+629651,295921,901325,778316,Chest X-ray,13/05/2026 11:15:00,Fever and systemic illness,Urgent,Completed
+237341,948298,295065,302939,Abdominal ultrasound,23/08/2025 10:00:00,Recurrent upper abdominal pain,Routine,Completed
+995152,948298,295065,302939,Abdominal ultrasound,23/08/2025 10:15:00,Recurrent upper abdominal pain,Routine,Completed
+153790,442081,476101,203597,Abdominal ultrasound,04/11/2025 09:00:00,Recurrent upper abdominal pain,Routine,Completed
+799838,442081,476101,203597,Abdominal ultrasound,04/11/2025 09:15:00,Recurrent upper abdominal pain,Routine,Completed
+727200,982324,914921,203597,Renal ultrasound,14/12/2025 09:00:00,Reduced urine output and fatigue,Routine,Completed
+824660,982324,914921,203597,Renal ultrasound,14/12/2025 09:15:00,Reduced urine output and fatigue,Routine,Completed
+186561,700733,730134,771240,Chest X-ray,03/04/05 08:00,Chest discomfort requiring assessment,Routine,Completed
+670728,277824,718000,903036,Chest X-ray,04/11/2025 10:00:00,Chest discomfort requiring assessment,Routine,Completed
+61145,374106,351912,203597,Renal ultrasound,12/08/2025 11:00:00,Reduced urine output and fatigue,Routine,Completed
+236801,374106,581494,170896,Abdominal ultrasound,18/04/2025 07:15:00,Recurrent upper abdominal pain,Urgent,Completed
+450950,865717,267754,105715,Abdominal ultrasound,30/03/2025 10:15:00,Recurrent upper abdominal pain,Routine,Completed
+174755,253310,373964,672774,Abdominal ultrasound,26/04/2026 07:15:00,Recurrent upper abdominal pain,Urgent,Completed
+447620,752538,291075,905042,CT abdomen,08/01/2026 09:00:00,Acute lower abdominal pain,Urgent,Completed
+24682,251572,841061,94735,CT abdomen,24/04/2025 10:15:00,Acute lower abdominal pain,Urgent,Completed

@@ -1,0 +1,1409 @@
+[
+  {
+    "procedure_id": 996737,
+    "admission_id": 580003,
+    "professional_id": 299532,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-01-19T16:00:00Z"
+  },
+  {
+    "procedure_id": 277980,
+    "admission_id": 988508,
+    "professional_id": 894957,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "03/04/05 08:00"
+  },
+  {
+    "procedure_id": 27419,
+    "admission_id": 98819,
+    "professional_id": 299532,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-10-05T18:00:00Z"
+  },
+  {
+    "procedure_id": 243482,
+    "admission_id": 784829,
+    "professional_id": 951099,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-01-24T14:00:00Z"
+  },
+  {
+    "procedure_id": 797367,
+    "admission_id": 21424,
+    "professional_id": 414879,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-05-03T12:00:00Z"
+  },
+  {
+    "procedure_id": 952555,
+    "admission_id": 574741,
+    "professional_id": 641618,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-11-26T12:00:00Z"
+  },
+  {
+    "procedure_id": 460979,
+    "admission_id": 336322,
+    "professional_id": 894957,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-03-06T14:00:00Z"
+  },
+  {
+    "procedure_id": 723718,
+    "admission_id": 600839,
+    "professional_id": 894957,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-01-26T12:00:00Z"
+  },
+  {
+    "procedure_id": 915961,
+    "admission_id": 649004,
+    "professional_id": 196629,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-04-21T12:00:00Z"
+  },
+  {
+    "procedure_id": 392601,
+    "admission_id": 875814,
+    "professional_id": 73259,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-07-24T13:00:00Z"
+  },
+  {
+    "procedure_id": 594829,
+    "admission_id": 102391,
+    "professional_id": 196629,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-05-10T15:00:00Z"
+  },
+  {
+    "procedure_id": 517438,
+    "admission_id": 17659,
+    "professional_id": 602031,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-01-16T15:00:00Z"
+  },
+  {
+    "procedure_id": 347524,
+    "admission_id": 66917,
+    "professional_id": 414879,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-02-25T14:00:00Z"
+  },
+  {
+    "procedure_id": 275446,
+    "admission_id": 198751,
+    "professional_id": 299532,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-04-20T15:00:00Z"
+  },
+  {
+    "procedure_id": 112256,
+    "admission_id": 747182,
+    "professional_id": 319608,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-11-19T16:00:00Z"
+  },
+  {
+    "procedure_id": 225257,
+    "admission_id": 277337,
+    "professional_id": 951099,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-02-19T13:00:00Z"
+  },
+  {
+    "procedure_id": 240989,
+    "admission_id": 835399,
+    "professional_id": 196629,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-08-08T16:00:00Z"
+  },
+  {
+    "procedure_id": 761257,
+    "admission_id": 354597,
+    "professional_id": 414879,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-04-30T13:00:00Z"
+  },
+  {
+    "procedure_id": 338393,
+    "admission_id": 817959,
+    "professional_id": 951099,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-10-31T12:00:00Z"
+  },
+  {
+    "procedure_id": 657260,
+    "admission_id": 819778,
+    "professional_id": 641618,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-01-04T14:00:00Z"
+  },
+  {
+    "procedure_id": 384309,
+    "admission_id": 235053,
+    "professional_id": 951099,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-04-13T14:00:00Z"
+  },
+  {
+    "procedure_id": 729026,
+    "admission_id": 601256,
+    "professional_id": 951099,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-02-21T14:00:00Z"
+  },
+  {
+    "procedure_id": 623548,
+    "admission_id": 76078,
+    "professional_id": 951099,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-01-13T12:00:00Z"
+  },
+  {
+    "procedure_id": 847154,
+    "admission_id": 776374,
+    "professional_id": 641618,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-10-31T15:00:00Z"
+  },
+  {
+    "procedure_id": 295390,
+    "admission_id": 819545,
+    "professional_id": 894957,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-01-23T12:00:00Z"
+  },
+  {
+    "procedure_id": 915876,
+    "admission_id": 891955,
+    "professional_id": 641618,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-08-01T16:00:00Z"
+  },
+  {
+    "procedure_id": 929763,
+    "admission_id": 560700,
+    "professional_id": 951099,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-11-08T16:00:00Z"
+  },
+  {
+    "procedure_id": 512918,
+    "admission_id": 602827,
+    "professional_id": 299532,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-02-30"
+  },
+  {
+    "procedure_id": 638501,
+    "admission_id": 757083,
+    "professional_id": 113266,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-02-19T15:00:00Z"
+  },
+  {
+    "procedure_id": 546905,
+    "admission_id": 598615,
+    "professional_id": 113266,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-01-21T12:00:00Z"
+  },
+  {
+    "procedure_id": 841491,
+    "admission_id": 235058,
+    "professional_id": 641618,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-03-06T14:00:00Z"
+  },
+  {
+    "procedure_id": 435503,
+    "admission_id": 705685,
+    "professional_id": 73259,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-11-05T12:00:00Z"
+  },
+  {
+    "procedure_id": 472151,
+    "admission_id": 380526,
+    "professional_id": 414879,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-01-27T16:00:00Z"
+  },
+  {
+    "procedure_id": 282453,
+    "admission_id": 236895,
+    "professional_id": 414879,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-08-12T15:00:00Z"
+  },
+  {
+    "procedure_id": 685900,
+    "admission_id": 676088,
+    "professional_id": 951099,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-05-03T13:00:00Z"
+  },
+  {
+    "procedure_id": 61728,
+    "admission_id": 219640,
+    "professional_id": 73259,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-01-10T15:00:00Z"
+  },
+  {
+    "procedure_id": 853343,
+    "admission_id": 393278,
+    "professional_id": 73259,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-02-05T13:00:00Z"
+  },
+  {
+    "procedure_id": 121928,
+    "admission_id": 306184,
+    "professional_id": 319608,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "03/04/05 08:00"
+  },
+  {
+    "procedure_id": 815957,
+    "admission_id": 290386,
+    "professional_id": 319608,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-11-27T12:00:00Z"
+  },
+  {
+    "procedure_id": 245379,
+    "admission_id": 144770,
+    "professional_id": 894957,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-08-04T15:00:00Z"
+  },
+  {
+    "procedure_id": 535792,
+    "admission_id": 785370,
+    "professional_id": 113266,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-04-22T13:00:00Z"
+  },
+  {
+    "procedure_id": 798127,
+    "admission_id": 891230,
+    "professional_id": 319608,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-11-06T15:00:00Z"
+  },
+  {
+    "procedure_id": 244652,
+    "admission_id": 622963,
+    "professional_id": 414879,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-01-19T16:00:00Z"
+  },
+  {
+    "procedure_id": 755928,
+    "admission_id": 46330,
+    "professional_id": 196629,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-05-05T13:00:00Z"
+  },
+  {
+    "procedure_id": 272509,
+    "admission_id": 95575,
+    "professional_id": 641618,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-10-02T15:00:00Z"
+  },
+  {
+    "procedure_id": 898493,
+    "admission_id": 112075,
+    "professional_id": 414879,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-11-13T14:00:00Z"
+  },
+  {
+    "procedure_id": 62775,
+    "admission_id": 924184,
+    "professional_id": 299532,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-01-20T06:00:00Z"
+  },
+  {
+    "procedure_id": 275600,
+    "admission_id": 99984,
+    "professional_id": 113266,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-07-23T15:00:00Z"
+  },
+  {
+    "procedure_id": 554073,
+    "admission_id": 866095,
+    "professional_id": 951099,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-04-13T15:00:00Z"
+  },
+  {
+    "procedure_id": 77809,
+    "admission_id": 520427,
+    "professional_id": 641618,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-11-01T13:00:00Z"
+  },
+  {
+    "procedure_id": 618572,
+    "admission_id": 562714,
+    "professional_id": 196629,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-01-16T16:00:00Z"
+  },
+  {
+    "procedure_id": 206718,
+    "admission_id": 748615,
+    "professional_id": 414879,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-11-12T20:30:00+05:30"
+  },
+  {
+    "procedure_id": 145159,
+    "admission_id": 876792,
+    "professional_id": 414879,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-02-15T14:00:00Z"
+  },
+  {
+    "procedure_id": 810820,
+    "admission_id": 386032,
+    "professional_id": 414879,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-11-19T12:00:00Z"
+  },
+  {
+    "procedure_id": 703547,
+    "admission_id": 695375,
+    "professional_id": 951099,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-02-14T15:00:00Z"
+  },
+  {
+    "procedure_id": 859230,
+    "admission_id": 869766,
+    "professional_id": 414879,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-01-30T13:00:00Z"
+  },
+  {
+    "procedure_id": 849015,
+    "admission_id": 371928,
+    "professional_id": 73259,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-05-06T13:00:00Z"
+  },
+  {
+    "procedure_id": 304185,
+    "admission_id": 997150,
+    "professional_id": 299532,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-08-03T12:00:00Z"
+  },
+  {
+    "procedure_id": 946534,
+    "admission_id": 33904,
+    "professional_id": 73259,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-11-10T16:00:00Z"
+  },
+  {
+    "procedure_id": 65499,
+    "admission_id": 841061,
+    "professional_id": 951099,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-04-11T12:00:00Z"
+  },
+  {
+    "procedure_id": 68161,
+    "admission_id": 47479,
+    "professional_id": 319608,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "not-a-date"
+  },
+  {
+    "procedure_id": 917834,
+    "admission_id": 776659,
+    "professional_id": 414879,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-01-18T15:00:00Z"
+  },
+  {
+    "procedure_id": 351074,
+    "admission_id": 286972,
+    "professional_id": 319608,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-02-09T15:00:00Z"
+  },
+  {
+    "procedure_id": 89636,
+    "admission_id": 718320,
+    "professional_id": 602031,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-01-13T16:00:00Z"
+  },
+  {
+    "procedure_id": 405865,
+    "admission_id": 581494,
+    "professional_id": 319608,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-04-11T15:00:00Z"
+  },
+  {
+    "procedure_id": 563523,
+    "admission_id": 950257,
+    "professional_id": 414879,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-11-17T16:00:00Z"
+  },
+  {
+    "procedure_id": 816990,
+    "admission_id": 237369,
+    "professional_id": 299532,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-10-05T17:00:00Z"
+  },
+  {
+    "procedure_id": 671006,
+    "admission_id": 315297,
+    "professional_id": 414879,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-05-25T12:00:00Z"
+  },
+  {
+    "procedure_id": 86082,
+    "admission_id": 875539,
+    "professional_id": 73259,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-02-28T12:00:00-04:00"
+  },
+  {
+    "procedure_id": 46109,
+    "admission_id": 876248,
+    "professional_id": 414879,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-02-30"
+  },
+  {
+    "procedure_id": 584317,
+    "admission_id": 516306,
+    "professional_id": 641618,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-02-19T16:00:00Z"
+  },
+  {
+    "procedure_id": 95517,
+    "admission_id": 376584,
+    "professional_id": 414879,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-06-22T12:00:00Z"
+  },
+  {
+    "procedure_id": 650684,
+    "admission_id": 997633,
+    "professional_id": 73259,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-06-20T15:00:00Z"
+  },
+  {
+    "procedure_id": 650048,
+    "admission_id": 419207,
+    "professional_id": 319608,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-10-09T16:00:00Z"
+  },
+  {
+    "procedure_id": 994866,
+    "admission_id": 603911,
+    "professional_id": 113266,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-06-30T12:00:00Z"
+  },
+  {
+    "procedure_id": 115747,
+    "admission_id": 989735,
+    "professional_id": 73259,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-01-12T12:00:00Z"
+  },
+  {
+    "procedure_id": 820013,
+    "admission_id": 297950,
+    "professional_id": 951099,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-09-12T15:00:00Z"
+  },
+  {
+    "procedure_id": 87502,
+    "admission_id": 209321,
+    "professional_id": 73259,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-10-11T15:00:00Z"
+  },
+  {
+    "procedure_id": 707165,
+    "admission_id": 216485,
+    "professional_id": 602031,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-01-14T15:00:00Z"
+  },
+  {
+    "procedure_id": 171692,
+    "admission_id": 964952,
+    "professional_id": 319608,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-05-20T16:00:00Z"
+  },
+  {
+    "procedure_id": 680501,
+    "admission_id": 811865,
+    "professional_id": 951099,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-10-20T12:00:00Z"
+  },
+  {
+    "procedure_id": 997068,
+    "admission_id": 114185,
+    "professional_id": 299532,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-05-19T12:00:00Z"
+  },
+  {
+    "procedure_id": 760616,
+    "admission_id": 324265,
+    "professional_id": 196629,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-11-11T13:00:00Z"
+  },
+  {
+    "procedure_id": 552375,
+    "admission_id": 933848,
+    "professional_id": 196629,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-02-13T14:00:00Z"
+  },
+  {
+    "procedure_id": 757138,
+    "admission_id": 45657,
+    "professional_id": 196629,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-11-16T15:00:00Z"
+  },
+  {
+    "procedure_id": 276962,
+    "admission_id": 838923,
+    "professional_id": 299532,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-03-18T12:00:00Z"
+  },
+  {
+    "procedure_id": 413307,
+    "admission_id": 308649,
+    "professional_id": 73259,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-01-28T13:00:00Z"
+  },
+  {
+    "procedure_id": 877796,
+    "admission_id": 970570,
+    "professional_id": 319608,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-08-31T15:00:00Z"
+  },
+  {
+    "procedure_id": 22917,
+    "admission_id": 202642,
+    "professional_id": 319608,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-09-02T16:00:00Z"
+  },
+  {
+    "procedure_id": 433446,
+    "admission_id": 132668,
+    "professional_id": 196629,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-06-03T14:00:00Z"
+  },
+  {
+    "procedure_id": 744458,
+    "admission_id": 642092,
+    "professional_id": 299532,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-10-27T13:00:00Z"
+  },
+  {
+    "procedure_id": 738692,
+    "admission_id": 895101,
+    "professional_id": 894957,
+    "procedure_type": null,
+    "procedure_datetime": "2025-02-02T16:00:00Z"
+  },
+  {
+    "procedure_id": 804791,
+    "admission_id": 936204,
+    "professional_id": 641618,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-10-03T16:00:00Z"
+  },
+  {
+    "procedure_id": 12377,
+    "admission_id": 301268,
+    "professional_id": 113266,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-08-06T12:00:00Z"
+  },
+  {
+    "procedure_id": 821504,
+    "admission_id": 433999,
+    "professional_id": 196629,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-10-06T18:00:00Z"
+  },
+  {
+    "procedure_id": 151488,
+    "admission_id": 26669,
+    "professional_id": 641618,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-06-16T16:00:00Z"
+  },
+  {
+    "procedure_id": 923204,
+    "admission_id": 291075,
+    "professional_id": 299532,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-01-03T13:00:00Z"
+  },
+  {
+    "procedure_id": 301346,
+    "admission_id": 924178,
+    "professional_id": 951099,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-03-19T16:00:00Z"
+  },
+  {
+    "procedure_id": 205667,
+    "admission_id": 748295,
+    "professional_id": 641618,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "not-a-date"
+  },
+  {
+    "procedure_id": 264329,
+    "admission_id": 876853,
+    "professional_id": 113266,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-10-20T12:00:00Z"
+  },
+  {
+    "procedure_id": 582668,
+    "admission_id": 283581,
+    "professional_id": 73259,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-02-13T13:00:00Z"
+  },
+  {
+    "procedure_id": 514716,
+    "admission_id": 350047,
+    "professional_id": 196629,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-05-06T14:00:00Z"
+  },
+  {
+    "procedure_id": 610279,
+    "admission_id": 344094,
+    "professional_id": 894957,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-10-23T12:00:00Z"
+  },
+  {
+    "procedure_id": 565292,
+    "admission_id": 199341,
+    "professional_id": 641618,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-07-09T15:00:00Z"
+  },
+  {
+    "procedure_id": 944596,
+    "admission_id": 746827,
+    "professional_id": 414879,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-11-10T16:00:00Z"
+  },
+  {
+    "procedure_id": 536179,
+    "admission_id": 673643,
+    "professional_id": 894957,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-09-25T12:00:00Z"
+  },
+  {
+    "procedure_id": 420293,
+    "admission_id": 66843,
+    "professional_id": 319608,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-08-29T13:00:00Z"
+  },
+  {
+    "procedure_id": 714902,
+    "admission_id": 352260,
+    "professional_id": 73259,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-10-21T13:00:00Z"
+  },
+  {
+    "procedure_id": 798162,
+    "admission_id": 698778,
+    "professional_id": 73259,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-01-07T14:00:00Z"
+  },
+  {
+    "procedure_id": 570993,
+    "admission_id": 510959,
+    "professional_id": 73259,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-10-15T14:00:00Z"
+  },
+  {
+    "procedure_id": 877553,
+    "admission_id": 72970,
+    "professional_id": 602031,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "not-a-date"
+  },
+  {
+    "procedure_id": 845590,
+    "admission_id": 531903,
+    "professional_id": 319608,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-09-05T16:00:00Z"
+  },
+  {
+    "procedure_id": 836132,
+    "admission_id": 445022,
+    "professional_id": 414879,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-10-09T12:00:00Z"
+  },
+  {
+    "procedure_id": 350455,
+    "admission_id": 46060,
+    "professional_id": 641618,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-04-02T13:00:00Z"
+  },
+  {
+    "procedure_id": 856513,
+    "admission_id": 397092,
+    "professional_id": 894957,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-01-25T14:00:00Z"
+  },
+  {
+    "procedure_id": 159705,
+    "admission_id": 118804,
+    "professional_id": 894957,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-07-18T14:00:00Z"
+  },
+  {
+    "procedure_id": 81181,
+    "admission_id": 989851,
+    "professional_id": 641618,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-10-02T15:00:00Z"
+  },
+  {
+    "procedure_id": 461689,
+    "admission_id": 572942,
+    "professional_id": 73259,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-11-17T13:00:00Z"
+  },
+  {
+    "procedure_id": 957214,
+    "admission_id": 370165,
+    "professional_id": 113266,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-10-07T14:00:00Z"
+  },
+  {
+    "procedure_id": 324518,
+    "admission_id": 127809,
+    "professional_id": 196629,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-10-10T14:00:00Z"
+  },
+  {
+    "procedure_id": 899380,
+    "admission_id": 999821,
+    "professional_id": 196629,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-11-07T13:00:00Z"
+  },
+  {
+    "procedure_id": 904889,
+    "admission_id": 575101,
+    "professional_id": 113266,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-07-14T16:00:00Z"
+  },
+  {
+    "procedure_id": 149739,
+    "admission_id": 853458,
+    "professional_id": 299532,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-07-08T16:00:00Z"
+  },
+  {
+    "procedure_id": 264136,
+    "admission_id": 241223,
+    "professional_id": 602031,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "03/04/05 08:00"
+  },
+  {
+    "procedure_id": 134967,
+    "admission_id": 374965,
+    "professional_id": 602031,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-07-13T16:00:00Z"
+  },
+  {
+    "procedure_id": 618304,
+    "admission_id": 247824,
+    "professional_id": 951099,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-10-12T14:00:00Z"
+  },
+  {
+    "procedure_id": 513399,
+    "admission_id": 51372,
+    "professional_id": 414879,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-04-19T09:00:00-04:00"
+  },
+  {
+    "procedure_id": 371413,
+    "admission_id": 628033,
+    "professional_id": 951099,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-12-28T12:00:00Z"
+  },
+  {
+    "procedure_id": 208244,
+    "admission_id": 528911,
+    "professional_id": 894957,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-06-09T14:00:00Z"
+  },
+  {
+    "procedure_id": 260200,
+    "admission_id": 101305,
+    "professional_id": 894957,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-02-24T16:00:00Z"
+  },
+  {
+    "procedure_id": 293599,
+    "admission_id": 18518,
+    "professional_id": 196629,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-04-10T16:00:00Z"
+  },
+  {
+    "procedure_id": 216896,
+    "admission_id": 876870,
+    "professional_id": 602031,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "03/04/05 08:00"
+  },
+  {
+    "procedure_id": 173600,
+    "admission_id": 562406,
+    "professional_id": 414879,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-09-17T12:00:00Z"
+  },
+  {
+    "procedure_id": 601668,
+    "admission_id": 156146,
+    "professional_id": 113266,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-11-30T14:00:00Z"
+  },
+  {
+    "procedure_id": 680230,
+    "admission_id": 698594,
+    "professional_id": 299532,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-03-03T12:00:00Z"
+  },
+  {
+    "procedure_id": 780415,
+    "admission_id": 419783,
+    "professional_id": 113266,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-01-09T16:00:00Z"
+  },
+  {
+    "procedure_id": 455938,
+    "admission_id": 444661,
+    "professional_id": 951099,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-06-20T12:00:00Z"
+  },
+  {
+    "procedure_id": 989335,
+    "admission_id": 267754,
+    "professional_id": 196629,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-01-07T13:00:00Z"
+  },
+  {
+    "procedure_id": 732935,
+    "admission_id": 884320,
+    "professional_id": 602031,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-10-14T13:00:00Z"
+  },
+  {
+    "procedure_id": 416935,
+    "admission_id": 535769,
+    "professional_id": 319608,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-03-23T13:00:00Z"
+  },
+  {
+    "procedure_id": 532507,
+    "admission_id": 904963,
+    "professional_id": 319608,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-12-27T16:00:00Z"
+  },
+  {
+    "procedure_id": 442596,
+    "admission_id": 541057,
+    "professional_id": 641618,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-10-13T14:00:00Z"
+  },
+  {
+    "procedure_id": 206476,
+    "admission_id": 163614,
+    "professional_id": 73259,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-05-24T16:00:00Z"
+  },
+  {
+    "procedure_id": 884716,
+    "admission_id": 834757,
+    "professional_id": 196629,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-01-18T13:00:00Z"
+  },
+  {
+    "procedure_id": 640432,
+    "admission_id": 398205,
+    "professional_id": 602031,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-04-15T14:00:00Z"
+  },
+  {
+    "procedure_id": 202092,
+    "admission_id": 161517,
+    "professional_id": 319608,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-10-26T16:00:00Z"
+  },
+  {
+    "procedure_id": 905379,
+    "admission_id": 37138,
+    "professional_id": 299532,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-10-04T15:00:00Z"
+  },
+  {
+    "procedure_id": 208362,
+    "admission_id": 865863,
+    "professional_id": 299532,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-10-28T15:00:00Z"
+  },
+  {
+    "procedure_id": 174091,
+    "admission_id": 221749,
+    "professional_id": 951099,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-12-16T15:00:00Z"
+  },
+  {
+    "procedure_id": 115924,
+    "admission_id": 169209,
+    "professional_id": 951099,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-08-11T16:00:00Z"
+  },
+  {
+    "procedure_id": 482290,
+    "admission_id": 192149,
+    "professional_id": 894957,
+    "procedure_type": "Appendectomy  ",
+    "procedure_datetime": "2025-11-09T12:00:00Z"
+  },
+  {
+    "procedure_id": 145513,
+    "admission_id": 129595,
+    "professional_id": 299532,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-05-15T15:00:00Z"
+  },
+  {
+    "procedure_id": 146889,
+    "admission_id": 814717,
+    "professional_id": 414879,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-04-27T13:00:00Z"
+  },
+  {
+    "procedure_id": 48163,
+    "admission_id": 284125,
+    "professional_id": 894957,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-10-16T13:00:00Z"
+  },
+  {
+    "procedure_id": 848109,
+    "admission_id": 527663,
+    "professional_id": 319608,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-05-28T13:00:00Z"
+  },
+  {
+    "procedure_id": 438549,
+    "admission_id": 927532,
+    "professional_id": 641618,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-04-09T12:00:00Z"
+  },
+  {
+    "procedure_id": 821161,
+    "admission_id": 376181,
+    "professional_id": 894957,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-01-28T14:00:00Z"
+  },
+  {
+    "procedure_id": 774900,
+    "admission_id": 39835,
+    "professional_id": 414879,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-12-28T13:00:00Z"
+  },
+  {
+    "procedure_id": 552910,
+    "admission_id": 72960,
+    "professional_id": 602031,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-12-29T12:00:00Z"
+  },
+  {
+    "procedure_id": 877962,
+    "admission_id": 357951,
+    "professional_id": 196629,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-06-03T15:00:00Z"
+  },
+  {
+    "procedure_id": 198604,
+    "admission_id": 598538,
+    "professional_id": 299532,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-12-11T15:00:00Z"
+  },
+  {
+    "procedure_id": 531018,
+    "admission_id": 294827,
+    "professional_id": 894957,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-01-07T12:00:00Z"
+  },
+  {
+    "procedure_id": 996349,
+    "admission_id": 912474,
+    "professional_id": 196629,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-01-13T14:00:00Z"
+  },
+  {
+    "procedure_id": 459488,
+    "admission_id": 15502,
+    "professional_id": 951099,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-10-03T15:00:00Z"
+  },
+  {
+    "procedure_id": 649750,
+    "admission_id": 296272,
+    "professional_id": 196629,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-01-12T15:00:00Z"
+  },
+  {
+    "procedure_id": 376913,
+    "admission_id": 523215,
+    "professional_id": 894957,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-01-21T15:00:00Z"
+  },
+  {
+    "procedure_id": 86523,
+    "admission_id": 554382,
+    "professional_id": 113266,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-09-03T16:00:00Z"
+  },
+  {
+    "procedure_id": 260828,
+    "admission_id": 815650,
+    "professional_id": 894957,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-09-22T12:00:00Z"
+  },
+  {
+    "procedure_id": 24095,
+    "admission_id": 462065,
+    "professional_id": 602031,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-04-09T12:00:00Z"
+  },
+  {
+    "procedure_id": 964954,
+    "admission_id": 666300,
+    "professional_id": 299532,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-10-25T12:00:00Z"
+  },
+  {
+    "procedure_id": 130892,
+    "admission_id": 458261,
+    "professional_id": 641618,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-07-10T16:00:00Z"
+  },
+  {
+    "procedure_id": 598263,
+    "admission_id": 961674,
+    "professional_id": 113266,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-11-08T13:00:00Z"
+  },
+  {
+    "procedure_id": 79945,
+    "admission_id": 483099,
+    "professional_id": 602031,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-06-13T14:00:00Z"
+  },
+  {
+    "procedure_id": 600176,
+    "admission_id": 981129,
+    "professional_id": 196629,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-11-06T16:00:00Z"
+  },
+  {
+    "procedure_id": 670344,
+    "admission_id": 672135,
+    "professional_id": 113266,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "not-a-date"
+  },
+  {
+    "procedure_id": 640031,
+    "admission_id": 309472,
+    "professional_id": 113266,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-04-11T15:00:00Z"
+  },
+  {
+    "procedure_id": 984402,
+    "admission_id": 986232,
+    "professional_id": 319608,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-10-08T14:00:00Z"
+  },
+  {
+    "procedure_id": 421903,
+    "admission_id": 629503,
+    "professional_id": 602031,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-04-03T16:00:00Z"
+  },
+  {
+    "procedure_id": 141353,
+    "admission_id": 779949,
+    "professional_id": 319608,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-02-11T14:00:00Z"
+  },
+  {
+    "procedure_id": 698813,
+    "admission_id": 261132,
+    "professional_id": 641618,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-07-24T14:00:00Z"
+  },
+  {
+    "procedure_id": 546697,
+    "admission_id": 649646,
+    "professional_id": 894957,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "not-a-date"
+  },
+  {
+    "procedure_id": 525871,
+    "admission_id": 387525,
+    "professional_id": 299532,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-01-13T12:00:00Z"
+  },
+  {
+    "procedure_id": 117736,
+    "admission_id": 328084,
+    "professional_id": 113266,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-04-13T05:00:00Z"
+  },
+  {
+    "procedure_id": 430020,
+    "admission_id": 873003,
+    "professional_id": 641618,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-10-09T18:00:00Z"
+  },
+  {
+    "procedure_id": 585562,
+    "admission_id": 91095,
+    "professional_id": 196629,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-08-03T12:00:00Z"
+  },
+  {
+    "procedure_id": 717130,
+    "admission_id": 61118,
+    "professional_id": 414879,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-12-29T16:00:00Z"
+  },
+  {
+    "procedure_id": 993518,
+    "admission_id": 26479,
+    "professional_id": 894957,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-09-20T15:00:00Z"
+  },
+  {
+    "procedure_id": 508325,
+    "admission_id": 279089,
+    "professional_id": 641618,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-05-31T13:00:00Z"
+  },
+  {
+    "procedure_id": 776667,
+    "admission_id": 929593,
+    "professional_id": 299532,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-05-22T14:00:00Z"
+  },
+  {
+    "procedure_id": 823998,
+    "admission_id": 697238,
+    "professional_id": 414879,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-01-23T13:00:00Z"
+  },
+  {
+    "procedure_id": 432978,
+    "admission_id": 613863,
+    "professional_id": 319608,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-11-27T14:00:00Z"
+  },
+  {
+    "procedure_id": 265769,
+    "admission_id": 509576,
+    "professional_id": 894957,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-05-26T13:00:00Z"
+  },
+  {
+    "procedure_id": 533735,
+    "admission_id": 961767,
+    "professional_id": 113266,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-10-10T18:00:00Z"
+  },
+  {
+    "procedure_id": 921150,
+    "admission_id": 127365,
+    "professional_id": 414879,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-08-03T16:00:00Z"
+  },
+  {
+    "procedure_id": 718380,
+    "admission_id": 599693,
+    "professional_id": 414879,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2025-10-01T13:00:00Z"
+  },
+  {
+    "procedure_id": 668509,
+    "admission_id": 855813,
+    "professional_id": 319608,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-10-26T15:00:00Z"
+  },
+  {
+    "procedure_id": 851595,
+    "admission_id": 706683,
+    "professional_id": 299532,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "03/04/05 08:00"
+  },
+  {
+    "procedure_id": 915826,
+    "admission_id": 901325,
+    "professional_id": 602031,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-06-14T13:00:00Z"
+  },
+  {
+    "procedure_id": 240733,
+    "admission_id": 476101,
+    "professional_id": 641618,
+    "procedure_type": "Cholecystectomy",
+    "procedure_datetime": "2026-01-30T11:00:00-04:00"
+  },
+  {
+    "procedure_id": 81181,
+    "admission_id": 989851,
+    "professional_id": 641618,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2026-10-02T15:00:00Z"
+  },
+  {
+    "procedure_id": 208362,
+    "admission_id": 865863,
+    "professional_id": 299532,
+    "procedure_type": "Appendectomy",
+    "procedure_datetime": "2025-10-28T15:00:00Z"
+  }
+]

@@ -1,0 +1,486 @@
+triage_id,admission_id,assessment_datetime,reported_symptoms,known_allergies,current_medications,priority_level,pain_level,oxygen_saturation,body_temperature,respiratory_rate,heart_rate,blood_pressure
+314807,580003,23/01/2025 10:10:00,Acute lower abdominal pain,None known,Medication history reviewed,High,15,99.48,36.0,19,81,101/87
+719886,988508,06/05/2025 07:06:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,High,8,90.82,37.7,23,-5,117/66
+659720,855416,13/08/2025 09:08:00,Fever and systemic illness,Latex,Medication history reviewed,High,9,97.49,37.2,27,124,156/75
+771754,282832,15/11/2025 09:10:00,Fever and systemic illness,Penicillin,Medication history reviewed,Low,0,93.78,36.1,19,55,117/90
+604310,98819,05/10/2026 08:12:00,Recurrent upper abdominal pain,None known,Medication history reviewed,Low,7,93.9,38.0,19,83,127/69
+990634,784829,26/01/2025 08:07:00,Wheezing and breathlessness,Penicillin,Medication history reviewed,High,4,96.3,38.9,25,77,118/73
+440149,21424,11/05/2025 07:06:00,Fever and systemic illness,Latex,Medication history reviewed,Low,4,93.14,36.6,17,118,114/70
+684253,171521,31/07/2025 09:08:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Medium,0,94.84,37.8,25,118,141/82
+681014,574741,31/10/2025 08:12:00,Acute lower abdominal pain,None known,Medication history reviewed,High,9,93.39,36.2,23,79,160/82
+474575,336322,05/02/2026 06:15:00,Fever and systemic illness,None known,Medication history reviewed,High,9,98.63,37.0,22,105,106/61
+755458,600839,20/01/2025 08:09:00,Chest discomfort requiring assessment,Penicillin,Medication history reviewed,High,0,94.47,36.2,27,118,129/60
+148275,649004,16/04/2025 06:10:00,"Fever, cough and breathlessness",Penicillin,Medication history reviewed,Low,7,91.39,36.6,20,101,160/90
+914793,875814,16/08/2025 10:14:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Medium,8,94.61,39.4,24,55,148/82
+306037,396536,05/11/2025 08:05:00,Acute lower abdominal pain,None known,Medication history reviewed,High,2,95.06,36.2,17,86,152/75
+201180,581977,03/03/2026 07:11:00,Acute lower abdominal pain,None known,Medication history reviewed,Medium,1,96.5,39.2,21,111,149/82
+323781,868080,15/01/2025 08:14:00,Chest discomfort requiring assessment,Penicillin,Medication history reviewed,Medium,1,91.98,37.6,13,68,134/80
+399682,102391,10/05/2025 10:06:00,Acute lower abdominal pain,None known,Medication history reviewed,High,0,97.49,37.7,14,105,154/92
+611722,694990,11/08/2025 07:05:00,Fever and systemic illness,Latex,Medication history reviewed,High,6,99.38,36.5,12,103,123/80
+530483,707005,01/11/2025 06:06:00,Wheezing and breathlessness,Latex,Medication history reviewed,High,5,92.01,36.3,14,121,117/87
+288066,890986,19/02/2026 08:14:00,Palpitations and dizziness,Penicillin,Medication history reviewed,Low,4,90.97,37.9,16,96,157/91
+950897,17659,21/01/2025 06:07:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Medium,6,99.83,39.0,13,93,134/71
+659673,159318,12/04/2025 06:09:00,Palpitations and dizziness,Penicillin,Medication history reviewed,High,3,95.33,37.8,21,101,123/67
+123286,950424,23/07/2025 09:05:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Medium,4,95.08,36.8,25,119,131/86
+963536,75301,24/11/2025 07:15:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Medium,9,99.18,37.7,22,63,105/64
+501490,66917,06/02/2026 08:08:00,Acute lower abdominal pain,Latex,Medication history reviewed,High,9,99.16,38.4,14,67,107/92
+666399,249531,31/01/2025 09:13:00,Palpitations and dizziness,Latex,Medication history reviewed,High,6,94.35,39.0,24,98,143/65
+43488,198751,20/04/2025 08:07:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,High,9,98.42,38.7,26,71,116/78
+851654,897103,11/08/2025 09:15:00,Reduced urine output and fatigue,Latex,Medication history reviewed,Low,10,95.04,37.3,20,79,133/79
+646791,747182,11/11/2025 06:14:00,Recurrent upper abdominal pain  ,None known,Medication history reviewed,Medium,0,99.51,36.5,12,76,152/61
+650853,277337,03/04/05 08:00,Recurrent upper abdominal pain,None known,Medication history reviewed,High,6,96.37,37.8,12,81,122/66
+23424,952966,01/01/2025 09:14:00,"Fever, cough and breathlessness",Latex,Medication history reviewed,Low,0,90.85,39.1,21,119,124/89
+663390,440204,19/04/2025 09:05:00,Chest discomfort requiring assessment,None known,Medication history reviewed,Low,10,98.65,36.8,13,86,100/91
+560615,835399,26/07/2025 08:12:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,High,2,99.18,38.9,27,119,157/85
+185361,610874,18/11/2025 06:10:00,Palpitations and dizziness,Latex,Medication history reviewed,High,8,94.33,39.0,19,61,142/89
+718847,941219,01/03/2026 10:06:00,Wheezing and breathlessness,Penicillin,Medication history reviewed,High,10,99.26,36.7,21,109,126/85
+220460,704899,18/01/2025 08:05:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Medium,10,97.21,38.6,19,58,146/89
+727735,354597,22/04/2025 09:12:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Medium,6,98.71,37.1,22,71,150/84
+81813,494274,30/07/2025 06:08:00,Fever and systemic illness,Penicillin,Medication history reviewed,High,2,90.92,37.2,28,122,147/95
+865931,817959,11/11/2025 06:14:00,Wheezing and breathlessness,Latex,Medication history reviewed,Medium,9,94.3,39.4,27,121,144/80
+965520,446386,21/02/2026 07:11:00,Chest discomfort requiring assessment,None known,Medication history reviewed,Medium,8,99.54,38.9,16,75,119/61
+376724,819778,03/01/2025 08:05:00,Acute lower abdominal pain,Latex,Medication history reviewed,High,10,90.87,36.7,21,94,144/82
+919631,235053,10/05/2025 06:05:00,Reduced urine output and fatigue,Penicillin,Medication history reviewed,High,5,90.23,36.3,26,60,118/86
+531511,976505,28/07/2025 07:05:00,Fever and systemic illness,Latex,Medication history reviewed,High,1,99.59,37.9,22,113,127/75
+134912,423171,31/10/2025 06:07:00,Palpitations and dizziness,Latex,Medication history reviewed,Medium,7,91.34,37.2,22,101,126/76
+881534,601256,24/02/2026 07:15:00,Recurrent upper abdominal pain,None known,Medication history reviewed,Low,8,92.58,39.3,15,112,127/75
+193721,76078,22/01/2025 08:09:00,Palpitations and dizziness,None known,Medication history reviewed,High,8,96.4,37.9,12,100,148/90
+631089,386274,09/05/2025 10:15:00,Acute lower abdominal pain,None known,Medication history reviewed,Low,6,90.17,37.0,12,106,111/69
+64345,335135,18/08/2025 07:07:00,Chest discomfort requiring assessment,None known,Medication history reviewed,Low,4,97.95,38.3,25,114,123/90
+335139,776374,25/11/2025 10:08:00,Acute lower abdominal pain,None known,Medication history reviewed,High,9,91.38,37.2,23,72,118/92
+38173,865954,25/02/2026 09:15:00,Recurrent upper abdominal pain,None known,Medication history reviewed,High,5,90.64,38.6,26,86,100/88
+991581,819545,17/01/2025 08:15:00,"Fever, cough and breathlessness",Latex,Medication history reviewed,High,2,96.28,36.1,18,69,119/76
+440342,307707,02/05/2025 07:08:00,Acute lower abdominal pain,Latex,Medication history reviewed,Medium,6,93.43,38.2,28,105,147/76
+356036,891955,19/08/2025 08:10:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Medium,5,98.93,38.0,25,125,104/86
+713649,560700,05/11/2025 08:09:00,Chest discomfort requiring assessment,None known,Medication history reviewed,High,1,98.81,37.0,16,122,122/81
+474748,881657,04/10/2026 10:05:00,Fever and systemic illness,Latex,Medication history reviewed,Medium,0,94.65,38.2,26,122,137/67
+369832,844863,27/01/2025 08:05:00,Chest discomfort requiring assessment,None known,Medication history reviewed,Low,4,94.77,36.8,18,56,145/93
+475616,602827,11/04/2025 07:05:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,High,2,93.75,39.2,26,77,114/85
+630542,556589,14/08/2025 06:06:00,Fever and systemic illness,Penicillin,Medication history reviewed,High,6,99.77,37.7,28,112,115/67
+291106,658682,01/11/2025 09:15:00,Wheezing and breathlessness,Penicillin,Medication history reviewed,High,9,99.81,38.2,25,63,106/65
+259201,757083,28/02/2026 10:10:00,Wheezing and breathlessness,Latex,Medication history reviewed,Medium,5,93.93,38.7,28,64,102/92
+529164,598615,11/01/2025 06:15:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,Low,1,93.83,36.7,15,119,120/89
+831055,674707,17/04/2025 08:14:00,Fever and systemic illness,Penicillin,Medication history reviewed,High,4,95.84,38.7,27,94,141/66
+741608,608035,11/08/2025 07:15:00,Palpitations and dizziness,Penicillin,Medication history reviewed,Medium,7,96.54,36.2,13,55,109/85
+449813,257943,25/11/2025 07:10:00,Chest discomfort requiring assessment,Penicillin,Medication history reviewed,Medium,5,95.29,37.4,13,69,154/86
+70388,235058,27/02/2026 08:15:00,Acute lower abdominal pain,Latex,Medication history reviewed,High,4,95.62,38.9,23,79,140/94
+84937,220755,29/01/2025 08:14:00,Wheezing and breathlessness,Penicillin,Medication history reviewed,High,5,92.96,37.0,13,100,127/86
+670851,241181,01/05/2025 07:08:00,Chest discomfort requiring assessment,None known,Medication history reviewed,High,0,98.19,39.2,18,94,160/95
+220918,631830,21/07/2025 07:08:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,Low,9,90.23,37.1,19,55,129/83
+938812,705685,31/10/2025 08:15:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Medium,8,96.79,39.1,23,124,113/71
+846397,776120,04/03/2026 07:10:00,Reduced urine output and fatigue,None known,Medication history reviewed,High,1,99.23,36.3,20,85,122/64
+828640,380526,11/01/2025 08:07:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,Medium,0,90.96,38.1,13,76,159/78
+541231,460317,14/04/2025 08:11:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Medium,6,95.46,37.2,14,71,152/74
+562815,236895,20/07/2025 09:09:00,Acute lower abdominal pain,None known,Medication history reviewed,High,5,97.19,38.5,26,80,101/91
+84612,71363,28/10/2025 06:08:00,Recurrent upper abdominal pain,None known,Medication history reviewed,High,1,99.6,38.0,16,78,150/79
+189819,370745,05/03/2026 06:11:00,Reduced urine output and fatigue,Penicillin,Medication history reviewed,High,9,95.32,38.2,15,78,142/75
+503342,347845,15/01/2025 09:07:00,Recurrent upper abdominal pain,None known,Medication history reviewed,Medium,0,91.69,36.9,16,100,127/73
+334223,676088,04/05/2025 08:15:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Medium,6,90.5,38.6,27,76,112/86
+467203,89140,04/08/2025 07:13:00,Fever and systemic illness,Latex,Medication history reviewed,High,1,93.47,36.1,20,123,117/60
+594259,416405,11/11/2025 06:10:00,Palpitations and dizziness,None known,Medication history reviewed,Low,0,95.42,39.3,22,81,124/83
+646758,189144,07/02/2026 10:13:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Low,5,95.5,37.8,15,117,101/86
+691867,219640,06/01/2025 08:06:00,Acute lower abdominal pain,None known,Medication history reviewed,High,9,96.21,36.8,23,119,125/75
+342594,830916,04/05/2025 07:15:00,Fever and systemic illness,Latex,Medication history reviewed,High,2,99.94,36.9,22,65,155/65
+186476,12772,06/08/2025 06:06:00,Reduced urine output and fatigue,Latex,Medication history reviewed,High,1,94.37,36.2,28,112,129/94
+999230,865781,02/11/2025 08:06:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,Medium,0,93.64,37.1,28,92,143/75
+951897,393278,19/02/2026 06:10:00,Recurrent upper abdominal pain,None known,Medication history reviewed,Medium,10,94.16,37.0,28,94,160/73
+836553,294357,25/01/2025 09:12:00,"Fever, cough and breathlessness",Penicillin,Medication history reviewed,High,9,93.86,37.9,13,96,127/60
+371701,306184,04/05/2025 08:09:00,Chest discomfort requiring assessment  ,Penicillin,Medication history reviewed,Medium,10,91.41,37.2,21,124,124/65
+647764,781769,07/08/2025 08:15:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Medium,1,99.68,37.4,16.5,104,130/73
+148948,290386,10/11/2025 10:14:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,High,10,96.9,37.2,13,56,134/65
+464771,356559,14/02/2026 09:12:00,Wheezing and breathlessness,None known,Medication history reviewed,High,10,93.99,37.0,28,57,135/63
+465667,778000,12/01/2025 08:05:00,Reduced urine output and fatigue,Penicillin,Medication history reviewed,High,6,99.65,38.3,25,109,157/89
+165583,67473,08/05/2025 09:08:00,Recurrent upper abdominal pain,None known,Medication history reviewed,Low,9,92.95,37.7,25,95,150/70
+251798,144770,08/08/2025 09:10:00,Recurrent upper abdominal pain,None known,Medication history reviewed,Medium,7,94.91,38.9,21,55,148/61
+793793,353035,09/11/2025 06:14:00,Fever and systemic illness,None known,Medication history reviewed,High,5,98.08,39.5,22,70,149/84
+595060,231859,28/02/2026 07:08:00,Palpitations and dizziness,None known,Medication history reviewed,Medium,3,94.0,36.0,12,96,150/63
+838666,148280,28/01/2025 08:05:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Low,8,92.59,38.9,12,117,151/88
+429047,785370,25/04/2025 07:10:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,High,1,97.29,36.6,16.5,113,158/80
+126597,708729,07/08/2025 10:07:00,Reduced urine output and fatigue,Latex,Medication history reviewed,High,4,97.75,39.2,22,76,143/82
+528553,891230,10/11/2025 07:15:00,Acute lower abdominal pain,None known,Medication history reviewed,High,1,97.89,37.9,25,110,139/70
+594839,472441,12/02/2026 06:11:00,Reduced urine output and fatigue,None known,Medication history reviewed,Medium,9,98.24,39.2,23,68,105/86
+930978,622963,05/01/2025 10:10:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Low,10,92.49,36.4,24,103,142/91
+323570,46330,13/04/2025 10:10:00,Palpitations and dizziness,None known,Medication history reviewed,,3,97.54,39.0,21,69,151/84
+724126,288581,07/08/2025 08:07:00,Chest discomfort requiring assessment,None known,Medication history reviewed,Low,10,91.04,36.6,22,60,160/85
+921275,783524,26/11/2025 06:09:00,Chest discomfort requiring assessment,,Medication history reviewed,Medium,3,99.86,38.3,16,82,104/82
+961567,95575,13/10/2026 10:13:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,,10,95.44,37.5,21,114,108/74
+363967,656791,07/01/2025 09:12:00,Acute lower abdominal pain,Latex,Medication history reviewed,High,10,97.7,37.7,23,121,159/94
+770485,46145,23/04/2025 10:05:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,High,1,91.81,39.1,12,55,137/61
+807385,457121,05/08/2025 06:13:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,Low,8,91.55,36.5,24,97,106/64
+965249,112075,07/11/2025 09:06:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Low,4,98.4,38.4,18,90,142/61
+577739,159857,03/03/2026 08:09:00,Wheezing and breathlessness,Penicillin,Medication history reviewed,High,3,91.64,37.0,19,81,109/60
+533796,924184,29/01/2025 08:07:00,Wheezing and breathlessness,Latex,Medication history reviewed,Medium,8,91.23,38.5,17,109,116/91
+688348,555564,18/04/2025 07:06:00,Chest discomfort requiring assessment,Penicillin,Medication history reviewed,Low,0,97.54,36.3,15,74,127/83
+972050,99984,18/08/2025 06:09:00,Acute lower abdominal pain,Latex,Medication history reviewed,High,4,94.59,39.0,27,104,105/68
+640045,162827,28/10/2025 09:12:00,Reduced urine output and fatigue,None known,Medication history reviewed,High,7,94.62,36.8,14,79,145/92
+547699,862099,28/02/2026 10:11:00,Acute lower abdominal pain,Latex,Medication history reviewed,High,7,97.59,37.5,22,98,119/60
+677006,689668,05/01/2025 09:11:00,Reduced urine output and fatigue,None known,Medication history reviewed,Low,4,97.79,36.6,17,113,103/91
+246099,866095,14/04/2025 08:15:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,Medium,15,95.78,38.2,12,77,133/86
+654062,773620,02/08/2025 10:06:00,Acute lower abdominal pain,Latex,Medication history reviewed,High,2,94.74,39.4,24,83,152/61
+380356,520427,08/11/2025 09:14:00,Reduced urine output and fatigue,None known,Medication history reviewed,mEDIUM,10,92.04,36.7,16,59,121/90
+219941,576253,02/03/2026 07:08:00,Fever and systemic illness,None known,Medication history reviewed,,4,97.53,36.7,21,74,107/77
+102492,562714,17/01/2025 07:09:00,Acute lower abdominal pain  ,None known,Medication history reviewed,High,9,91.97,37.8,23,92,103/67
+688839,162015,29/04/2025 07:13:00,Palpitations and dizziness,Latex,Medication history reviewed,High,7,95.94,37.9,27,67,133/72
+78370,899929,22/07/2025 06:11:00,Palpitations and dizziness,Penicillin,Medication history reviewed,High,5,94.41,37.6,24,97,112/79
+413616,748615,31/10/2025 08:07:00,"Fever, cough and breathlessness",Latex,Medication history reviewed,Low,3,94.48,38.9,18,107,144/93
+909276,876792,not-a-date,Recurrent upper abdominal pain,Latex,Medication history reviewed,Low,5,98.65,38.7,19,111,101/91
+310214,735178,12/01/2025 09:14:00,Fever and systemic illness,None known,Medication history reviewed,High,9,92.38,39.4,20,70,102/79
+730970,763587,27/04/2025 09:10:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Low,3,91.06,36.6,13,72,148/94
+65527,596811,11/08/2025 09:15:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Low,4,99.45,36.5,26,107,138/74
+458074,386032,26/11/2025 10:11:00,Acute lower abdominal pain,None known,Medication history reviewed,High,9,91.03,37.4,16,104,159/64
+180307,695375,21/02/2026 09:05:00,Wheezing and breathlessness,None known,Medication history reviewed,High,10,94.63,38.1,23,119,107/88
+281183,869766,04/01/2025 08:09:00,Wheezing and breathlessness,Latex,Medication history reviewed,High,5,91.13,36.4,17,-5,100/64
+347833,371928,03/04/05 08:00,Recurrent upper abdominal pain,None known,Medication history reviewed,Low,1,90.76,37.6,19,111,140/81
+377081,997150,05/08/2025 10:07:00,Recurrent upper abdominal pain,None known,Medication history reviewed,Low,7,93.99,38.4,16.5,124,126/94
+604038,33904,22/11/2025 09:14:00,Chest discomfort requiring assessment,Penicillin,Medication history reviewed,High,1,90.65,36.4,27,106,152/84
+921570,770474,21/02/2026 08:08:00,Recurrent upper abdominal pain,None known,Medication history reviewed,Medium,10,99.69,38.9,25,99,102/76
+735192,233969,30/01/2025 08:10:00,Chest discomfort requiring assessment,None known,Medication history reviewed,Low,5,96.71,37.5,23,84,156/78
+889681,841061,24/04/2025 09:10:00,Acute lower abdominal pain,None known,Medication history reviewed,High,3,93.48,39.0,13,123,101/91
+560420,603343,20/07/2025 06:10:00,Reduced urine output and fatigue,None known,Medication history reviewed,High,9,97.61,39.5,15,75,117/63
+219937,690947,24/11/2025 06:10:00,Reduced urine output and fatigue,None known,Medication history reviewed,High,4,99.16,36.0,23,102,118/70
+949425,47479,06/03/2026 06:05:00,Palpitations and dizziness,None known,Medication history reviewed,Medium,3,95.98,37.4,12,90,146/80
+307269,776659,10/01/2025 06:08:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Low,10,96.36,37.1,17,72,121/80
+230945,361668,11/05/2025 08:12:00,Palpitations and dizziness,None known,Medication history reviewed,High,2,95.72,36.1,18,124,100/66
+189530,346262,26/07/2025 09:15:00,Fever and systemic illness,None known,Medication history reviewed,Low,9,91.87,37.6,12,89,129/65
+592750,974417,24/11/2025 07:08:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Low,10,99.71,37.1,17,109,118/70
+830893,286972,08/02/2026 08:08:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,High,0,90.67,36.8,18,121,156/72
+434134,718320,28/01/2025 07:15:00,Palpitations and dizziness,Latex,Medication history reviewed,High,1,98.18,36.2,17,118,143/65
+136185,581494,18/04/2025 06:13:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,High,0,91.65,38.0,21,110,120/83
+608255,351912,12/08/2025 10:06:00,Reduced urine output and fatigue,None known,Medication history reviewed,Medium,3,98.06,39.4,17,72,159/94
+543896,950257,08/11/2025 08:11:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Low,2,92.22,38.8,25,121,107/70
+396659,701941,07/02/2026 09:05:00,Wheezing and breathlessness,Latex,Medication history reviewed,High,1,98.27,37.7,16,113,148/83
+494204,237369,07/10/2026 07:05:00,Wheezing and breathlessness,Penicillin,Medication history reviewed,Low,2,95.15,37.8,16,93,150/74
+365115,377080,30/03/2026 09:12:00,Chest discomfort requiring assessment,Penicillin,Medication history reviewed,Medium,2,92.75,38.3,16,120,153/62
+267373,315297,28/05/2025 09:15:00,Acute lower abdominal pain,None known,Medication history reviewed,High,4,95.6,38.0,22,96,105/70
+202164,875539,21/06/2025 08:12:00,Palpitations and dizziness,None known,Medication history reviewed,High,0,95.72,36.7,28,69,148/81
+526386,876248,16/01/2025 07:14:00,Palpitations and dizziness,Penicillin,Medication history reviewed,High,7,90.88,36.9,27,97,124/83
+658373,782445,12/10/2025 08:15:00,"Fever, cough and breathlessness",Penicillin,Medication history reviewed,Low,6,95.36,37.2,17,83,145/67
+598214,516306,22/09/2025 06:06:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,Low,2,91.09,39.2,22,93,140/95
+96519,376584,06/05/2026 06:15:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,High,5,94.88,38.3,17,76,141/93
+749593,997633,16/11/2025 08:09:00,Palpitations and dizziness,None known,Medication history reviewed,Low,10,99.03,36.7,16,60,110/63
+663388,529613,05/02/2026 09:06:00,Chest discomfort requiring assessment,Penicillin,Medication history reviewed,Low,0,97.2,36.9,18,83,102/68
+686130,419207,20/10/2026 08:13:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,High,0,91.41,39.1,26,84,152/84
+772730,953534,14/03/2026 09:14:00,Reduced urine output and fatigue,Penicillin,Medication history reviewed,High,2,90.44,38.0,18,80,129/77
+200008,603911,31/05/2026 06:12:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,High,6,90.28,38.8,15,116,143/92
+70525,413534,01/11/2025 10:09:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,Low,8,96.89,38.7,14,99,113/91
+663822,989735,19/02/2026 08:10:00,Recurrent upper abdominal pain,None known,Medication history reviewed,Medium,0,92.7,37.1,12,76,154/83
+939195,791184,25/06/2025 08:08:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,High,5,93.24,37.5,23,61,134/78
+782805,131898,04/01/2025 09:06:00,Fever and systemic illness,None known,Medication history reviewed,High,10,90.51,36.4,19,61,104/85
+183168,623113,09/07/2025 09:07:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Medium,6,91.19,39.3,21,55,142/88
+405035,297950,28/02/2025 09:13:00,Acute lower abdominal pain,Latex,Medication history reviewed,High,5,94.55,38.5,24,94,117/76
+237847,676962,07/09/2025 06:10:00,Wheezing and breathlessness,Latex,Medication history reviewed,High,2,94.93,39.0,13,95,110/60
+696471,37948,08/10/2026 07:12:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,High,7,98.59,38.5,14,63,112/65
+801669,116153,23/01/2025 06:05:00,Fever and systemic illness,None known,Medication history reviewed,Low,9,92.45,37.3,17,104,126/93
+598561,209321,06/12/2025 06:12:00,Recurrent upper abdominal pain,,Medication history reviewed,Medium,3,94.89,39.1,12,121,111/74
+197133,208246,04/07/2025 09:08:00,Chest discomfort requiring assessment,Penicillin,Medication history reviewed,High,2,94.66,36.6,25,67,146/62
+261958,232580,23/01/2026 09:11:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Medium,4,98.03,37.5,14,93,132/90
+978376,638937,14/05/2026 07:12:00,Chest discomfort requiring assessment,Penicillin,Medication history reviewed,Low,6,90.45,38.1,28,123,129/85
+176937,216485,26/08/2025 08:10:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,High,2,99.99,38.8,14,107,142/71
+288831,682092,20/04/2026 10:11:00,Wheezing and breathlessness,Latex,Medication history reviewed,High,10,94.13,39.5,18,73,124/87
+352520,964952,11/06/2025 06:13:00,Wheezing and breathlessness,Latex,Medication history reviewed,High,7,94.89,38.0,13,84,146/70
+410590,761725,23/09/2025 10:08:00,Chest discomfort requiring assessment,Penicillin,Medication history reviewed,Medium,1,92.96,38.6,28,94,120/83
+358622,811865,17/10/2026 07:14:00,Recurrent upper abdominal pain,None known,Medication history reviewed,Low,4,96.37,37.5,13,89,120/63
+754513,114185,30/06/2025 07:15:00,Reduced urine output and fatigue,Latex,Medication history reviewed,High,1,96.6,37.9,20,72,109/80
+443604,324265,08/10/2025 09:14:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,Low,8,99.75,37.2,16,111,111/82
+100429,845375,12/03/2025 06:06:00,Chest discomfort requiring assessment,Penicillin,Medication history reviewed,Low,2,93.18,38.8,21,-5,147/95
+346541,933848,28/09/2025 06:13:00,Acute lower abdominal pain,Latex,Medication history reviewed,High,4,96.37,37.4,20,118,115/60
+351949,45657,21/02/2026 08:11:00,Chest discomfort requiring assessment,Penicillin,Medication history reviewed,High,0,99.11,38.7,16,124,140/89
+91030,373964,26/04/2026 06:05:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,High,5,96.56,37.2,16,75,136/77
+103817,667734,04/02/2025 10:05:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,Low,15,90.45,38.3,22,89,151/70
+922796,838923,15/01/2026 06:12:00,Recurrent upper abdominal pain,None known,Medication history reviewed,Low,1,98.33,38.3,27,58,139/86
+432566,718771,16/06/2026 07:07:00,Fever and systemic illness,Penicillin,Medication history reviewed,High,3,98.81,39.4,16,96,102/88
+79881,370899,22/10/2026 07:11:00,Reduced urine output and fatigue,None known,Medication history reviewed,Medium,3,95.97,38.8,23,106,122/94
+452386,634737,16/02/2025 08:10:00,Chest discomfort requiring assessment,Penicillin,Medication history reviewed,Medium,3,98.39,38.0,14,110,101/90
+480468,308649,07/07/2026 07:07:00,Acute lower abdominal pain,None known,Medication history reviewed,High,1,92.7,38.5,15,95,137/95
+940825,12405,30/03/2026 08:06:00,Chest discomfort requiring assessment,Penicillin,Medication history reviewed,High,1,97.75,37.7,17,116,127/65
+375166,126893,07/01/2026 06:11:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,High,10,98.14,37.1,20,57,120/90
+97724,970570,28/07/2025 10:06:00,"Fever, cough and breathlessness",None known,Medication history reviewed,Medium,1,98.41,39.0,28,85,119/66
+341989,202642,24/02/2026 10:08:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Medium,2,93.2,39.3,19,82,136/79
+620856,132668,08/05/2025 07:09:00,Wheezing and breathlessness,None known,Medication history reviewed,High,7,97.48,37.1,27,114,127/69
+917042,770988,30/10/2025 06:12:00,"Fever, cough and breathlessness",Latex,Medication history reviewed,Medium,10,97.58,37.3,24,103,126/63
+102449,719536,29/11/2025 07:08:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Low,5,93.13,38.6,16,61,119/86
+96605,642092,05/10/2026 06:11:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,High,3,99.3,38.4,28,84,156/84
+771436,640880,03/05/2026 08:06:00,Reduced urine output and fatigue,Latex,Medication history reviewed,High,10,96.82,37.9,17,76,128/94
+423803,780866,26/06/2025 10:14:00,Recurrent upper abdominal pain,None known,Medication history reviewed,High,9,91.38,37.8,18,86,139/92
+167948,453301,26/07/2025 08:07:00,Fever and systemic illness,None known,Medication history reviewed,Low,2,99.81,36.1,25,84,137/94
+637235,895101,25/05/2025 09:15:00,Recurrent upper abdominal pain,None known,Medication history reviewed,Medium,5,93.86,38.0,19,115,153/83
+622743,763905,04/05/2025 07:06:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,High,10,95.63,39.2,13,64,139/86
+110519,61257,11/05/2026 07:06:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,Low,8,91.14,37.6,19,114,159/90
+105801,219782,12/02/2026 07:07:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Low,5,90.48,36.2,15,120,149/86
+142879,936204,08/07/2026 09:09:00,Acute lower abdominal pain,Latex,Medication history reviewed,High,4,91.62,38.8,15,64,156/87
+840839,681993,20/05/2026 10:15:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,High,4,99.02,37.8,20,67,105/65
+539304,53017,19/10/2026 11:09:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,High,10,99.9,37.6,18,57,106/76
+295010,706442,21/04/2025 06:08:00,Fever and systemic illness,Latex,Medication history reviewed,Low,0,99.71,36.2,12,82,160/67
+435075,944316,03/05/2025 07:14:00,Fever and systemic illness,Penicillin,Medication history reviewed,High,1,98.27,36.1,26,56,144/87
+954088,858525,28/07/2025 10:09:00,Chest discomfort requiring assessment,Penicillin,Medication history reviewed,High,2,94.65,37.8,19,60,136/85
+50091,227084,not-a-date,Wheezing and breathlessness,Penicillin,Medication history reviewed,Medium,9,94.17,39.2,12,120,147/81
+231789,718000,2025-11-04T14:41:00+05:30,Chest discomfort requiring assessment,Penicillin,Medication history reviewed,Low,0,90.67,39.1,25,72,116/61
+255146,301268,18/04/2026 07:06:00,Acute lower abdominal pain,Latex,Medication history reviewed,High,3,98.45,37.6,17,63,141/88
+578213,864916,21/03/2026 08:14:00,"Fever, cough and breathlessness",None known,Medication history reviewed,High,8,98.07,39.5,23,103,140/76
+722528,825083,11/04/2026 06:05:00,Acute lower abdominal pain,None known,Medication history reviewed,High,1,94.52,37.0,13,97,155/71
+977697,567452,24/03/2026 06:06:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,Low,9,93.42,38.0,23,86,152/75
+870756,433999,12/10/2026 07:08:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,Low,0,90.13,37.1,15,94,151/83
+154966,207833,13/07/2025 10:08:00,Chest discomfort requiring assessment,None known,Medication history reviewed,High,4,98.21,37.6,18,79,122/66
+843020,26669,14/01/2025 10:12:00,"Fever, cough and breathlessness",Penicillin,Medication history reviewed,Medium,9,92.33,39.1,23,108,121/80
+758291,720048,27/04/2025 06:11:00,Chest discomfort requiring assessment,Penicillin,Medication history reviewed,Medium,9,94.86,36.7,17,78,113/81
+198624,291075,08/01/2026 08:07:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,High,4,95.48,38.3,21,105,146/84
+334043,301034,03/02/2025 10:09:00,Wheezing and breathlessness,None known,Medication history reviewed,High,10,99.54,38.0,20,81,117/75
+355391,419303,01/10/2025 07:11:00,Wheezing and breathlessness,Penicillin,Medication history reviewed,High,8,90.41,38.5,25,98,102/67
+438030,459041,05/09/2025 10:12:00,"Fever, cough and breathlessness",None known,Medication history reviewed,Low,1,98.64,38.6,14,119,159/68
+623164,924178,08/01/2025 10:12:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,Medium,5,97.19,36.9,23,79,127/69
+246552,748295,18/07/2025 06:07:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,High,7,94.51,38.6,28,111,150/95
+809616,876853,17/10/2026 12:05:00,Reduced urine output and fatigue,Penicillin,Medication history reviewed,Low,9,94.59,37.8,21,58,126/73
+71953,299280,23/01/2025 09:11:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Medium,5,94.57,36.3,16,102,151/77
+284158,283581,21/10/2025 08:05:00,Acute lower abdominal pain,None known,Medication history reviewed,High,8,94.49,37.1,23,106,112/78
+163433,993955,27/06/2026 07:13:00,Wheezing and breathlessness,Latex,Medication history reviewed,High,1,90.39,38.6,16,122,150/75
+184858,768634,17/04/2026 07:07:00,Reduced urine output and fatigue,Latex,Medication history reviewed,High,2,93.77,36.0,26,61,121/70
+498638,54742,22/03/2026 08:05:00,Fever and systemic illness,None known,Medication history reviewed,High,2,90.97,39.4,22,78,152/92
+57532,350047,15/07/2025 07:09:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Low,9,96.92,39.5,27,71,137/93
+889824,198004,01/02/2026 07:09:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,High,2,99.95,37.8,14,96,114/66
+820570,802970,14/02/2025 07:08:00,Wheezing and breathlessness,Penicillin,Medication history reviewed,Medium,7,97.65,36.9,17,101,121/90
+830244,801323,29/03/2025 09:14:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Medium,5,91.48,36.3,14,61,128/61
+808913,344094,21/10/2026 06:15:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,High,3,94.4,36.4,23,71,123/94
+388499,924131,03/04/05 08:00,Reduced urine output and fatigue,None known,Medication history reviewed,High,1,90.79,37.1,14,120,140/73
+720071,167128,09/04/2026 10:12:00,"Fever, cough and breathlessness",None known,Medication history reviewed,hIGH,2,93.51,37.2,24,91,142/90
+729751,935351,22/05/2025 09:06:00,"Fever, cough and breathlessness",Penicillin,Medication history reviewed,Low,7,99.8,38.7,15,108,124/94
+984087,199341,05/07/2025 10:12:00,Recurrent upper abdominal pain,None known,Medication history reviewed,Medium,6,99.96,37.3,26,76,106/65
+783165,78908,2025-04-08T11:37:00+05:30,Fever and systemic illness,None known,Medication history reviewed,High,8,94.93,39.3,16,98,130/72
+507654,613828,05/06/2026 09:15:00,Fever and systemic illness,Penicillin,Medication history reviewed,Low,5,99.99,39.4,28,74,146/80
+30577,527168,13/01/2026 08:05:00,Chest discomfort requiring assessment,None known,Medication history reviewed,Medium,1,94.28,39.3,25,108,106/71
+50544,746827,23/07/2025 06:06:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,High,3,95.8,36.8,28,108,125/81
+817221,779947,10/04/2026 09:06:00,Recurrent upper abdominal pain,None known,Medication history reviewed,High,7,94.42,38.5,23,61,105/89
+508842,64621,21/10/2026 12:10:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,High,10,91.27,37.6,15,73,139/92
+761303,673643,16/03/2025 09:05:00,Palpitations and dizziness,None known,Medication history reviewed,Low,5,95.3,38.4,27,63,125/85
+920589,66843,01/02/2026 10:10:00,Recurrent upper abdominal pain,,Medication history reviewed,Medium,0,99.83,38.6,27,59,140/69
+603331,352260,02/06/2025 09:09:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,High,7,99.18,39.4,23,85,146/62
+700101,698778,01/06/2026 07:13:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Low,6,92.65,36.8,23,124,146/86
+268478,80237,12/04/2026 10:11:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Low,8,96.77,39.2,28,90,150/72
+726059,510959,20/05/2025 10:07:00,Acute lower abdominal pain,None known,Medication history reviewed,High,10,92.19,37.5,19,79,148/71
+144011,799201,20/12/2025 06:07:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,High,0,96.85,39.0,26,92,140/77
+790844,876738,12/06/2025 09:08:00,Fever and systemic illness,Latex,Medication history reviewed,High,9,98.97,36.9,26,87,142/60
+879674,383657,27/05/2025 09:13:00,Wheezing and breathlessness,Latex,Medication history reviewed,Low,8,92.67,36.7,24,117,101/93
+921230,72970,2026-10-16T06:07:00-04:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Low,2,97.13,38.1,27,64,138/61
+195248,520710,08/01/2026 07:05:00,"Fever, cough and breathlessness",Latex,Medication history reviewed,High,3,92.79,38.1,28,-5,127/84
+971801,491280,21/02/2025 07:13:00,Recurrent upper abdominal pain,,Medication history reviewed,Low,10,99.31,36.7,18,78,146/61
+85561,668457,09/02/2025 06:14:00,Chest discomfort requiring assessment,None known,Medication history reviewed,Low,6,98.83,36.9,15,-5,118/71
+355002,531903,13/01/2026 09:11:00,Acute lower abdominal pain,Latex,Medication history reviewed,High,4,95.58,36.6,22,63,103/90
+144291,445022,14/10/2025 07:14:00,Wheezing and breathlessness,None known,Medication history reviewed,High,5,92.26,39.4,28,112,150/63
+34082,291657,09/02/2026 08:11:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,High,1,90.78,39.5,17,70,111/69
+310125,46060,01/02/2026 07:06:00,Reduced urine output and fatigue,Penicillin,Medication history reviewed,Low,6,98.49,39.2,26,69,117/84
+550249,397092,02/01/2026 06:14:00,Recurrent upper abdominal pain,None known,Medication history reviewed,Medium,4,94.71,38.9,18,115,119/72
+362568,118804,22/01/2025 08:11:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,High,7,91.66,39.2,27,113,133/72
+618685,989851,18/10/2026 09:07:00,Palpitations and dizziness,Penicillin,Medication history reviewed,Low,8,97.54,37.0,17,108,111/95
+855784,355670,28/12/2025 09:13:00,Chest discomfort requiring assessment,Penicillin,Medication history reviewed,Low,0,96.11,38.2,22,114,131/89
+574445,572942,08/11/2025 07:09:00,Acute lower abdominal pain,None known,Medication history reviewed,High,7,90.6,38.6,28,106,106/77
+572323,319752,15/09/2025 10:14:00,Wheezing and breathlessness,Penicillin,Medication history reviewed,High,7,96.62,37.3,20,124,138/79
+85409,892575,13/02/2025 09:11:00,"Fever, cough and breathlessness",Penicillin,Medication history reviewed,High,10,93.81,37.9,16,80,125/62
+206194,824688,23/06/2026 06:05:00,Wheezing and breathlessness,Penicillin,Medication history reviewed,Low,8,91.67,36.5,18,107,110/85
+767227,370165,08/09/2025 06:09:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,Low,4,98.08,37.8,23,66,149/64
+591397,413234,30/09/2025 06:07:00,Palpitations and dizziness,Penicillin,Medication history reviewed,High,9,96.79,37.2,12,108,148/74
+442634,63685,30/06/2025 07:07:00,Fever and systemic illness,Penicillin,Medication history reviewed,Medium,1,93.79,37.4,12,99,111/66
+89568,629101,29/01/2026 09:08:00,Chest discomfort requiring assessment,None known,Medication history reviewed,Low,7,93.38,37.1,14,87,132/61
+446267,127809,05/10/2026 06:12:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,High,4,91.1,37.5,14,79,146/76
+92910,376036,02/07/2025 06:09:00,Fever and systemic illness,Penicillin,Medication history reviewed,High,7,95.9,39.1,17,83,115/75
+683229,999821,24/03/2025 08:13:00,Chest discomfort requiring assessment,None known,Medication history reviewed,High,1,93.45,36.3,13,116,136/75
+501879,290988,24/11/2025 07:05:00,"Fever, cough and breathlessness",None known,Medication history reviewed,Medium,6,92.41,37.9,21,92,149/83
+286614,575101,27/02/2026 10:12:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,Low,2,96.84,38.8,20,96,145/89
+585343,726155,02/11/2025 08:05:00,Fever and systemic illness,Latex,Medication history reviewed,High,4,92.52,38.9,16,88,136/76
+848570,853458,28/02/2025 10:08:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Low,4,98.64,36.2,18,124,112/81
+230299,643807,24/01/2025 08:08:00,Chest discomfort requiring assessment,None known,Medication history reviewed,Medium,6,93.12,37.1,25,87,135/86
+688566,241223,21/04/2026 10:06:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,High,8,96.55,38.4,22,81,102/68
+572306,374965,07/05/2026 09:08:00,Palpitations and dizziness,None known,Medication history reviewed,High,9,92.43,38.6,22,94,127/95
+678919,998004,27/10/2026 08:08:00,"Fever, cough and breathlessness",Penicillin,Medication history reviewed,High,7,98.15,37.7,28,120,148/91
+954958,247824,09/07/2026 06:06:00,Reduced urine output and fatigue,Penicillin,Medication history reviewed,Low,6,95.01,38.6,20,75,144/66
+340255,51372,28/03/2025 06:11:00,Recurrent upper abdominal pain,None known,Medication history reviewed,Low,1,97.78,38.5,14,60,100/75
+380541,628033,11/11/2025 07:05:00,Palpitations and dizziness,Penicillin,Medication history reviewed,High,3,99.84,38.4,20,115,147/68
+202252,185821,01/07/2025 10:07:00,Palpitations and dizziness,Latex,Medication history reviewed,Low,3,97.2,38.7,20,97,118/66
+599150,912377,12/11/2025 08:08:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Medium,2,95.6,38.3,15,114,131/82
+134711,528911,12/05/2025 09:12:00,Acute lower abdominal pain,None known,Medication history reviewed,High,10,93.73,37.9,25,84,111/63
+950081,101305,10/04/2025 06:13:00,Reduced urine output and fatigue,Penicillin,Medication history reviewed,High,5,93.29,39.5,23,94,126/85
+654546,18518,07/04/2026 07:12:00,Acute lower abdominal pain,None known,Medication history reviewed,High,4,94.28,39.5,14,90,126/80
+847646,830594,15/11/2025 07:07:00,Palpitations and dizziness,None known,Medication history reviewed,Low,5,97.77,36.0,26,57,111/67
+217994,876870,05/10/2026 12:08:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Low,3,93.06,37.4,20,73,118/72
+597304,562406,06/07/2025 06:13:00,"Fever, cough and breathlessness",None known,Medication history reviewed,High,5,92.01,38.6,13,83,130/63
+271466,156146,08/10/2025 07:05:00,Reduced urine output and fatigue,,Medication history reviewed,Medium,8,92.15,38.2,22,70,154/67
+777389,693574,2025-02-30,Chest discomfort requiring assessment,Latex,Medication history reviewed,Medium,9,92.17,38.9,28,71,111/82
+953284,494906,22/08/2025 09:08:00,Fever and systemic illness,Penicillin,Medication history reviewed,,7,91.88,37.1,27,91,132/66
+48727,155756,10/12/2025 06:12:00,Fever and systemic illness,Penicillin,Medication history reviewed,High,3,93.09,37.7,16,64,144/75
+196407,404932,19/05/2026 07:05:00,Recurrent upper abdominal pain,None known,Medication history reviewed,High,9,92.38,36.9,22,101,157/76
+24360,145787,16/03/2025 09:15:00,Fever and systemic illness,Penicillin,Medication history reviewed,Low,8,91.22,37.4,23,80,121/60
+597526,698594,14/12/2025 08:07:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,Low,6,93.61,37.4,23,100,143/61
+835640,419783,18/01/2025 06:06:00,"Fever, cough and breathlessness",Penicillin,Medication history reviewed,High,10,95.31,37.9,14,90,152/66
+406701,473161,05/10/2026 08:15:00,"Fever, cough and breathlessness",Latex,Medication history reviewed,Low,7,93.99,38.4,27,93,130/60
+482653,169043,22/02/2025 08:12:00,Chest discomfort requiring assessment,None known,Medication history reviewed,Medium,6,96.03,37.2,26,108,154/77
+188141,444661,23/04/2025 08:12:00,Acute lower abdominal pain,None known,Medication history reviewed,High,0,98.76,36.2,24,87,101/90
+930443,200631,19/06/2026 06:09:00,Palpitations and dizziness,None known,Medication history reviewed,High,7,97.64,39.3,12,106,128/69
+108277,810820,11/04/2026 07:11:00,Palpitations and dizziness,Penicillin,Medication history reviewed,High,7,99.73,39.1,13,61,135/79
+917581,324003,15/01/2026 09:10:00,Reduced urine output and fatigue  ,None known,Medication history reviewed,Medium,0,96.29,39.1,17,116,110/78
+61214,267754,30/03/2025 09:05:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,Low,0,92.56,36.7,25,107,102/67
+115424,455522,11/12/2025 09:15:00,"Fever, cough and breathlessness",None known,Medication history reviewed,High,4,99.45,37.4,20,76,150/67
+671975,49128,09/08/2025 06:13:00,Fever and systemic illness,None known,Medication history reviewed,Low,4,92.45,38.9,20,80,123/87
+256081,871648,01/12/2025 06:14:00,Chest discomfort requiring assessment,None known,Medication history reviewed,Medium,4,92.13,39.5,19,118,104/87
+675252,884320,07/10/2026 12:14:00,Acute lower abdominal pain,None known,Medication history reviewed,High,10,96.34,38.1,12,101,112/83
+73845,237624,06/04/2026 08:06:00,Palpitations and dizziness,Penicillin,Medication history reviewed,High,6,96.82,36.7,15,95,139/65
+937937,613146,17/08/2025 06:08:00,Palpitations and dizziness,Latex,Medication history reviewed,High,4,96.76,37.9,18,97,146/66
+671979,648957,20/05/2026 06:09:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,Low,4,95.89,36.6,17,102,157/79
+389083,535769,25/05/2026 06:14:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Low,10,97.26,37.0,24,119,133/78
+194536,761576,2025-01-27T11:35:00+05:30,Chest discomfort requiring assessment,None known,Medication history reviewed,High,2,92.96,36.7,19,81,131/75
+150482,13567,20/01/2026 09:05:00,"Fever, cough and breathlessness",None known,Medication history reviewed,Medium,7,90.63,37.4,25,71,158/82
+268179,733933,02/01/2026 06:06:00,Fever and systemic illness,None known,Medication history reviewed,High,1,96.33,38.6,12,80,145/88
+500507,904963,08/01/2026 06:15:00,Acute lower abdominal pain,Latex,Medication history reviewed,High,9,93.0,37.9,17,63,149/79
+339034,460197,03/08/2025 08:09:00,"Fever, cough and breathlessness",Latex,Medication history reviewed,High,0,96.78,36.2,12,59,123/69
+593619,289519,26/10/2026 12:06:00,Recurrent upper abdominal pain,None known,Medication history reviewed,High,4,95.07,38.3,19,72,139/94
+983259,504851,24/03/2026 07:07:00,Acute lower abdominal pain,Latex,Medication history reviewed,Medium,3,93.87,38.4,20,118,126/87
+275264,541057,06/01/2026 06:10:00,Recurrent upper abdominal pain,None known,Medication history reviewed,Medium,4,99.63,37.1,24,73,133/89
+734083,163614,23/06/2025 10:05:00,Wheezing and breathlessness,Latex,Medication history reviewed,High,5,93.2,38.6,20,85,135/72
+731729,834757,18/04/2025 06:07:00,"Fever, cough and breathlessness",None known,Medication history reviewed,Low,7,95.66,38.0,14,109,127/79
+855000,629043,14/05/2025 07:06:00,Chest discomfort requiring assessment,Penicillin,Medication history reviewed,Low,1,94.9,38.9,21,72,121/88
+456967,398205,09/10/2025 09:14:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,High,6,95.26,36.4,14,-5,149/77
+408970,42020,04/05/2025 08:05:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,High,5,96.85,37.7,23,80,100/91
+646774,161517,24/07/2025 08:15:00,Palpitations and dizziness,Penicillin,Medication history reviewed,High,3,90.96,36.1,16,103,156/92
+846498,403081,01/07/2025 10:11:00,"Fever, cough and breathlessness",Latex,Medication history reviewed,Low,9,96.23,38.4,26,115,150/87
+564316,37138,23/10/2026 10:09:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,Low,6,91.56,36.1,17,113,138/78
+769191,172558,12/12/2025 07:12:00,Fever and systemic illness,None known,Medication history reviewed,High,5,98.75,36.4,20,-5,146/72
+232147,865863,01/02/2025 06:05:00,"Fever, cough and breathlessness",None known,Medication history reviewed,Low,10,97.8,37.5,26,111,135/63
+94440,431353,19/03/2026 09:15:00,Chest discomfort requiring assessment,Penicillin,Medication history reviewed,Medium,6,97.55,36.6,20,122,106/70
+293813,221749,04/06/2025 08:12:00,Acute lower abdominal pain,None known,Medication history reviewed,High,7,98.08,39.4,15,118,145/63
+727923,926072,14/12/2025 08:05:00,Acute lower abdominal pain  ,Penicillin,Medication history reviewed,High,8,98.65,36.1,25,112,135/86
+607592,785891,01/12/2025 09:09:00,Fever and systemic illness,None known,Medication history reviewed,High,10,93.05,37.8,18,71,110/78
+427775,52590,26/05/2025 08:13:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,Medium,5,93.14,37.7,24,62,105/74
+166630,169209,17/02/2026 07:11:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Medium,10,94.55,37.0,13,103,122/92
+755862,696281,08/01/2025 06:10:00,Reduced urine output and fatigue,None known,Medication history reviewed,High,3,92.88,38.5,17,78,137/68
+527247,271773,18/10/2026 11:06:00,Wheezing and breathlessness,None known,Medication history reviewed,Low,9,90.24,38.7,13,70,141/80
+658722,645956,13/04/2025 09:05:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Low,9,95.68,38.2,14,110,111/81
+445395,192149,25/03/2026 09:09:00,Acute lower abdominal pain,Latex,Medication history reviewed,High,5,98.16,38.0,15,74,157/78
+730068,632945,01/11/2025 10:06:00,"Fever, cough and breathlessness",Penicillin,Medication history reviewed,High,1,99.99,38.8,28,76,121/95
+618312,129595,24/05/2025 08:10:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,High,8,99.13,36.6,20,121,148/73
+63389,862824,08/03/2026 06:10:00,Palpitations and dizziness,Penicillin,Medication history reviewed,Medium,2,92.48,38.8,24,119,106/87
+852495,814717,09/05/2025 09:11:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Medium,9,97.48,39.0,19,84,159/93
+667125,568016,23/08/2025 10:08:00,Chest discomfort requiring assessment,Penicillin,Medication history reviewed,High,7,98.48,37.6,26,79,146/63
+187016,942611,24/02/2026 10:08:00,Wheezing and breathlessness,None known,Medication history reviewed,Medium,4,97.72,39.5,14,93,140/91
+427746,173100,11/08/2025 10:09:00,Chest discomfort requiring assessment,None known,Medication history reviewed,Medium,5,95.34,37.5,15,78,129/89
+144306,284125,27/10/2026 10:09:00,Acute lower abdominal pain,None known,Medication history reviewed,High,8,96.67,38.8,16,121,122/81
+84085,527663,08/09/2025 06:07:00,Reduced urine output and fatigue,Penicillin,Medication history reviewed,High,2,93.86,38.6,13,119,154/62
+398785,415377,18/07/2025 06:06:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,High,6,98.22,37.1,19,117,159/86
+342345,949758,21/12/2025 08:13:00,Palpitations and dizziness,Latex,Medication history reviewed,Low,4,96.78,36.6,26,78,155/84
+786672,927532,04/05/2025 06:14:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Low,2,99.48,36.4,26,124,100/74
+455293,797253,31/03/2026 08:11:00,Palpitations and dizziness,None known,Medication history reviewed,High,3,97.91,37.5,15,90,110/74
+110433,376181,13/05/2026 08:07:00,Reduced urine output and fatigue,Penicillin,Medication history reviewed,Low,0,96.17,36.9,24,124,137/94
+731383,469833,10/02/2025 08:10:00,Chest discomfort requiring assessment,None known,Medication history reviewed,Medium,15,97.01,38.9,28,75,157/87
+566146,39835,21/10/2025 09:06:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,High,10,92.26,38.7,25,73,159/69
+716159,676616,10/03/2026 09:13:00,Recurrent upper abdominal pain,None known,Medication history reviewed,High,6,96.54,38.0,15,59,119/60
+433007,538390,17/10/2026 10:07:00,Fever and systemic illness,Penicillin,Medication history reviewed,High,1,93.82,38.8,21,89,102/79
+221944,72960,11/12/2025 09:12:00,"Fever, cough and breathlessness",Latex,Medication history reviewed,Low,9,91.48,38.1,25,82,152/60
+223082,357951,27/06/2026 06:14:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,Medium,2,99.42,37.9,22,87,156/72
+69976,500400,08/01/2025 10:14:00,Fever and systemic illness,Penicillin,Medication history reviewed,High,1,90.52,37.2,24,99,103/69
+497293,598538,06/08/2025 10:07:00,"Fever, cough and breathlessness",Penicillin,Medication history reviewed,Medium,6,91.63,37.9,16.5,57,111/82
+730790,507113,24/09/2025 10:13:00,Chest discomfort requiring assessment,None known,Medication history reviewed,Low,9,94.68,38.5,14,103,125/88
+21543,294827,07/04/2026 10:10:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,High,9,95.01,39.0,16,89,103/71
+590291,740206,14/05/2025 09:08:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,High,10,97.25,36.9,25,89,105/90
+469791,610761,19/02/2025 09:08:00,Reduced urine output and fatigue,Latex,Medication history reviewed,High,9,94.21,38.6,16,113,146/86
+948674,912474,15/01/2026 07:07:00,Reduced urine output and fatigue,Latex,Medication history reviewed,Low,7,94.34,37.4,28,106,131/66
+854198,15502,20/10/2026 07:14:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Low,8,97.64,38.9,15,91,116/82
+855555,296272,18/02/2026 07:05:00,"Fever, cough and breathlessness",Penicillin,Medication history reviewed,High,6,93.17,36.7,25,92,129/78
+923702,471899,14/04/2025 09:08:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Low,6,93.45,36.2,25,116,105/79
+851806,365577,28/11/2025 10:13:00,Chest discomfort requiring assessment,None known,Medication history reviewed,Low,5,97.06,38.0,12,94,155/78
+407023,523215,21/03/2026 08:14:00,Acute lower abdominal pain,Latex,Medication history reviewed,High,0,93.44,36.6,20,117,144/65
+734910,406938,16/10/2025 09:08:00,Palpitations and dizziness,Latex,Medication history reviewed,High,3,94.08,37.8,27,99,159/92
+678428,554382,13/06/2026 08:07:00,Fever and systemic illness,None known,Medication history reviewed,High,4,91.69,37.8,23,89,130/84
+11740,849272,04/03/2025 06:06:00,Recurrent upper abdominal pain,None known,Medication history reviewed,Medium,8,95.62,39.1,25,89,117/79
+527535,815650,20/06/2025 06:13:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Low,9,96.29,37.9,16,67,153/62
+750813,294951,02/04/2025 07:05:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,High,8,90.67,37.1,21,109,131/90
+671340,742646,26/10/2026 11:06:00,"Fever, cough and breathlessness",Latex,Medication history reviewed,Low,0,90.54,36.3,12,120,146/63
+972728,449245,23/05/2026 09:08:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Low,5,99.45,37.4,27,62,113/86
+300115,462065,30/05/2026 09:11:00,Acute lower abdominal pain,None known,Medication history reviewed,High,6,92.83,38.3,18,64,138/66
+821432,353093,20/09/2025 08:06:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,High,4,93.1,38.5,27,75,101/60
+800231,627192,17/04/2026 10:06:00,Wheezing and breathlessness,Latex,Medication history reviewed,High,6,93.8,36.3,25,96,144/78
+183534,224080,24/01/2026 10:07:00,Wheezing and breathlessness,Latex,Medication history reviewed,Medium,10,97.11,38.5,17,76,146/76
+508982,927779,29/01/2025 08:07:00,Fever and systemic illness,Penicillin,Medication history reviewed,High,6,91.84,38.2,28,84,107/88
+948183,92882,05/05/2026 08:05:00,"Fever, cough and breathlessness",Penicillin,Medication history reviewed,High,4,91.34,38.9,26,77,131/63
+650422,470120,18/12/2025 08:07:00,Chest discomfort requiring assessment,Penicillin,Medication history reviewed,Low,1,98.19,37.9,14,110,143/85
+252073,934096,14/04/2025 09:11:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Medium,7,95.2,37.9,12,99,104/85
+541409,666300,25/10/2026 12:08:00,Acute lower abdominal pain,None known,Medication history reviewed,High,10,92.12,37.8,22,58,140/83
+438227,942139,28/12/2025 09:15:00,Palpitations and dizziness,Penicillin,Medication history reviewed,High,4,90.52,37.1,16.5,116,138/87
+795292,960928,06/04/2026 07:05:00,Chest discomfort requiring assessment,None known,Medication history reviewed,High,9,94.27,37.7,27,92,155/94
+352394,53691,28/05/2026 06:15:00,"Fever, cough and breathlessness",None known,Medication history reviewed,Low,10,95.0,39.1,16.5,91,157/82
+725616,458261,31/10/2025 09:12:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Low,6,97.84,39.3,17,120,142/71
+365594,287206,14/04/2026 09:10:00,Recurrent upper abdominal pain,None known,Medication history reviewed,High,10,98.58,39.1,13,71,105/65
+584084,961674,16/07/2025 06:07:00,Reduced urine output and fatigue,None known,Medication history reviewed,Medium,0,98.76,39.4,21,120,137/95
+76677,534322,13/01/2025 08:10:00,Chest discomfort requiring assessment,None known,Medication history reviewed,Medium,7,95.82,36.7,19,103,110/83
+63201,483099,03/09/2025 09:12:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,High,5,94.24,39.5,20,117,112/75
+627528,510149,27/05/2026 06:09:00,Wheezing and breathlessness,Latex,Medication history reviewed,High,4,90.17,36.1,23,-5,140/75
+899900,136326,23/10/2026 08:09:00,Palpitations and dizziness,Penicillin,Medication history reviewed,High,4,92.42,36.2,14,98,106/69
+486533,981129,16/07/2025 07:05:00,Wheezing and breathlessness,Latex,Medication history reviewed,Medium,10,93.97,38.0,12,100,112/86
+319431,672135,24/04/2025 07:08:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Medium,5,96.15,37.3,24,80,125/93
+364718,911006,05/01/2026 08:08:00,Fever and systemic illness,Latex,Medication history reviewed,High,2,98.94,39.1,22,79,101/88
+60142,263425,03/03/2026 10:10:00,Fever and systemic illness,Latex,Medication history reviewed,lOW,3,96.76,36.5,18,125,133/71
+722337,221499,30/05/2025 10:08:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Low,3,95.36,36.4,25,88,117/81
+504661,309472,11/05/2025 06:09:00,Acute lower abdominal pain,None known,Medication history reviewed,High,8,91.64,38.5,12,85,123/77
+482970,828116,24/02/2025 09:07:00,Palpitations and dizziness,Penicillin,Medication history reviewed,High,9,97.4,36.1,21,109,109/85
+631034,731967,30/05/2026 08:06:00,Fever and systemic illness,None known,Medication history reviewed,High,5,93.39,36.0,24,116,135/64
+600889,760987,14/07/2026 06:11:00,Fever and systemic illness,Latex,Medication history reviewed,High,4,92.46,36.1,17,75,129/82
+826582,986232,17/10/2026 07:14:00,Recurrent upper abdominal pain,None known,Medication history reviewed,Medium,10,90.34,38.0,16,57,128/92
+250686,729167,10/09/2025 07:10:00,Fever and systemic illness,Penicillin,Medication history reviewed,High,5,90.05,39.3,15,74,125/85
+982461,103063,19/01/2026 07:12:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Low,2,93.63,38.4,17,85,110/63
+284635,666168,05/12/2025 10:11:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Medium,1,95.2,38.2,15,80,151/61
+627429,629503,05/03/2026 07:08:00,Acute lower abdominal pain,None known,Medication history reviewed,High,4,92.19,39.0,15,115,135/75
+71880,604511,10/04/2026 07:06:00,Acute lower abdominal pain,None known,Medication history reviewed,High,9,96.67,39.0,28,119,159/67
+721959,93960,05/07/2026 10:12:00,Reduced urine output and fatigue,Penicillin,Medication history reviewed,High,1,92.59,37.4,12,64,108/79
+588212,374664,10/11/2025 08:14:00,"Fever, cough and breathlessness",Latex,Medication history reviewed,Low,10,99.2,37.3,28,64,119/76
+734119,779949,24/02/2026 09:13:00,Recurrent upper abdominal pain,None known,Medication history reviewed,Low,1,92.73,36.4,21,80,144/87
+275804,225999,07/01/2026 08:05:00,Reduced urine output and fatigue,Penicillin,Medication history reviewed,High,4,94.61,36.4,20,92,156/85
+880361,519851,02/10/2026 10:14:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,Medium,1,97.63,37.8,26,81,115/64
+648891,516296,24/05/2026 10:12:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Medium,8,98.9,37.7,13,97,142/75
+11045,261132,10/07/2025 09:05:00,Acute lower abdominal pain,Latex,Medication history reviewed,High,9,91.43,37.6,17,75,141/85
+555664,817162,06/06/2026 06:05:00,Reduced urine output and fatigue,None known,Medication history reviewed,High,1,99.79,39.3,22,109,155/74
+333574,690922,02/01/2025 08:14:00,Acute lower abdominal pain,Latex,Medication history reviewed,High,0,93.36,36.5,14,108,115/69
+154681,481390,28/10/2025 10:07:00,Reduced urine output and fatigue,None known,Medication history reviewed,Low,0,98.77,36.1,22,124,122/78
+220491,649646,24/06/2025 06:10:00,Recurrent upper abdominal pain,None known,Medication history reviewed,Medium,6,95.67,38.6,20,93,132/64
+824426,387525,09/06/2025 07:14:00,Wheezing and breathlessness,None known,Medication history reviewed,High,1,94.96,38.9,21,123,111/66
+42762,328084,21/05/2025 07:15:00,Reduced urine output and fatigue,None known,Medication history reviewed,Medium,6,99.29,37.9,17,100,145/72
+894076,47261,12/03/2025 09:09:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Low,6,97.32,38.5,22,83,104/93
+644949,873003,13/10/2026 12:13:00,Acute lower abdominal pain,None known,Medication history reviewed,High,5,94.15,38.0,23,124,122/68
+426584,91095,04/09/2025 06:08:00,Reduced urine output and fatigue,None known,Medication history reviewed,High,6,97.99,36.3,12,85,137/89
+948084,625390,25/05/2025 07:15:00,Fever and systemic illness,Penicillin,Medication history reviewed,High,7,94.94,37.5,17,91,101/93
+994819,194201,22/02/2026 10:12:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Medium,0,95.02,38.2,12,89,148/73
+679608,61118,05/07/2025 06:14:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Medium,4,92.71,36.1,15,61,130/65
+248590,26479,16/10/2025 09:09:00,Reduced urine output and fatigue,Latex,Medication history reviewed,High,7,93.51,38.1,19,102,107/84
+240648,671049,03/10/2025 09:06:00,Palpitations and dizziness,None known,Medication history reviewed,Medium,4,99.09,39.2,21,87,136/81
+757740,34958,21/02/2026 06:09:00,Chest discomfort requiring assessment,None known,Medication history reviewed,Low,8,90.94,39.5,16,82,118/64
+412438,279089,27/12/2025 09:14:00,Acute lower abdominal pain,None known,Medication history reviewed,High,6,90.65,37.8,14,58,107/80
+661147,756812,21/10/2025 10:05:00,Recurrent upper abdominal pain,None known,Medication history reviewed,High,5,95.45,39.2,19,95,150/83
+72395,678977,24/10/2026 06:15:00,Reduced urine output and fatigue,None known,Medication history reviewed,High,4,94.65,36.6,17,56,140/66
+538933,553933,17/10/2025 10:13:00,Wheezing and breathlessness,Penicillin,Medication history reviewed,Low,0,92.62,36.5,20,88,102/86
+39738,929593,29/06/2026 10:15:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Low,7,99.88,37.5,27,82,157/93
+378757,275550,14/12/2025 06:06:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,High,4,94.45,39.2,22,80,154/72
+56473,836076,20/05/2025 10:07:00,"Fever, cough and breathlessness",Latex,Medication history reviewed,Medium,8,95.09,38.8,20,78,125/68
+459796,299921,2025-02-30,Chest discomfort requiring assessment,None known,Medication history reviewed,Low,5,97.15,38.2,16,116,108/85
+203259,697238,18/08/2025 09:08:00,Acute lower abdominal pain,Latex,Medication history reviewed,High,6,95.88,37.5,25,110,108/93
+833860,978383,04/04/2026 08:09:00,Recurrent upper abdominal pain,None known,Medication history reviewed,High,5,97.19,37.1,14,118,150/78
+748852,613863,20/08/2025 06:12:00,Fever and systemic illness,Latex,Medication history reviewed,High,9,93.08,37.1,19,104,129/72
+808743,509576,27/04/2026 07:15:00,"Fever, cough and breathlessness",Latex,Medication history reviewed,Medium,8,90.16,37.3,18,125,120/71
+187275,961767,24/10/2026 07:06:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,Medium,0,99.89,36.8,27,56,148/67
+470110,660909,2025-12-05T14:36:00+05:30,Wheezing and breathlessness,None known,Medication history reviewed,High,8,95.08,36.9,13,66,119/78
+719033,699934,21/09/2025 06:05:00,Reduced urine output and fatigue,Penicillin,Medication history reviewed,Medium,9,94.8,39.0,28,120,147/63
+831346,64622,25/12/2025 09:12:00,Chest discomfort requiring assessment,None known,Medication history reviewed,Low,3,99.42,38.2,12,121,107/84
+398031,127365,28/08/2025 07:08:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,High,6,95.09,38.3,19,103,121/73
+217867,673878,22/10/2025 09:07:00,Fever and systemic illness,None known,Medication history reviewed,High,9,93.09,38.9,28,106,110/80
+381341,935284,06/11/2025 07:14:00,Wheezing and breathlessness,Latex,Medication history reviewed,High,3,96.15,37.7,16,59,150/88
+504538,600133,22/08/2025 06:07:00,"Fever, cough and breathlessness",Penicillin,Medication history reviewed,Low,0,93.73,39.3,26,97,158/89
+410702,599693,10/04/2026 09:09:00,Recurrent upper abdominal pain,None known,Medication history reviewed,Medium,10,98.9,37.4,23,97,133/74
+874145,150574,25/08/2025 08:06:00,Reduced urine output and fatigue,None known,Medication history reviewed,High,3,90.62,39.1,16,95,129/73
+816203,855813,02/10/2026 11:06:00,Reduced urine output and fatigue,Penicillin,Medication history reviewed,Low,1,95.94,38.7,18,92,105/68
+183616,415590,31/03/2026 08:13:00,Chest discomfort requiring assessment,Penicillin,Medication history reviewed,Low,4,94.21,36.1,12,96,119/90
+45083,706683,27/11/2025 08:08:00,Acute lower abdominal pain,Latex,Medication history reviewed,High,6,92.88,37.9,23,101,121/70
+826626,42702,10/05/2025 09:13:00,"Fever, cough and breathlessness",Latex,Medication history reviewed,High,2,98.61,38.9,19,111,160/65
+969691,901325,13/05/2026 10:09:00,Fever and systemic illness,None known,Medication history reviewed,High,3,92.53,38.4,25,61,143/68
+645913,295065,23/08/2025 09:14:00,Recurrent upper abdominal pain,None known,Medication history reviewed,Low,4,95.75,36.9,22,102,120/64
+303829,476101,04/11/2025 08:05:00,Recurrent upper abdominal pain,Latex,Medication history reviewed,Low,15,98.43,38.3,23,77,111/68
+738090,914921,14/12/2025 08:14:00,Reduced urine output and fatigue,None known,Medication history reviewed,High,0,99.73,36.6,27,79,115/91
+378127,340593,12/11/2025 07:15:00,Chest discomfort requiring assessment,Penicillin,Medication history reviewed,Low,8,94.49,37.8,16,76,136/60
+500890,730134,16/10/2025 07:14:00,Chest discomfort requiring assessment,Penicillin,Medication history reviewed,Medium,7,94.98,36.8,17,101,109/72
+880361,519851,02/10/2026 10:14:00,Acute lower abdominal pain,Penicillin,Medication history reviewed,Medium,1,97.63,37.8,26,81,115/64
+840839,681993,20/05/2026 10:15:00,Recurrent upper abdominal pain,Penicillin,Medication history reviewed,High,4,99.02,37.8,20,67,105/65
+144306,284125,27/10/2026 10:09:00,Acute lower abdominal pain,None known,Medication history reviewed,High,8,96.67,38.8,16,121,122/81
+105801,219782,12/02/2026 07:07:00,Chest discomfort requiring assessment,Latex,Medication history reviewed,Low,5,90.48,36.2,15,120,149/86
+654062,773620,02/08/2025 10:06:00,Acute lower abdominal pain,Latex,Medication history reviewed,High,2,94.74,39.4,24,83,152/61

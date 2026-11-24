@@ -1,0 +1,486 @@
+triage_id|admission_id|assessment_datetime|reported_symptoms|known_allergies|current_medications|priority_level|pain_level|oxygen_saturation|body_temperature|respiratory_rate|heart_rate|blood_pressure
+314807|580003|2025-01-21 08:06:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|5|94.21|98.24|24|99|159/67
+719886|988508|2025-04-25 06:14:00|Reduced urine output and fatigue|Latex|Medication history reviewed|High|5|91.74|98.24|14|73|151/92
+659720|855416|2025-07-29 08:15:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|High|8|96.34|97.16|20|87|149/71
+771754|282832|2025-11-14 07:13:00|Fever and systemic illness|Penicillin|Medication history reviewed|Low|4|99.25|98.24|15|89|152/85
+604310|98819|2026-10-12 06:07:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|Medium|2|91.55|102.92|17|96|133/79
+990634|784829|2025-01-22 08:12:00|Fever, cough and breathlessness|Latex|Medication history reviewed|High|10|99.52|97.88|14|77|114/78
+440149|21424|2025-04-16 10:10:00|Reduced urine output and fatigue|None known|Medication history reviewed|Low|9|96.42|100.76|27|113|131/82
+684253|171521|2025-08-06 06:13:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|Low|1|95.4|100.22|26|106|131/75
+681014|574741|2025-10-31 07:13:00|Acute lower abdominal pain|None known|Medication history reviewed|High|1|95.46|99.86|26|124|160/92
+474575|336322|2026-02-15 07:15:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|High|0|96.28|98.06|21|99|155/71
+755458|600839|2025-01-02 06:10:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|0|92.97|99.68|27|116|121/93
+148275|649004|2025-04-20 07:12:00|Fever, cough and breathlessness|None known|Medication history reviewed|Low|9|92.77|99.32|26|75|127/89
+914793|875814|2025-07-25 09:13:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|Medium|8|94.09|97.7|25|82|157/72
+306037|396536|2025-11-19 09:08:00|Wheezing and breathlessness|Latex|Medication history reviewed|High|1|97.91|98.42|27|77|154/93
+201180|581977|2026-03-03 09:15:00|Acute lower abdominal pain|Latex|Medication history reviewed|Low|1|91.44|101.66|19|88|155/77
+323781|868080|2025-01-05 08:12:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|Low|2|97.74|101.48|27|56|133/64
+399682|102391|2025-04-16 06:12:00|Acute lower abdominal pain|None known|Medication history reviewed|High|1|97.62|97.34|15|55|126/67
+611722|694990|2025-08-18 06:09:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|High|2|92.18|98.6|17|103|142/79
+530483|707005|2025-11-09 08:12:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|6|98.5|102.92|21|113|113/82
+288066|890986|2026-03-07 06:05:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Low|10|95.63|99.5|23|71|135/60
+950897|17659|2025-01-13 06:15:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Low|0|94.98|99.86|16|93|112/83
+659673|159318|2025-04-24 10:12:00|Reduced urine output and fatigue|None known|Medication history reviewed|High|5|97.32|99.32|21|64|154/67
+123286|950424|2025-08-01 07:15:00|Fever, cough and breathlessness|Penicillin|Medication history reviewed|Medium|1|99.44|100.4|16|91|125/64
+963536|75301|2025-11-21 07:10:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Medium|8|97.26|98.06|20|124|151/87
+501490|66917|2026-02-28 09:05:00|Acute lower abdominal pain|None known|Medication history reviewed|High|9|90.03|100.94|13|67|135/91
+666399|249531|2025-01-07 06:13:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|High|8|93.7|98.96|15|79|113/68
+43488|198751|2025-05-04 10:10:00|Palpitations and dizziness|Penicillin|Medication history reviewed|High|7|99.71|102.02|28|108|103/78
+851654|897103|2025-07-20 06:05:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Medium|2|95.8|100.58|15|114|133/71
+646791|747182|2025-11-08 07:05:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|Medium|1|90.63|97.34|28|76|121/76
+650853|277337|2026-02-21 09:10:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|High|4|94.56|99.68|18|74|147/69
+23424|952966|2025-01-11 08:11:00|Wheezing and breathlessness|Penicillin|Medication history reviewed|Low|9|99.05|100.04|12|56|157/65
+663390|440204|2025-04-15 08:06:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|Low|6|96.77|97.88|21|93|160/65
+560615|835399|2025-08-09 08:09:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|0|92.33|101.48|17|56|119/85
+185361|610874|2025-11-08 09:13:00|Palpitations and dizziness|Latex|Medication history reviewed|High|7|95.61|99.32|18|123|111/83
+718847|941219|2026-02-10 10:10:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|High|2|95.98|97.7|16|112|135/94
+220460|704899|2025-01-26 09:06:00|Reduced urine output and fatigue|Latex|Medication history reviewed|Medium|6|95.8|100.58|20|59|154/64
+727735|354597|2025-05-02 06:05:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|Low|4|92.35|102.74|21|83|129/95
+81813|494274|2025-07-21 07:14:00|Wheezing and breathlessness|Latex|Medication history reviewed|High|0|98.36|102.2|19|74|102/85
+865931|817959|2025-11-21 09:11:00|Acute lower abdominal pain|None known|Medication history reviewed|Low|10|96.36|98.6|27|89|112/65
+965520|446386|2026-02-28 08:05:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|Low|10|90.43|97.7|23|84|146/80
+376724|819778|2025-01-15 06:12:00|Acute lower abdominal pain|None known|Medication history reviewed|High|10|99.44|103.1|19|-5|159/61
+919631|235053|2025-05-09 08:11:00|Recurrent upper abdominal pain|None known|Medication history reviewed|High|3|97.73|98.78|18|121|112/64
+531511|976505|03/04/05 08:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|High|10|93.38|102.92|20|107|110/74
+134912|423171|03/04/05 08:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Medium|3|98.24|98.42|26|89|125/62
+881534|601256|2026-02-25 08:10:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|Medium|10|95.21|102.38|14|93|133/86
+193721|76078|2025-01-10 06:06:00|Fever and systemic illness|Penicillin|Medication history reviewed|High|10|99.45|98.24|22|111|130/86
+631089|386274|2025-05-05 06:10:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|Medium|4|97.06|102.2|25|82|143/89
+64345|335135|2025-08-05 09:10:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Medium|1|93.22|98.42|15|85|107/68
+335139|776374|2025-11-03 08:08:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|2|94.73|99.14|19|110|142/93
+38173|865954|2026-02-15 07:14:00|Wheezing and breathlessness|None known|Medication history reviewed|High|9|96.71|100.76|20|118|119/72
+991581|819545|2025-01-24 06:10:00|Fever, cough and breathlessness|None known|Medication history reviewed|High|9|98.34|102.02|20|77|151/62
+440342|307707|2025-04-23 07:07:00|Fever, cough and breathlessness|None known|Medication history reviewed|Medium|1|98.5|102.2|21|119|147/92
+356036|891955|2025-08-16 07:06:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|Low|5|94.77|97.52|24|118|119/73
+713649|560700|2025-11-19 09:10:00|Reduced urine output and fatigue|Latex|Medication history reviewed|High|2|93.14|101.3|19|116|149/72
+474748|881657|2026-10-05 12:14:00|Reduced urine output and fatigue|None known|Medication history reviewed|Medium|9|95.56|97.16|22|93|128/63
+369832|844863|2025-01-13 08:12:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|Medium|4|95.55|97.16|26|66|138/79
+475616|602827|03/04/05 08:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|0|93.1|102.74|15|90|129/64
+630542|556589|2025-07-29 09:12:00|Fever and systemic illness|Latex|Medication history reviewed|High|10|94.35|100.58|13|63|154/84
+291106|658682|2025-11-05 09:05:00|Palpitations and dizziness|None known|Medication history reviewed|High|10|99.45|102.38|20|74|115/80
+259201|757083|2026-02-18 10:14:00|Fever and systemic illness|Latex|Medication history reviewed|Low|15|99.14|102.2|26|91|109/93
+529164|598615|2025-01-11 08:09:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|Low|8|90.73|97.16|23|61|155/89
+831055|674707|2025-04-29 07:14:00|Reduced urine output and fatigue|Penicillin|Medication history reviewed|High|6|94.32|102.38|12|78|137/84
+741608|608035|2025-08-16 09:08:00|Palpitations and dizziness|Latex|Medication history reviewed|Low|2|96.81|101.66|12|56|148/76
+449813|257943|2025-10-29 09:05:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Medium|0|96.7|98.06|17|110|108/81
+70388|235058|2026-02-10 08:05:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|0|91.37|96.98|21|91|104/66
+84937|220755|2025-01-26 07:14:00|Acute lower abdominal pain|None known|Medication history reviewed|High|4|96.43|97.52|20|112|152/91
+670851|241181|2025-05-06 08:10:00|Fever and systemic illness|Penicillin|Medication history reviewed|High|1|91.05|101.3|25|59|146/72
+220918|631830|2025-07-29 10:07:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|Low|1|91.91|102.56|20|112|105/76
+938812|705685|2025-11-14 06:05:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|Medium|6|99.28|100.58|18|115|151/88
+846397|776120|2026-02-21 10:07:00|Fever, cough and breathlessness|Penicillin|Medication history reviewed|High|10|91.28|97.7|22|98|114/87
+828640|380526|2025-01-01 10:06:00|Fever, cough and breathlessness|N/A|Medication history reviewed|Medium|1|93.09|101.48|13|91|151/77
+541231|460317|2025-04-15 10:08:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|Medium|2|91.37|101.3|24|65|148/75
+562815|236895|2025-08-02 06:10:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|9|99.03|99.68|19|74|116/72
+84612|71363|2025-11-26 06:13:00|Acute lower abdominal pain|None known|Medication history reviewed|High|9|93.58|98.96|28|89|128/86
+189819|370745|2026-02-24 09:10:00|Recurrent upper abdominal pain|None known|Medication history reviewed|High|5|95.48|100.76|16|-5|157/64
+503342|347845|2025-01-26 10:07:00|Fever and systemic illness|Penicillin|Medication history reviewed|Medium|4|93.81|97.34|12|109|122/83
+334223|676088|2025-04-13 07:05:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Low|8|91.38|101.84|17|81|105/73
+467203|89140|2025-08-06 10:12:00|Fever, cough and breathlessness|Penicillin|Medication history reviewed|High|5|96.05|97.7|23|72|142/86
+594259|416405|2025-11-18 09:05:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|Low|1|99.78|100.04|21|84|111/76
+646758|189144|2026-02-18 06:10:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Medium|3|98.14|100.04|27|84|123/63
+691867|219640|2025-01-26 10:13:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|1|96.9|98.96|15|82|139/93
+342594|830916|2025-05-11 06:10:00|Wheezing and breathlessness|Penicillin|Medication history reviewed|High|5|98.84|99.14|27|64|110/87
+186476|12772|2025-07-30 09:12:00|Recurrent upper abdominal pain|None known|Medication history reviewed|High|3|91.34|98.6|23|90|106/72
+999230|865781|2025-11-27 06:08:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|Medium|0|98.33|100.94|16|62|158/68
+951897|393278|2026-02-25 10:14:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Low|3|97.65|98.42|14|123|100/61
+836553|294357|2025-01-12 09:05:00|Chest discomfort requiring assessment|None known|Medication history reviewed|High|8|94.19|97.88|17|123|146/69
+371701|306184|2025-04-12 06:08:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Low|8|94.94|100.58|23|79|160/85
+647764|781769|2025-08-04 09:12:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|Low|2|92.33|97.7|23|66|157/94
+148948|290386|2025-11-07 08:11:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|8|90.82|98.42|15|72|101/78
+464771|356559|2026-02-08 09:05:00|Wheezing and breathlessness|None known|Medication history reviewed|High|8|90.23|102.92|22|98|131/87
+465667|778000|2025-01-23 10:08:00|Palpitations and dizziness|None known|Medication history reviewed|High|7|99.15|100.94|12|63|137/63
+165583|67473|2025-04-30 10:11:00|Palpitations and dizziness|None known|Medication history reviewed|Medium|3|98.9|98.06|21|117|111/81
+251798|144770|2025-08-14 07:08:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Low|8|97.79|99.14|18|87|138/83
+793793|353035|2025-11-03 07:05:00|Wheezing and breathlessness|Latex|Medication history reviewed|High|5|94.35|102.92|20|101|104/80
+595060|231859|2026-03-04 07:07:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|Medium|1|96.64|101.66|16|115|155/61
+838666|148280|2025-01-28 10:10:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Medium|8|92.66|99.5|27|91|113/83
+429047|785370|2025-05-05 10:12:00|Acute lower abdominal pain|None known|Medication history reviewed|High|7|92.21|102.74|13|58|106/75
+126597|708729|2025-08-07 10:09:00|Palpitations and dizziness|None known|Medication history reviewed|High|2|91.18|102.74|26|97|144/70
+528553|891230|2025-11-07 07:13:00|Recurrent upper abdominal pain|None known|Medication history reviewed|High|2|96.59|97.7|20|82|129/79
+594839|472441|2026-02-14 07:05:00|Fever and systemic illness|Penicillin|Medication history reviewed|Low|7|95.87|100.94|15|119|126/70
+930978|622963|2025-01-01 08:12:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Low|4|97.46|100.94|21|80|105/60
+323570|46330|2025-04-30 07:14:00|Palpitations and dizziness|Latex|Medication history reviewed|High|2|99.57|97.7|23|63|134/81
+724126|288581|2025-08-03 08:08:00|Reduced urine output and fatigue|None known|Medication history reviewed|Low|9|98.08|101.12|20|104|110/71
+921275|783524|2025-11-18 06:14:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Medium|9|97.19|101.48|13|56|160/69
+961567|95575|2026-10-02 07:07:00|Acute lower abdominal pain|None known|Medication history reviewed|High|5|94.52|98.42|25|68|138/71
+363967|656791|2025-01-27 07:10:00|Acute lower abdominal pain|None known|Medication history reviewed|High|3|90.1|100.4|12|81|159/80
+770485|46145|2025-04-18 07:14:00|Wheezing and breathlessness|Latex|Medication history reviewed|High|3|97.53|99.68|24|103|126/89
+807385|457121|2025-08-16 06:07:00|Reduced urine output and fatigue|Latex|Medication history reviewed|Medium|10|98.53|99.68|26|73|119/91
+965249|112075|2025-11-06 08:12:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Medium|0|93.69|101.3|27|69|118/86
+577739|159857|2026-02-22 10:12:00|Fever, cough and breathlessness|Latex|Medication history reviewed|High|9|94.22|100.04|21|88|149/65
+533796|924184|2025-01-07 10:07:00|Fever, cough and breathlessness|Latex|Medication history reviewed|Medium|2|95.13|98.96|24|93|105/80
+688348|555564|2025-04-18 07:13:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|Low|9|96.79|102.2|27|99|102/73
+972050|99984|2025-08-11 09:05:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|9|96.63|97.52|17|121|101/87
+640045|162827|2025-11-14 10:06:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|High|6|95.88|97.34|27|86|144/86
+547699|862099|2026-03-03 07:14:00|Reduced urine output and fatigue|None known|Medication history reviewed|High|7|98.29|100.94|27|79|141/62
+677006|689668|2025-01-23 09:12:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|Low|5|95.25|97.52|26|110|128/74
+246099|866095|2025-04-14 08:06:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|Medium|1|91.99|102.74|26|121|105/86
+654062|773620|2025-08-11 08:05:00|Acute lower abdominal pain|None known|Medication history reviewed|High|0|99.81|102.2|24|96|157/76
+380356|520427|2025-11-17 07:08:00|Reduced urine output and fatigue|Penicillin|Medication history reviewed|Low|0|91.76|99.86|23|121|124/68
+219941|576253|2026-02-10 06:11:00|Fever and systemic illness|Penicillin|Medication history reviewed|High|3|96.27|97.34|20|84|102/85
+102492|562714|2025-01-07 10:06:00|Acute lower abdominal pain|None known|Medication history reviewed|High|9|93.02|100.4|15|103|126/73
+688839|162015|2025-04-18 09:07:00|Acute lower abdominal pain|None known|Medication history reviewed|High|7|99.32|100.4|20|67|111/82
+78370|899929|2025-08-19 09:09:00|Wheezing and breathlessness|Penicillin|Medication history reviewed|High|8|94.95|102.2|17|57|151/90
+413616|748615|2025-10-30 09:07:00|Acute lower abdominal pain|None known|Medication history reviewed|Low|2|91.32|98.24|22|107|114/69
+909276|876792|2026-02-14 08:14:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Low|7|91.58|98.6|23|93|152/95
+310214|735178|2025-01-05 07:05:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|High|7|97.3|99.5|28|92|157/89
+730970|763587|2025-04-21 08:07:00|Reduced urine output and fatigue|Latex|Medication history reviewed|mEDIUM|10|92.83|98.24|18|75|126/71
+65527|596811|2025-08-07 08:15:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Low|4|97.2|102.38|28|95|139/87
+458074|386032|2025-11-24 10:11:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|0|90.04|102.92|13|101|144/60
+180307|695375|2026-02-12 09:05:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|6|91.34|102.02|16|69|133/86
+281183|869766|2025-01-12 06:15:00|Fever and systemic illness|Penicillin|Medication history reviewed|High|3|90.41|98.06|17|97|139/71
+347833|371928|2025-04-16 07:12:00|Palpitations and dizziness|Penicillin|Medication history reviewed|Low|1|99.76|97.16|16|114|108/81
+377081|997150|2025-07-29 10:11:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|Medium|0|94.33|102.02|27|107|153/62
+604038|33904|2025-11-08 06:09:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|5|96.27|99.68|16|124|141/76
+921570|770474|2026-02-14 07:15:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Medium|1|90.58|101.66|24|58|105/80
+735192|233969|2025-01-20 09:13:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|Medium|5|96.92|102.02|20|117|105/84
+889681|841061|2025-04-18 08:05:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|7|97.85|102.38|20|91|112/60
+560420|603343|2025-07-31 07:06:00|Reduced urine output and fatigue|Latex|Medication history reviewed|High|3|99.18|96.98|24|68|128/83
+219937|690947|2025-11-24 07:06:00|Reduced urine output and fatigue|Latex|Medication history reviewed|High|2|93.35|98.6|23|120|116/93
+949425|47479|2026-03-04 06:07:00|Acute lower abdominal pain|None known|Medication history reviewed|Low|1|97.27|98.06|12|100|142/83
+307269|776659|2025-01-27T04:08:00-04:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|Medium|4|97.08|98.78|17|62|124/78
+230945|361668|2025-04-17 10:08:00|Fever, cough and breathlessness|None known|Medication history reviewed|High|4|99.56|102.38|16|92|109/74
+189530|346262|2025-08-12 07:11:00|Wheezing and breathlessness|Latex|Medication history reviewed|Low|7|90.84|96.98|12|111|143/61
+592750|974417|2025-11-25 07:06:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|Medium|1|96.26|96.98|24|68|121/83
+830893|286972|2026-02-23 09:09:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|8|92.35|99.86|15|91|100/90
+434134|718320|2025-01-16 06:13:00|Wheezing and breathlessness|Latex|Medication history reviewed|High|9|92.4|102.56|18|83|151/85
+136185|581494|2025-05-10 09:12:00|Reduced urine output and fatigue|None known|Medication history reviewed|High|1|98.06|101.84|25|94|131/89
+608255|351912|2025-07-27 07:15:00|Fever and systemic illness|None known|Medication history reviewed|Medium|0|99.38|102.92|14|88|146/67
+543896|950257|2025-11-22 06:14:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|Medium|0|92.52|98.96|27|80|134/89
+396659|701941|2026-02-25 09:14:00|Recurrent upper abdominal pain|None known|Medication history reviewed|High|0|95.64|101.66|26|83|119/69
+494204|237369|2026-10-10 10:11:00|Chest discomfort requiring assessment|N/A|Medication history reviewed|Low|0|90.21|100.76|14|65|118/87
+365115|377080|2026-02-10 06:14:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|Low|9|95.05|101.12|20|55|135/63
+267373|315297|2025-02-10 10:14:00|Acute lower abdominal pain|None known|Medication history reviewed|High|3|92.73|96.8|13|72|121/77
+202164|875539|2026-03-08 06:09:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|2|90.93|98.6|24|121|117/73
+526386|876248|2026-04-09 07:07:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|High|5|92.08|101.3|14|119|107/75
+658373|782445|2025-02-07 09:07:00|Wheezing and breathlessness|Latex|Medication history reviewed|Medium|0|95.93|100.76|22|61|117/81
+598214|516306|2025-09-05 08:10:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|Low|0|92.77|99.68|20|101|134/88
+96519|376584|2026-03-01 06:14:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|15|90.6|100.04|21|117|149/85
+749593|997633|2025-03-28 07:12:00|Acute lower abdominal pain|None known|Medication history reviewed|Medium|0|90.07|97.16|12|72|108/69
+663388|529613|2026-04-12 09:11:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Medium|1|90.01|100.04|28|101|127/86
+686130|419207|2026-10-05 07:12:00|Acute lower abdominal pain|None known|Medication history reviewed|High|6|97.56|100.04|28|73|147/87
+772730|953534|2025-07-15 09:13:00|Fever and systemic illness|Latex|Medication history reviewed|High|10|92.28|98.96|19|60|108/89
+200008|603911|2026-04-02 08:05:00|Wheezing and breathlessness|Latex|Medication history reviewed|High|7|93.68|97.16|13|89|124/61
+70525|413534|2026-04-20 09:14:00|Fever, cough and breathlessness|Latex|Medication history reviewed|Medium|4|94.09|99.68|16|92|158/73
+663822|989735|2026-01-15 09:15:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|Medium|10|94.69|100.76|25|78|104/66
+939195|791184|2025-11-27 06:10:00|Recurrent upper abdominal pain|None known|Medication history reviewed|High|2|95.44|99.5|20|77|154/76
+782805|131898|2025-12-24 07:13:00|Fever and systemic illness|Latex|Medication history reviewed|High|5|93.73|99.86|20|66|108/92
+183168|623113|2025-03-21 08:13:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|Low|1|99.06|98.42|22|85|117/66
+405035|297950|2025-10-16 09:06:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|1|92.04|102.56|18|80|156/92
+237847|676962|2026-01-09 07:12:00|Fever, cough and breathlessness|Latex|Medication history reviewed|High|5|94.48|97.88|23|101|110/81
+696471|37948|2026-10-03 06:06:00|Reduced urine output and fatigue|None known|Medication history reviewed|High|2|94.82|97.52|24|64|131/70
+801669|116153|2025-02-27 07:05:00|Palpitations and dizziness|Penicillin|Medication history reviewed|Medium|9|91.06|102.92|19|106|112/85
+598561|209321|2025-04-24 07:15:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Low|3|93.31|100.04|14|72|116/87
+197133|208246|2025-10-27 06:10:00|Acute lower abdominal pain|None known|Medication history reviewed|High|9|93.83|102.38|24|88|133/77
+261958|232580|not-a-date|Fever and systemic illness|None known|Medication history reviewed|Low|6|98.55|98.42|22|123|114/78
+978376|638937|2025-12-24 10:05:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|Low|7|95.98|99.32|21|100|142/94
+176937|216485|2025-03-03 07:12:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|7|91.65|99.32|16|81|153/61
+288831|682092|2025-08-10 07:12:00|Acute lower abdominal pain|None known|Medication history reviewed|High|9|95.61|99.14|27|69|144/69
+352520|964952|2025-02-27 07:05:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|High|0|93.85|99.5|20|125|136/87
+410590|761725|2025-02-10 06:10:00|Reduced urine output and fatigue|None known|Medication history reviewed|Medium|5|94.13|98.6|12|118|107/93
+358622|811865|2026-10-16 11:15:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Medium|6|92.04|97.16|27|103|154/73
+754513|114185|2026-06-10 06:12:00|Palpitations and dizziness|None known|Medication history reviewed|High|1|91.48|100.94|21|79|126/92
+443604|324265|2025-07-31 07:13:00|Fever and systemic illness|None known|Medication history reviewed|Medium|3|99.13|100.22|15|69|102/72
+100429|845375|2026-01-13 09:09:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|Medium|7|97.75|102.38|16|94|113/67
+346541|933848|2025-07-28 10:13:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|4|94.03|99.14|12|124|155/77
+351949|45657|2025-03-24 07:13:00|Wheezing and breathlessness|Penicillin|Medication history reviewed|High|2|99.63|97.16|23|104|121/76
+91030|373964|2025-08-17 08:11:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|High|1|90.15|98.42|26|57|118/80
+103817|667734|2025-01-19 09:15:00|Palpitations and dizziness|Penicillin|Medication history reviewed|Low|9|95.38|102.02|17|89|105/71
+922796|838923|2026-03-18 10:09:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Medium|2|95.25|100.4|27|99|136/90
+432566|718771|2025-01-31 09:11:00|Fever and systemic illness|Latex|Medication history reviewed|High|9|96.19|98.42|23|55|102/76
+79881|370899|2026-10-13 08:15:00|Fever, cough and breathlessness|Latex|Medication history reviewed|Low|0|98.76|97.7|15|-5|137/84
+452386|634737|2026-01-25 06:06:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|Medium|6|96.9|101.66|20|62|145/86
+480468|308649|2025-07-16 07:06:00|Acute lower abdominal pain|None known|Medication history reviewed|High|9|96.99|98.24|28|96|122/65
+940825|12405|2025-04-06 08:14:00|Chest discomfort requiring assessment|None known|Medication history reviewed|High|5|99.29|102.2|14|117|104/86
+375166|126893|2025-06-10 10:13:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|High|9|98.8|97.52|25|77|151/69
+97724|970570|2025-09-19 10:14:00|Acute lower abdominal pain|Latex|Medication history reviewed|Low|9|97.97|97.88|20|98|124/94
+341989|202642|2025-11-06 09:15:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|Low|10|99.04|103.1|17|78|104/67
+620856|132668|2025-01-27 06:07:00|Fever and systemic illness|Latex|Medication history reviewed|High|8|94.25|101.3|24|76|157/89
+917042|770988|2025-09-14 06:10:00|Wheezing and breathlessness|Penicillin|Medication history reviewed|Low|0|94.34|97.88|17|57|139/63
+102449|719536|2025-08-04 07:08:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Medium|9|93.18|101.48|27|71|128/86
+96605|642092|2026-10-17 10:09:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|4|90.24|96.98|15|93|152/88
+771436|640880|2025-04-10 10:10:00|Fever, cough and breathlessness|Penicillin|Medication history reviewed|High|7|91.3|99.14|17|82|140/88
+423803|780866|2025-09-02 10:11:00|Wheezing and breathlessness|Latex|Medication history reviewed|High|10|98.51|99.68|25|81|111/66
+167948|453301|2025-11-15 06:15:00|Fever and systemic illness|None known|Medication history reviewed|Low|1|92.29|102.38|26|55|160/68
+637235|895101|2025-12-08 10:07:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|Low|7|96.54|99.14|15|110|129/63
+622743|763905|2025-05-02 06:05:00|Reduced urine output and fatigue|None known|Medication history reviewed|High|0|94.87|100.58|19|76|106/61
+110519|61257|2026-02-14 09:10:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|Low|4|91.18|102.38|17|109|118/65
+105801|219782|2025-09-30 10:12:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|Low|4|95.86|98.78|25|64|148/88
+142879|936204|2026-06-24 09:11:00|Acute lower abdominal pain|None known|Medication history reviewed|High|1|93.23|96.8|15|94|100/65
+840839|681993|2026-05-24 10:11:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|High|3|99.04|100.04|13|125|143/60
+539304|53017|2026-10-22 09:11:00|Reduced urine output and fatigue|Latex|Medication history reviewed|High|10|97.72|101.3|16.5|92|134/89
+295010|706442|2025-01-03 06:15:00|Fever and systemic illness|Penicillin|Medication history reviewed|Low|5|93.32|101.66|22|67|159/60
+435075|944316|2026-05-02 10:09:00|Fever and systemic illness|Penicillin|Medication history reviewed|High|1|90.93|102.74|24|58|150/68
+954088|858525|2025-05-06 07:08:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|High|3|90.61|99.68|22|56|136/60
+50091|227084|2025-02-22 06:09:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Medium|8|98.95|99.14|28|84|125/63
+231789|718000|2025-03-13 10:09:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|Medium|5|90.44|97.7|24|111|134/90
+255146|301268|2025-05-25 10:11:00|Acute lower abdominal pain|None known|Medication history reviewed|High|6|91.99|101.3|19|73|143/66
+578213|864916|2026-03-20 06:13:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|6|90.23|102.56|24|107|156/61
+722528|825083|2025-09-14 06:12:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|hIGH|0|95.5|102.38|19|99|104/94
+977697|567452|2026-07-01 07:14:00|Fever and systemic illness|None known|Medication history reviewed|Medium|8|90.46|98.24|24|74|118/65
+870756|433999|2026-10-03 09:13:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|Medium|1|99.87|96.8|18|98|134/84
+154966|207833|2025-04-23 08:15:00|Wheezing and breathlessness|Penicillin|Medication history reviewed|High|5|95.04|97.34|14|119|107/82
+843020|26669|2025-09-23 08:10:00|Fever and systemic illness|Latex|Medication history reviewed|Medium|10|94.96|102.92|13|118|126/84
+758291|720048|2025-08-11 09:14:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|Low|0|90.39|99.5|24|73|158/89
+198624|291075|2026-06-24 06:06:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|5|90.27|98.78|24|78|111/74
+334043|301034|2025-04-02 08:10:00|Fever and systemic illness|Latex|Medication history reviewed|High|7|98.47|102.56|13|59|160/79
+355391|419303|2026-02-21 10:14:00|Palpitations and dizziness|Latex|Medication history reviewed|High|8|91.36|99.32|18|101|131/89
+438030|459041|2025-01-15 10:13:00|Acute lower abdominal pain|None known|Medication history reviewed|Medium|2|97.67|98.06|25|70|143/69
+623164|924178|2025-06-07 07:10:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|Medium|6|90.54|101.12|15|94|121/86
+246552|748295|2025-10-08 10:11:00|Recurrent upper abdominal pain|None known|Medication history reviewed|High|2|94.43|102.74|20|64|113/79
+809616|876853|2026-10-07 12:14:00|Palpitations and dizziness|Latex|Medication history reviewed|Medium|3|99.59|102.74|17|73|135/84
+71953|299280|2026-07-13 09:07:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Low|0|92.0|100.22|14|63|105/63
+284158|283581|2025-12-21 10:14:00|Acute lower abdominal pain|None known|Medication history reviewed|High|10|94.73|101.66|20|80|129/79
+163433|993955|2026-02-22 06:14:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|High|0|96.31|98.42|27|99|107/61
+184858|768634|2025-08-01 06:12:00|Fever, cough and breathlessness|Latex|Medication history reviewed|High|8|90.79|100.4|21|107|126/68
+498638|54742|2026-03-20 06:09:00|Fever and systemic illness  |None known|Medication history reviewed|High|0|98.47|100.04|13|115|100/77
+57532|350047|2025-07-26 09:11:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|Medium|8|99.33|99.68|14|119|127/63
+889824|198004|2025-10-16 07:11:00|Acute lower abdominal pain|None known|Medication history reviewed|High|0|95.39|97.88|16|64|109/75
+820570|802970|2025-04-29 09:13:00|Acute lower abdominal pain|None known|Medication history reviewed|Low|3|92.17|102.56|28|103|114/65
+830244|801323|2025-11-23 07:12:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|Medium|1|99.57|98.06|16|96|139/87
+808913|344094|2026-10-16 06:12:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|6|97.85|99.32|24|120|120/79
+388499|924131|2025-10-15 10:08:00|Fever, cough and breathlessness|Penicillin|Medication history reviewed|High|7|95.36|101.66|13|72|148/65
+720071|167128|2025-12-14 09:13:00|Palpitations and dizziness|Latex|Medication history reviewed|High|8|99.45|100.58|14|117|141/93
+729751|935351|2025-03-31 07:06:00|Fever and systemic illness|Penicillin|Medication history reviewed|Low|6|93.11|101.48|15|123|159/89
+984087|199341|2026-02-26 10:07:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|Low|6|93.26|100.4|18|68|148/86
+783165|78908|2026-01-09 07:13:00|Wheezing and breathlessness|Latex|Medication history reviewed|High|3|91.05|102.56|17|79|112/71
+507654|613828|2025-12-27T03:09:00-04:00|Reduced urine output and fatigue|None known|Medication history reviewed|Low|0|98.84|100.58|14|70|152/87
+30577|527168|2026-04-17 07:05:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|Medium|7|96.2|102.2|22|60|140/89
+50544|746827|2026-02-22 10:08:00|Acute lower abdominal pain|None known|Medication history reviewed|High|0|94.94|97.16|18|99|111/79
+817221|779947|2025-02-23 06:12:00|Reduced urine output and fatigue|None known|Medication history reviewed|High|8|93.05|101.3|18|77|122/69
+508842|64621|2026-10-24 07:11:00|Fever, cough and breathlessness|None known|Medication history reviewed|High|2|90.53|101.84|27|68|138/93
+761303|673643|2025-11-17 07:05:00|Fever and systemic illness|Latex|Medication history reviewed|Medium|9|91.11|98.06|19|81|148/78
+920589|66843|2025-04-21 09:07:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Medium|9|93.15|102.2|19|65|115/91
+603331|352260|2025-02-27 08:13:00|Reduced urine output and fatigue|Latex|Medication history reviewed|High|8|95.62|98.24|19|101|108/85
+700101|698778|2025-01-08 06:05:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|Low|3|98.47|98.78|20|118|141/67
+268478|80237|2025-01-18 06:13:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|Medium|4|92.47|96.8|12|99|156/92
+726059|510959|2026-02-15 06:05:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|7|91.91|99.32|20|64|149/63
+144011|799201|2025-08-24 10:08:00|Recurrent upper abdominal pain|None known|Medication history reviewed|High|6|95.5|98.78|20|57|145/84
+790844|876738|2025-12-05 07:12:00|Fever and systemic illness|None known|Medication history reviewed|High|10|94.71|100.04|21|91|102/69
+879674|383657|03/04/05 08:00|Reduced urine output and fatigue|Penicillin|Medication history reviewed|Medium|6|93.64|96.98|13|58|157/71
+921230|72970|not-a-date|Recurrent upper abdominal pain|Latex|Medication history reviewed|Low|3|98.51|98.42|15|102|133/62
+195248|520710|2025-02-01 07:06:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|High|2|97.25|99.68|27|78|150/74
+971801|491280|2025-06-23 06:07:00|Palpitations and dizziness|Penicillin|Medication history reviewed|Low|9|99.84|103.1|26|64|157/86
+85561|668457|2026-01-31 07:14:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Low|6|99.52|97.7|16|100|100/85
+355002|531903|2026-01-04 06:07:00|Acute lower abdominal pain|None known|Medication history reviewed|High|7|94.34|97.34|28|98|104/68
+144291|445022|2025-02-30|Fever and systemic illness|Latex|Medication history reviewed|High|2|91.22|102.92|26|117|117/95
+34082|291657|2026-06-13 08:06:00|Recurrent upper abdominal pain|None known|Medication history reviewed|High|9|91.03|99.68|20|94|140/87
+310125|46060|2026-02-04 10:10:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Low|2|93.21|100.76|15|99|104/80
+550249|397092|2025-06-15 07:07:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Medium|8|94.1|98.06|28|74|119/94
+362568|118804|2025-06-19 06:13:00|Acute lower abdominal pain|None known|Medication history reviewed|High|2|98.71|99.14|27|117|155/94
+618685|989851|2026-10-09 09:15:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|Medium|1|98.51|102.74|14|119|156/93
+855784|355670|2025-07-19 08:12:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Low|10|97.79|100.76|27|91|132/90
+574445|572942|2026-05-05 07:07:00|Acute lower abdominal pain|None known|Medication history reviewed|High|8|95.72|100.4|23|122|106/74
+572323|319752|2026-06-07 09:08:00|Chest discomfort requiring assessment|None known|Medication history reviewed|High|1|97.09|100.76|26|96|148/64
+85409|892575|2025-02-26T05:07:00-04:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|High|10|94.11|98.42|19|110|105/82
+206194|824688|2026-02-11 09:07:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Medium|3|97.23|102.74|13|55|155/91
+767227|370165|2025-02-03 08:09:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|Low|0|91.56|96.8|27|66|127/91
+591397|413234|2025-05-21 08:05:00|Palpitations and dizziness|Latex|Medication history reviewed|High|2|97.88|96.8|21|78|118/61
+442634|63685|2025-12-08 08:07:00|Acute lower abdominal pain|None known|Medication history reviewed|Low|3|95.66|98.24|16|72|109/77
+89568|629101|2025-04-23 08:11:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|Medium|6|97.41|98.42|25|59|117/77
+446267|127809|2026-10-08 06:09:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|9|97.66|100.4|12|93|129/91
+92910|376036|2025-05-23 06:14:00|Fever and systemic illness|Penicillin|Medication history reviewed|High|7|99.06|98.24|21|94|113/91
+683229|999821|2026-03-13 09:07:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|High|9|95.06|102.38|22|65|145/84
+501879|290988|2025-06-27 06:09:00|Palpitations and dizziness|None known|Medication history reviewed|Low|0|91.51|100.04|15|93|112/70
+286614|575101|2025-08-12 07:11:00|Recurrent upper abdominal pain|None known|Medication history reviewed|mEDIUM|10|95.44|100.4|21|61|149/66
+585343|726155|2025-07-27 08:07:00|Fever, cough and breathlessness  |Latex|Medication history reviewed|High|3|93.94|97.16|19|60|149/68
+848570|853458|2025-02-14 07:07:00|Wheezing and breathlessness|None known|Medication history reviewed|Medium|2|91.92|97.88|19|120|134/60
+230299|643807|2025-01-02 08:13:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|Low|10|93.3|99.68|21|69|122/82
+688566|241223|2026-07-01 08:09:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|1|92.23|97.88|28|108|117/70
+572306|374965|2025-03-31 09:13:00|Fever, cough and breathlessness|Latex|Medication history reviewed|High|15|90.1|96.8|19|116|106/61
+678919|998004|2026-10-25 09:05:00|Palpitations and dizziness|Penicillin|Medication history reviewed|High|10|99.67|100.04|28|76|105/65
+954958|247824|2026-04-07T12:40:00+05:30|Acute lower abdominal pain|Latex|Medication history reviewed|Medium|8|90.37|101.84|17|119|118/67
+340255|51372|2025-10-01 08:14:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|Medium|1|96.24|98.6|16|88|133/76
+380541|628033|2026-05-01 07:12:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|0|98.02|100.22|27|121|104/84
+202252|185821|2025-09-15 08:12:00|Reduced urine output and fatigue|None known|Medication history reviewed|Medium|5|91.39|99.14|14|98|135/76
+599150|912377|2025-03-22 09:07:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|Low|6|92.26|97.7|16|119|123/89
+134711|528911|2026-01-01 10:13:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|3|90.58|98.78|27|88|100/66
+950081|101305|2026-04-04 06:09:00|Fever, cough and breathlessness|Latex|Medication history reviewed|High|7|95.03|101.84|18|108|134/66
+654546|18518|2026-01-20 10:05:00|Palpitations and dizziness|Penicillin|Medication history reviewed|High|0|94.51|102.56|22|111|141/74
+847646|830594|2025-06-17 07:05:00|Acute lower abdominal pain|Latex|Medication history reviewed|Low|6|91.78|98.96|21|60|103/72
+217994|876870|2026-10-27 08:10:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Medium|1|99.74|101.12|16|88|135/75
+597304|562406|2026-01-22 09:07:00|Palpitations and dizziness|None known|Medication history reviewed|High|7|93.08|100.4|26|56|150/91
+271466|156146|2025-05-15 06:09:00|Fever and systemic illness|Penicillin|Medication history reviewed|Low|2|97.89|101.3|19|108|109/84
+777389|693574|2026-01-07 06:08:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|Medium|9|99.55|97.88|16|86|102/67
+953284|494906|2025-07-23 08:05:00|Fever and systemic illness|None known|Medication history reviewed|High|1|92.45|96.98|17|105|121/68
+48727|155756|2025-10-31 06:08:00|Wheezing and breathlessness|Latex|Medication history reviewed|High|7|93.2|102.02|23|91|131/62
+196407|404932|2026-04-04 08:14:00|Reduced urine output and fatigue|None known|Medication history reviewed|High|0|96.27|100.4|15|83|125/85
+24360|145787|2025-04-11 10:14:00|Fever, cough and breathlessness|Latex|Medication history reviewed|Low|10|96.66|100.04|23|65|115/93
+597526|698594|2025-01-31 06:05:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|Medium|8|96.68|100.58|18|77|131/71
+835640|419783|2026-07-01 06:13:00|Wheezing and breathlessness|None known|Medication history reviewed|High|0|99.37|102.38|23|88|128/67
+406701|473161|2026-10-16 09:06:00|Fever, cough and breathlessness|Penicillin|Medication history reviewed|Low|10|93.38|101.84|27|70|114/81
+482653|169043|2025-12-03 09:13:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|Low|0|92.16|102.92|28|112|129/85
+188141|444661|2025-04-18 10:11:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|8|91.14|101.3|21|112|101/68
+930443|200631|2025-12-06 06:13:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|High|5|93.64|98.96|25|97|120/84
+108277|810820|2025-02-21 09:10:00|Fever, cough and breathlessness|Latex|Medication history reviewed|High|2|99.97|102.92|12|76|146/79
+917581|324003|2025-11-03 09:15:00|Fever and systemic illness|Latex|Medication history reviewed|Low|1|94.75|102.92|22|63|140/66
+61214|267754|2026-05-22 08:05:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|Low|6|99.12|97.88|19|91|112/70
+115424|455522|2025-11-11 09:05:00|Fever and systemic illness|Latex|Medication history reviewed|High|8|98.22|99.86|21|103|148/64
+671975|49128|2025-09-18 10:06:00|Fever and systemic illness|Penicillin|Medication history reviewed|Low|1|93.85|98.96|20|66|103/60
+256081|871648|2025-09-19 06:11:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Medium|3|95.01|100.04|20|72|149/82
+675252|884320|2026-10-22 09:10:00|Acute lower abdominal pain|None known|Medication history reviewed|High|5|96.3|97.88|22|92|147/60
+73845|237624|2025-09-19 07:05:00|Chest discomfort requiring assessment|None known|Medication history reviewed|High|4|98.76|96.98|22|88|111/77
+937937|613146|2025-12-24 08:13:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|High|1|97.13|97.52|28|78|154/86
+671979|648957|2026-02-19 07:06:00|Palpitations and dizziness  |Penicillin|Medication history reviewed|Medium|5|90.48|97.7|20|71|121/90
+389083|535769|2026-03-31 07:13:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Low|6|92.89|99.32|17|117|117/71
+194536|761576|2025-08-11 06:06:00|Fever and systemic illness|None known|Medication history reviewed|High|4|96.94|99.5|27|115|153/61
+150482|13567|2025-06-13 09:14:00|Wheezing and breathlessness|Latex|Medication history reviewed|Medium|6|96.76|97.7|20|95|128/66
+268179|733933|2025-10-15 08:07:00|Fever and systemic illness|None known|Medication history reviewed|High|6|98.76|102.02|13|71|158/90
+500507|904963|2025-09-13 08:08:00|Acute lower abdominal pain|None known|Medication history reviewed|High|3|93.06|98.24|25|72|105/85
+339034|460197|2025-06-23 07:10:00|Wheezing and breathlessness|Penicillin|Medication history reviewed|High|5|95.33|97.34|13|-5|131/75
+593619|289519|2026-10-15 09:14:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|High|9|98.59|98.6|15|99|130/60
+983259|504851|2025-09-20 08:09:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|Low|2|92.59|100.4|28|90|158/91
+275264|541057|2025-03-31 10:07:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Low|9|92.96|97.88|14|67|141/92
+734083|163614|2025-07-09 07:12:00|Fever, cough and breathlessness|None known|Medication history reviewed|High|5|96.2|101.3|15|123|135/91
+731729|834757|2025-01-23 10:05:00|Wheezing and breathlessness|Penicillin|Medication history reviewed|Medium|6|98.7|101.66|13|101|100/74
+855000|629043|2025-08-17 08:15:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Low|7|96.84|101.48|27|117|142/84
+456967|398205|2025-08-11 06:12:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|4|94.75|102.92|13|120|106/79
+408970|42020|2026-06-24 10:12:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|High|2|91.45|98.6|13|114|141/71
+646774|161517|2025-11-19 09:14:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|7|92.86|99.86|23|120|127/68
+846498|403081|2026-05-25 07:08:00|Acute lower abdominal pain|None known|Medication history reviewed|Medium|5|99.5|99.14|28|91|102/92
+564316|37138|2026-10-06 07:08:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Low|9|98.18|101.48|26|106|127/61
+769191|172558|2025-11-14 09:10:00|Fever, cough and breathlessness|None known|Medication history reviewed|High|6|90.28|97.88|12|113|142/77
+232147|865863|2026-05-02 08:08:00|Reduced urine output and fatigue|Latex|Medication history reviewed|Low|15|99.61|97.7|23|116|102/93
+94440|431353|2026-06-21 08:14:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|Medium|7|97.54|101.12|18|85|123/68
+293813|221749|03/04/05 08:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|6|96.36|98.24|15|86|151/71
+727923|926072|2025-06-19 09:12:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|High|6|93.15|102.02|12|88|147/92
+607592|785891|2025-10-28 08:07:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|High|10|94.49|97.34|24|91|154/87
+427775|52590|2026-02-11 06:15:00|Fever, cough and breathlessness|Latex|Medication history reviewed|Low|2|91.22|99.14|15|117|132/77
+166630|169209|2025-11-14 08:07:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Low|7|93.32|102.56|23|79|157/80
+755862|696281|2026-07-01 07:08:00|Recurrent upper abdominal pain|None known|Medication history reviewed|High|2|97.08|100.22|15|114|119/86
+527247|271773|2026-10-10 11:07:00|Wheezing and breathlessness|None known|Medication history reviewed|Medium|9|99.68|101.12|17|104|128/82
+658722|645956|2026-02-01 09:12:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Low|2|98.11|99.14|22|62|109/88
+445395|192149|2026-06-29 10:05:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|6|95.27|101.48|16|67|101/80
+730068|632945|2026-07-13 08:09:00|Reduced urine output and fatigue|Penicillin|Medication history reviewed|High|10|90.7|99.86|12|97|142/90
+618312|129595|2026-06-27 08:05:00|Fever, cough and breathlessness|Latex|Medication history reviewed|High|8|99.5|99.5|17|61|113/76
+63389|862824|2026-03-22 09:12:00|Reduced urine output and fatigue|None known|Medication history reviewed|Medium|5|92.33|99.86|25|81|156/88
+852495|814717|2025-02-01 08:07:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Low|1|97.17|98.6|12|98|108/77
+667125|568016|2025-11-20 06:10:00|Fever and systemic illness|Latex|Medication history reviewed|High|10|94.88|97.7|13|88|110/95
+187016|942611|2026-01-18 06:08:00|Palpitations and dizziness|Penicillin|Medication history reviewed|Low|9|91.68|101.48|14|58|101/68
+427746|173100|2026-03-20 07:10:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|Medium|6|98.5|97.52|25|97|115/63
+144306|284125|03/04/05 08:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|9|95.57|102.02|21|73|137/90
+84085|527663|2025-11-20 06:09:00|Reduced urine output and fatigue|Latex|Medication history reviewed|High|6|96.12|100.04|26|64|134/91
+398785|415377|2025-07-18 10:11:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|High|4|91.87|100.22|19|117|154/68
+342345|949758|2025-07-14 07:14:00|Acute lower abdominal pain|Latex|Medication history reviewed|Medium|2|99.31|100.04|13|83|118/83
+786672|927532|2025-06-05 08:10:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|Medium|0|99.35|102.92|23|114|122/75
+455293|797253|2026-07-07 09:09:00|Reduced urine output and fatigue|Penicillin|Medication history reviewed|High|3|96.42|98.42|18|-5|150/91
+110433|376181|2026-03-05 07:11:00|Reduced urine output and fatigue|Penicillin|Medication history reviewed|Low|3|92.24|100.58|26|73|143/73
+731383|469833|2025-02-14 08:08:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|Low|2|94.71|97.88|22|65|144/79
+566146|39835|2025-03-31 06:05:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|6|92.71|100.22|19|74|160/81
+716159|676616|2025-12-09 09:05:00|Chest discomfort requiring assessment|None known|Medication history reviewed|High|10|99.88|101.3|25|123|134/60
+433007|538390|2026-10-17 06:13:00|Fever, cough and breathlessness|None known|Medication history reviewed|High|5|95.35|99.5|14|114|116/83
+221944|72960|2026-02-20 10:05:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|Medium|0|92.44|99.68|27|114|103/78
+223082|357951|2025-09-16 08:12:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|Medium|15|97.03|98.06|14|87|137/81
+69976|500400|2026-01-20 09:06:00|Fever and systemic illness|Penicillin|Medication history reviewed|High|4|90.67|100.04|17|87|101/76
+497293|598538|2026-06-25 08:13:00|Wheezing and breathlessness|Latex|Medication history reviewed|Medium|9|91.99|101.66|26|-5|145/85
+730790|507113|2025-03-27 07:11:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|Low|2|96.41|102.74|24|62|103/87
+21543|294827|2026-03-13 07:06:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|0|90.27|101.84|21|86|116/76
+590291|740206|2025-10-25 08:11:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|4|94.52|101.48|15|62|105/65
+469791|610761|2025-03-22 06:10:00|Palpitations and dizziness|Penicillin|Medication history reviewed|High|8|99.28|99.5|28|75|116/95
+948674|912474|2026-05-10 06:13:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Medium|3|91.57|102.38|16|99|106/93
+854198|15502|2026-10-15 10:08:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|Medium|1|98.72|97.7|13|65|150/64
+855555|296272|2026-04-30 09:07:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|High|1|92.01|98.78|19|86|110/78
+923702|471899|2025-04-03 09:14:00|Fever, cough and breathlessness|Latex|Medication history reviewed|Low|8|98.61|99.86|15|56|125/62
+851806|365577|2025-12-02 08:06:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|Low|5|97.85|99.68|15|60|129/78
+407023|523215|2025-12-02 10:09:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|7|93.14|99.68|22|116|113/69
+734910|406938|2026-04-24 08:14:00|Palpitations and dizziness|Penicillin|Medication history reviewed|High|10|90.6|99.32|17|85|129/93
+678428|554382|2025-07-19 08:06:00|Fever and systemic illness|None known|Medication history reviewed|High|6|96.64|102.56|16|99|135/60
+11740|849272|2026-03-24 07:11:00|Fever and systemic illness|Penicillin|Medication history reviewed|Medium|8|95.16|97.34|16|123|153/95
+527535|815650|2025-07-02 07:13:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Low|4|99.79|98.6|21|109|145/69
+750813|294951|2025-11-21 09:11:00|Reduced urine output and fatigue|None known|Medication history reviewed|High|3|99.48|101.84|17|58|151/63
+671340|742646|2026-10-04 09:12:00|Palpitations and dizziness|N/A|Medication history reviewed|Medium|1|98.95|98.06|28|59|107/72
+972728|449245|2026-06-25 08:12:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Low|8|98.79|97.52|24|90|160/86
+300115|462065|2025-06-21 10:07:00|Acute lower abdominal pain|None known|Medication history reviewed|High|0|91.91|98.6|25|115|136/67
+821432|353093|2025-09-22 10:15:00|Fever, cough and breathlessness|None known|Medication history reviewed|High|1|98.59|97.88|24|113|108/92
+800231|627192|2026-07-15 10:08:00|Fever and systemic illness|None known|Medication history reviewed|High|8|95.59|100.76|12|97|118/62
+183534|224080|2025-05-07 07:08:00|Fever, cough and breathlessness|Penicillin|Medication history reviewed|Medium|2|97.31|101.66|19|119|130/67
+508982|927779|2025-03-10 08:06:00|Fever and systemic illness|Latex|Medication history reviewed|High|5|99.61|98.6|16.5|105|114/61
+948183|92882|2025-06-06 10:05:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|0|96.85|100.76|13|58|112/80
+650422|470120|2025-12-21 08:07:00|Palpitations and dizziness|Latex|Medication history reviewed|Low|8|96.28|99.14|19|102|105/73
+252073|934096|2025-01-30 10:09:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Medium|2|91.03|97.16|24|113|149/63
+541409|666300|2026-10-18 08:14:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|6|91.22|101.3|18|94|110/62
+438227|942139|2025-05-05 08:15:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|High|5|95.45|102.92|21|120|138/93
+795292|960928|2025-08-23 10:08:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|3|94.69|100.04|19|-5|144/77
+352394|53691|2026-02-18 07:13:00|Palpitations and dizziness|Latex|Medication history reviewed|Low|5|91.74|100.76|26|56|147/92
+725616|458261|2025-05-24 10:10:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|Medium|7|91.89|97.88|12|79|152/61
+365594|287206|2025-09-10 09:13:00|Palpitations and dizziness|Penicillin|Medication history reviewed|High|5|91.05|102.74|22|65|109/82
+584084|961674|2025-12-11 09:08:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|Low|1|93.52|98.42|16.5|79|124/66
+76677|534322|2025-07-15 09:07:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|Medium|10|99.7|101.84|13|87|107/77
+63201|483099|2025-10-10 09:12:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|10|98.24|100.76|28|108|149/87
+627528|510149|2025-03-20 06:10:00|Fever, cough and breathlessness|Penicillin|Medication history reviewed|High|3|92.71|99.68|18|92|134/64
+899900|136326|2026-10-07 07:11:00|Recurrent upper abdominal pain|None known|Medication history reviewed|High|8|93.12|100.76|28|81|149/86
+486533|981129|2025-06-02 10:05:00|Reduced urine output and fatigue|None known|Medication history reviewed|Low|2|97.84|97.52|28|58|155/84
+319431|672135|2025-01-18 06:09:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|Medium|7|98.88|99.5|16|56|142/86
+364718|911006|2025-10-12 10:11:00|Fever and systemic illness|Latex|Medication history reviewed|hIGH|10|94.38|97.7|25|64|128/70
+60142|263425|2025-05-22 07:08:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|Medium|0|93.34|97.52|25|73|120/91
+722337|221499|2026-03-27 08:10:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Medium|6|96.44|100.76|22|86|139/71
+504661|309472|2025-09-28 06:08:00|Acute lower abdominal pain|None known|Medication history reviewed|High|5|91.38|98.78|18|95|138/85
+482970|828116|2026-04-16 06:15:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|High|4|92.2|100.4|25|101|128/77
+631034|731967|2025-06-18 09:11:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|High|4|99.94|102.74|21|111|111/81
+600889|760987|2025-12-28 06:12:00|Fever and systemic illness|None known|Medication history reviewed|High|7|99.57|98.96|25|98|125/80
+826582|986232|2026-10-20 06:09:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|Medium|0|90.24|102.74|21|112|100/78
+250686|729167|2025-04-20 10:14:00|Recurrent upper abdominal pain|None known|Medication history reviewed|High|5|99.94|97.16|28|104|150/92
+982461|103063|2026-01-14 06:14:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Low|4|90.54|97.16|18|95|133/93
+284635|666168|2025-05-26 09:12:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|Low|7|96.14|99.14|25|71|112/80
+627429|629503|2025-06-09 07:06:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|2|96.3|97.88|21|95|142/81
+71880|604511|2026-04-19 07:08:00|Fever, cough and breathlessness|None known|Medication history reviewed|High|10|90.96|102.38|22|109|114/78
+721959|93960|2025-10-23 08:11:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|5|96.57|99.86|14|91|123/90
+588212|374664|2026-07-06 07:12:00|Fever, cough and breathlessness|Penicillin|Medication history reviewed|Low|0|93.77|100.58|22|58|154/91
+734119|779949|2026-04-12 08:11:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|Low|4|90.58|97.16|14|94|144/78
+275804|225999|2025-08-26 08:11:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|2|98.3|100.76|16.5|105|114/60
+880361|519851|2026-10-07 09:12:00|Reduced urine output and fatigue|None known|Medication history reviewed|Medium|7|92.85|100.58|24|97|136/86
+648891|516296|2025-04-01 10:07:00|Chest discomfort requiring assessment  |Penicillin|Medication history reviewed|Medium|3|93.88|98.42|23|124|142/68
+11045|261132|2026-02-24 06:14:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|10|94.48|99.5|24|113|154/90
+555664|817162|2026-01-16 06:09:00|Reduced urine output and fatigue|None known|Medication history reviewed|High|10|92.49|100.04|12|114|100/85
+333574|690922|2026-06-18 09:08:00|Fever and systemic illness|Penicillin|Medication history reviewed|High|7|99.48|100.04|28|73|113/77
+154681|481390|2025-08-28 07:05:00|Wheezing and breathlessness|Penicillin|Medication history reviewed|Low|9|92.24|96.98|19|111|151/65
+220491|649646|2026-04-05 09:12:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Low|1|93.33|99.5|13|82|134/88
+824426|387525|2026-03-12 10:05:00|Reduced urine output and fatigue|Penicillin|Medication history reviewed|High|6|92.72|101.12|27|77|151/76
+42762|328084|2025-10-26 06:07:00|Fever, cough and breathlessness|None known|Medication history reviewed|N/A|9|98.92|101.12|25|74|158/71
+894076|47261|2026-04-03 07:10:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Low|9|94.41|99.14|28|108|146/88
+644949|873003|2026-10-19 11:14:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|5|95.67|100.94|20|92|114/74
+426584|91095|2025-03-01 07:12:00|Wheezing and breathlessness|Penicillin|Medication history reviewed|High|3|93.83|99.14|28|60|113/81
+948084|625390|2025-04-18 08:07:00|Fever and systemic illness|Penicillin|Medication history reviewed|High|5|91.83|102.92|18|98|126/86
+994819|194201|2025-06-01 07:07:00|Wheezing and breathlessness|Penicillin|Medication history reviewed|Low|5|91.7|100.58|27|93|154/81
+679608|61118|2025-12-09 10:12:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|Medium|7|98.79|102.56|16|92|112/79
+248590|26479|2026-05-17 08:15:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|High|6|95.46|99.14|27|83|119/82
+240648|671049|2025-02-26 06:11:00|Fever and systemic illness|Penicillin|Medication history reviewed|Low|0|98.14|99.14|21|106|150/67
+757740|34958|2026-05-01 09:11:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|Low|2|94.81|98.24|19|95|109/60
+412438|279089|2026-03-14 10:13:00|Acute lower abdominal pain  |None known|Medication history reviewed|High|4|96.93|98.78|12|69|148/86
+661147|756812|2025-05-01 10:14:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|3|98.39|102.74|21|61|158/76
+72395|678977|2026-10-11 12:11:00|Reduced urine output and fatigue|Penicillin|Medication history reviewed|High|7|92.54|102.38|24|106|125/70
+538933|553933|2025-11-11 10:14:00|Acute lower abdominal pain|Latex|Medication history reviewed|Medium|0|99.57|102.02|13|122|116/80
+39738|929593|2025-06-28 06:05:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|Medium|7|96.45|100.04|20|60|118/72
+378757|275550|2025-06-23 09:15:00|Wheezing and breathlessness|None known|Medication history reviewed|High|3|96.76|102.2|19|103|156/83
+56473|836076|2025-09-10 09:13:00|Fever and systemic illness|None known|Medication history reviewed|Medium|10|93.22|98.6|24|61|118/64
+459796|299921|2026-06-02 06:05:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|Medium|1|90.2|99.86|17|98|156/73
+203259|697238|2026-07-02 09:14:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|4|90.94|101.66|20|106|137/73
+833860|978383|2026-03-23 07:12:00|Reduced urine output and fatigue|None known|Medication history reviewed|High|6|97.75|99.68|13|65|134/74
+748852|613863|2026-04-25 06:05:00|Fever and systemic illness  |Latex|Medication history reviewed|High|2|94.9|99.32|16|125|121/66
+808743|509576|2025-01-12 08:11:00|Fever, cough and breathlessness|Penicillin|Medication history reviewed|Medium|1|97.81|97.34|16|86|100/66
+187275|961767|2026-10-24 12:15:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|Medium|1|91.51|99.32|25|120|123/85
+470110|660909|2026-03-26T15:41:00+05:30|Wheezing and breathlessness|Latex|Medication history reviewed|High|8|94.55|101.3|13|100|154/76
+719033|699934|2025-01-27 06:08:00|Fever, cough and breathlessness|None known|Medication history reviewed|Low|7|99.62|97.88|25|58|135/63
+831346|64622|2026-01-07 07:14:00|Chest discomfort requiring assessment|Penicillin|Medication history reviewed|Low|9|92.65|102.74|28|67|126/83
+398031|127365|2025-02-05 07:15:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|1|96.95|98.24|25|103|116/77
+217867|673878|2026-07-02 09:12:00|Fever and systemic illness|Latex|Medication history reviewed|High|7|97.84|97.34|12|75|141/61
+381341|935284|2025-04-24 09:08:00|Chest discomfort requiring assessment|None known|Medication history reviewed|High|3|99.51|97.16|15|67|145/76
+504538|600133|2025-02-30|Reduced urine output and fatigue|Latex|Medication history reviewed|Low|7|99.46|100.4|12|124|156/84
+410702|599693|2026-05-30 09:11:00|Recurrent upper abdominal pain|Latex|Medication history reviewed|Medium|9|94.76|99.32|26|62|156/89
+874145|150574|2025-05-22 07:15:00|Fever and systemic illness|Penicillin|Medication history reviewed|High|0|96.97|98.24|14|61|111/62
+816203|855813|2026-10-12 08:06:00|Recurrent upper abdominal pain|None known|Medication history reviewed|Low|6|96.0|102.2|22|112|133/80
+183616|415590|2025-08-01 09:14:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Medium|7|96.5|96.98|23|95|155/78
+45083|706683|2025-10-04 06:14:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|6|97.21|97.7|24|114|133/82
+826626|42702|2025-10-25 06:10:00|Recurrent upper abdominal pain|None known|Medication history reviewed|High|2|95.4|97.34|12|125|107/94
+969691|901325|2025-06-23 09:14:00|Reduced urine output and fatigue|Penicillin|Medication history reviewed|High|15|99.88|101.66|16|59|107/60
+645913|295065|2025-11-15 07:15:00|Fever and systemic illness|Latex|Medication history reviewed|Low|4|93.82|97.34|16.5|120|121/64
+303829|476101|2025-11-21 10:13:00|Recurrent upper abdominal pain|Penicillin|Medication history reviewed|Medium|10|94.76|98.24|21|86|138/73
+738090|914921|2026-02-14 07:10:00|Fever, cough and breathlessness|None known|Medication history reviewed|High|0|97.89|99.32|27|91|120/82
+378127|340593|2026-04-10 07:10:00|Reduced urine output and fatigue|None known|Medication history reviewed|Low|10|96.9|102.38|14|122|143/90
+500890|730134|2025-11-21 07:05:00|Chest discomfort requiring assessment|None known|Medication history reviewed|Medium|10|95.42|101.3|13|-5|122/84
+84085|527663|2025-11-20 06:09:00|Reduced urine output and fatigue|Latex|Medication history reviewed|High|6|96.12|100.04|26|64|134/91
+369832|844863|2025-01-13 08:12:00|Chest discomfort requiring assessment|Latex|Medication history reviewed|Medium|4|95.55|97.16|26|66|138/79
+217867|673878|2026-07-02 09:12:00|Fever and systemic illness|Latex|Medication history reviewed|High|7|97.84|97.34|12|75|141/61
+11045|261132|2026-02-24 06:14:00|Acute lower abdominal pain|Latex|Medication history reviewed|High|10|94.48|99.5|24|113|154/90
+562815|236895|2025-08-02 06:10:00|Acute lower abdominal pain|Penicillin|Medication history reviewed|High|9|99.03|99.68|19|74|116/72
