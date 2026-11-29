@@ -1,5 +1,4 @@
 import pandas as pd
-import json
 import os
 import lxml
 import warnings
@@ -49,21 +48,28 @@ def load_tables(america_tables, europe_tables, asia_tables, africa_tables):
                 text_types = {"icd9_code": "string"}
             elif table == "unit_stays":
                 text_types = {"room_number": "string", "bed_number": "string"}
-            table_dict[table] = read_fn(f"{location}/{table}.{format}", dtype=text_types or None)
+            try:
+                table_dict[table] = read_fn(
+                    f"{location}/{table}.{format}",
+                    dtype=text_types or None
+                )
+            except Exception as e:
+                print(f"Error loading {continent}/{table}: {e}")
+                raise
 
     for table_dict, continent in zip(tables_dicts, continents):
 
         print(f"\n{'=' * 60}")
         print(f"Continent: {continent}")
         print(f"{'=' * 60}")
-    
+
         for table in tables:
             df = table_dict[table]
-    
+
             print(f"\n{table}")
             print(f"\tRecord count: {len(df)}")
             print(f"\tDuplicate count: {df.duplicated().sum()}")
-    
+
             for column, type, missing_value in zip(
                 df.columns, df.dtypes.astype(str), df.isna().sum()
             ):
@@ -93,6 +99,7 @@ def clean_data(america_tables, europe_tables, asia_tables, africa_tables):
     unit_stays = [table_dict["unit_stays"] for table_dict in tables_dicts]
 
 
+    global removed_rows
     removed_rows = {
         "missing_values": [],
         "duplicates": [],
@@ -110,6 +117,12 @@ def clean_data(america_tables, europe_tables, asia_tables, africa_tables):
         for df in table_dict.values()
     }
     initial_count = sum(len(df) for table_dict in tables_dicts for df in table_dict.values())
+
+    initial_counts = {
+        source: sum(len(df) for df in table_dict.values())
+        for source, table_dict in zip(sources, tables_dicts)
+    }
+
     examples = {}
 
     def catalogue(stage, df, invalid, table, reason, original=None):
@@ -1179,9 +1192,28 @@ def clean_data(america_tables, europe_tables, asia_tables, africa_tables):
         discharge_df.drop(index=discharge_df.index[invalid], inplace=True)
 
 
-
-
     print(f"\tRows removed: {len(removed_rows['invalid_relationships'])}")
+
+    print("\nRecord count reconciliation:")
+
+    for source, table_dict in zip(sources, tables_dicts):
+
+        initial = initial_counts[source]
+
+        remaining = sum(len(df) for df in table_dict.values())
+
+        removed = sum(
+            1
+            for rows in removed_rows.values()
+            for row in rows
+            if row["source"] == source
+        )
+
+        print(f"\n{source}:")
+        print(f"\tInitial records: {initial}")
+        print(f"\tRemoved records: {removed}")
+        print(f"\tRemaining records: {remaining}")
+        print(f"\tReconciliation: {'OK' if initial == removed + remaining else 'MISMATCH'}")
 
     total_removed = sum(len(rows) for rows in removed_rows.values())
     remaining_count = sum(len(df) for table_dict in tables_dicts for df in table_dict.values())
@@ -1191,9 +1223,5 @@ def clean_data(america_tables, europe_tables, asia_tables, africa_tables):
     print(f"\tTotal removed records: {total_removed}")
     print(f"\tTotal remaining records: {remaining_count}")
     print(f"\tCount reconciliation: {'OK' if initial_count == total_removed + remaining_count else 'MISMATCH'}")
-
-    with open(f"{dir}/removed_rows.json", "w") as file:
-        json.dump(removed_rows, file, indent=4, default=str, allow_nan=False)
-    print("\tRemoval catalogue saved to removed_rows.json")
 
     return tables_dicts
