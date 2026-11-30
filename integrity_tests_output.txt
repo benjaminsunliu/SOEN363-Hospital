@@ -1,0 +1,85 @@
+--- T1. Primary key has to be unique (copy an existing admission)
+BEGIN
+psql:integrity_tests.sql:12: ERROR:  duplicate key value violates unique constraint "admissions_pkey"
+DETAIL:  Key (admission_id)=(2) already exists.
+ROLLBACK
+--- T2. Admission has to belong to an existing patient
+BEGIN
+psql:integrity_tests.sql:22: ERROR:  insert or update on table "admissions" violates foreign key constraint "admissions_patient_id_fkey"
+DETAIL:  Key (patient_id)=(-1) is not present in table "patients".
+ROLLBACK
+--- T3. Diagnosis has to use an existing ICD-9 code
+BEGIN
+psql:integrity_tests.sql:28: ERROR:  insert or update on table "diagnoses" violates foreign key constraint "diagnoses_icd9_code_fkey"
+DETAIL:  Key (icd9_code)=(NOPE) is not present in table "icd9_dictionary".
+ROLLBACK
+--- T4. Order patient has to be the admission patient
+BEGIN
+psql:integrity_tests.sql:38: ERROR:  insert or update on table "diagnostic_orders" violates foreign key constraint "fk_orders_admission_patient"
+DETAIL:  Key (admission_id, patient_id)=(2, 1508) is not present in table "admissions".
+ROLLBACK
+--- T5. Discharge has to be after admission
+BEGIN
+psql:integrity_tests.sql:52: ERROR:  new row for relation "admissions" violates check constraint "admissions_check"
+DETAIL:  Failing row contains (121, 183, 21, 2025-01-05 07:00:00, 2025-01-05 06:00:00, Emergency, Chest discomfort requiring assessment, Ambulance, Synthetic Private Plan, Discharged).
+ROLLBACK
+--- T6. Unit exit has to be after unit entry
+BEGIN
+psql:integrity_tests.sql:58: ERROR:  new row for relation "unit_stays" violates check constraint "unit_stays_check"
+DETAIL:  Failing row contains (2, 2, 23, ED, 2025-01-21 08:20:00, 2025-01-21 07:20:00, ED Ward, 100, 1, null).
+ROLLBACK
+--- T7. Procedure has to be during the admission
+BEGIN
+psql:integrity_tests.sql:66: ERROR:  Procedure 2 is outside admission 2
+CONTEXT:  PL/pgSQL function check_procedure() line 9 at RAISE
+ROLLBACK
+--- T8. Radiology exam has to be during the admission
+BEGIN
+psql:integrity_tests.sql:83: ERROR:  Exam 2 is before its order or outside its admission
+CONTEXT:  PL/pgSQL function check_exam() line 12 at RAISE
+ROLLBACK
+--- T9. Deceased admission needs a Deceased patient
+BEGIN
+psql:integrity_tests.sql:95: ERROR:  Admission 2 is Deceased but patient 367 is not
+CONTEXT:  PL/pgSQL function check_admission() line 7 at RAISE
+ROLLBACK
+--- T10. Admission status has to match the discharge time
+BEGIN
+psql:integrity_tests.sql:106: ERROR:  new row for relation "admissions" violates check constraint "chk_admissions_status_discharge"
+DETAIL:  Failing row contains (28, 43, 25, 2025-07-20 06:00:00, 2025-07-27 06:00:00, Urgent, Chest discomfort requiring assessment, Clinic Referral, Synthetic Public Plan, Admitted).
+ROLLBACK
+--- T11. Destination can only be Mortuary if the patient died
+BEGIN
+psql:integrity_tests.sql:117: ERROR:  Discharge record 2 does not match admission 2
+CONTEXT:  PL/pgSQL function check_discharge_record() line 10 at RAISE
+ROLLBACK
+--- T12. Discharge record time has to match the admission discharge time
+BEGIN
+psql:integrity_tests.sql:123: ERROR:  Discharge record 2 does not match admission 2
+CONTEXT:  PL/pgSQL function check_discharge_record() line 10 at RAISE
+ROLLBACK
+--- T13. Patient with a Deceased admission cannot be changed to Alive
+BEGIN
+psql:integrity_tests.sql:131: ERROR:  Patient 50 has a Deceased admission but is not Deceased
+CONTEXT:  PL/pgSQL function check_patient() line 7 at RAISE
+ROLLBACK
+--- T14. Gender has to be an allowed value
+BEGIN
+psql:integrity_tests.sql:137: ERROR:  new row for relation "patients" violates check constraint "chk_patients_gender"
+DETAIL:  Failing row contains (2, Emre Cedarford, 1971-06-16, Unknown, 463 Fictional Clover Road, Boston, SYN-A-71408753, Basil Ivybrook: SYN-A-20230464, Alive, SYN-A-433571).
+ROLLBACK
+--- T15. Admission type has to be an allowed value
+BEGIN
+psql:integrity_tests.sql:143: ERROR:  new row for relation "admissions" violates check constraint "chk_admissions_type"
+DETAIL:  Failing row contains (2, 367, 23, 2025-01-21 08:00:00, 2025-02-14 08:00:00, Walk-in, Acute lower abdominal pain, Ambulance, Synthetic Public Plan, Discharged).
+ROLLBACK
+--- T16. Patient name is required
+BEGIN
+psql:integrity_tests.sql:149: ERROR:  null value in column "name" of relation "patients" violates not-null constraint
+DETAIL:  Failing row contains (2, null, 1971-06-16, Male, 463 Fictional Clover Road, Boston, SYN-A-71408753, Basil Ivybrook: SYN-A-20230464, Alive, SYN-A-433571).
+ROLLBACK
+--- T17. Changing an admission start time cannot leave a procedure outside it
+BEGIN
+psql:integrity_tests.sql:163: ERROR:  Admission 2 would have a procedure outside its time
+CONTEXT:  PL/pgSQL function check_admission() line 37 at RAISE
+ROLLBACK

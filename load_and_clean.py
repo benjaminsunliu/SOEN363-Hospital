@@ -757,6 +757,11 @@ def clean_data(america_tables, europe_tables, asia_tables, africa_tables):
         df.drop(index=df.index[invalid], inplace=True)
 
 
+    for df in discharge_records:
+        invalid = df["discharge_destination"].notna() & (df["discharge_destination"].isin(["Home", "Rehabilitation", "Mortuary"]) == False)
+        df.drop(index=df.index[invalid], inplace=True)
+
+
     # checking chronology
 
     for df in admissions:
@@ -767,160 +772,267 @@ def clean_data(america_tables, europe_tables, asia_tables, africa_tables):
         invalid = df["exit_datetime"].notna() & (df["exit_datetime"] <= df["entry_datetime"])
         df.drop(index=df.index[invalid], inplace=True)
 
-    for procedures_df, admissions_df in zip(surgical_procedures, admissions):
-        joined = procedures_df.merge(
-            admissions_df[["admission_id", "admission_datetime"]],
-            on="admission_id",
-            how="inner"
-        )
+    # only admissions that are still "Admitted" can be missing a discharge time
+    for df in admissions:
+        invalid = (df["final_admission_status"] == "Admitted") != df["discharge_datetime"].isna()
+        df.drop(index=df.index[invalid], inplace=True)
 
-        invalid_ids = joined.loc[joined["procedure_datetime"] < joined["admission_datetime"], "procedure_id"]
 
-        # Choosing to remove invalid procedures and preserve admissions
-        invalid = procedures_df["procedure_id"].isin(invalid_ids)
-        procedures_df.drop(index=procedures_df.index[invalid], inplace=True)
+    # Task 5: rules that need more than one table (integrity.sql has triggers for
+    # these too, except the primary diagnosis rule, which is only checked here and in validation.sql)
 
-    for exams_df, orders_df in zip(radiology_examinations, diagnostic_orders):
-        joined = exams_df.merge(
-            orders_df[["order_id", "request_datetime"]],
-            on="order_id",
-            how="inner"
-        )
+    def drop_inconsistent_rows():
 
-        invalid_ids = joined.loc[joined["exam_datetime"] < joined["request_datetime"], "exam_id"]
-
-        # Choosing to remove invalid examinations and preserve diagnostic orders
-        invalid = exams_df["exam_id"].isin(invalid_ids)
-        exams_df.drop(index=exams_df.index[invalid], inplace=True)
-
-    # removing admissions with no primary diagnosis
-    
-    for admissions_df, diagnoses_df in zip(admissions, diagnoses):
-
-        primary_diagnoses_id = diagnoses_df.loc[
-            diagnoses_df["diagnosis_type"] == "Primary", "admission_id"
-        ]
-
-        invalid = (admissions_df
-            ["final_admission_status"].isin(
-                ["Discharged", "Deceased"]
+        # procedures have to happen during the admission
+        # (if the patient is still admitted, there is no discharge time to compare with)
+        for procedures_df, admissions_df in zip(surgical_procedures, admissions):
+            joined = procedures_df.merge(
+                admissions_df[["admission_id", "admission_datetime", "discharge_datetime"]],
+                on="admission_id",
+                how="inner"
             )
-            & ~admissions_df["admission_id"].isin(primary_diagnoses_id)
-        )
 
-        admissions_df.drop(index=admissions_df.index[invalid], inplace=True)
+            outside = (
+                (joined["procedure_datetime"] < joined["admission_datetime"])
+                | (joined["procedure_datetime"] > joined["discharge_datetime"])
+            )
+
+            # Choosing to remove invalid procedures and preserve admissions
+            invalid = procedures_df["procedure_id"].isin(joined.loc[outside, "procedure_id"])
+            procedures_df.drop(index=procedures_df.index[invalid], inplace=True)
+
+        # the patient on the order has to be the same patient as on the admission
+        for orders_df, admissions_df in zip(diagnostic_orders, admissions):
+            joined = orders_df.merge(
+                admissions_df[["admission_id", "patient_id"]],
+                on="admission_id",
+                how="inner",
+                suffixes=("", "_admission")
+            )
+
+            mismatch = joined["patient_id"] != joined["patient_id_admission"]
+
+            invalid = orders_df["order_id"].isin(joined.loc[mismatch, "order_id"])
+            orders_df.drop(index=orders_df.index[invalid], inplace=True)
+
+        # exams have to happen after the order was made and during the admission
+        for exams_df, orders_df, admissions_df in zip(radiology_examinations, diagnostic_orders, admissions):
+            joined = exams_df.merge(
+                orders_df[["order_id", "admission_id", "request_datetime"]],
+                on="order_id",
+                how="inner"
+            ).merge(
+                admissions_df[["admission_id", "admission_datetime", "discharge_datetime"]],
+                on="admission_id",
+                how="inner"
+            )
+
+            outside = (
+                (joined["exam_datetime"] < joined["request_datetime"])
+                | (joined["exam_datetime"] < joined["admission_datetime"])
+                | (joined["exam_datetime"] > joined["discharge_datetime"])
+            )
+
+            # Choosing to remove invalid examinations and preserve diagnostic orders
+            invalid = exams_df["exam_id"].isin(joined.loc[outside, "exam_id"])
+            exams_df.drop(index=exams_df.index[invalid], inplace=True)
+
+        # the discharge record has to match the admission: the admission is finished,
+        # the discharge times are the same, and the destination is Mortuary only if the patient died
+        for discharge_df, admissions_df in zip(discharge_records, admissions):
+            joined = discharge_df.merge(
+                admissions_df[["admission_id", "final_admission_status", "discharge_datetime"]],
+                on="admission_id",
+                how="inner",
+                suffixes=("", "_admission")
+            )
+
+            disagrees = (
+                (joined["final_admission_status"] == "Admitted")
+                | (joined["discharge_datetime"] != joined["discharge_datetime_admission"])
+                | (
+                    joined["discharge_destination"].notna()
+                    & ((joined["discharge_destination"] == "Mortuary")
+                       != (joined["final_admission_status"] == "Deceased"))
+                )
+            )
+
+            invalid = discharge_df["record_id"].isin(joined.loc[disagrees, "record_id"])
+            discharge_df.drop(index=discharge_df.index[invalid], inplace=True)
+
+        # if the admission says Deceased, the patient has to be Deceased too,
+        # and the patient can't have another admission that starts after they died
+        for admissions_df, patient_df in zip(admissions, patients):
+            joined = admissions_df[["admission_id", "patient_id", "final_admission_status"]].merge(
+                patient_df[["patient_id", "life_status"]],
+                on="patient_id",
+                how="inner"
+            )
+
+            invalid_ids = joined.loc[
+                (joined["final_admission_status"] == "Deceased") & (joined["life_status"] != "Deceased"),
+                "admission_id"
+            ]
+
+            deaths = admissions_df.loc[
+                admissions_df["final_admission_status"] == "Deceased", ["patient_id", "discharge_datetime"]
+            ].rename(columns={"discharge_datetime": "death_datetime"})
+
+            after_death = admissions_df[["admission_id", "patient_id", "admission_datetime"]].merge(
+                deaths, on="patient_id", how="inner"
+            )
+
+            invalid_ids = pd.concat([invalid_ids, after_death.loc[
+                after_death["admission_datetime"] >= after_death["death_datetime"], "admission_id"
+            ]])
+
+            invalid = admissions_df["admission_id"].isin(invalid_ids)
+            admissions_df.drop(index=admissions_df.index[invalid], inplace=True)
+
+        # removing completed admissions with no primary diagnosis
+        # (there's no trigger for this one since admissions are inserted before their diagnoses)
+        for admissions_df, diagnoses_df in zip(admissions, diagnoses):
+
+            primary_diagnoses_id = diagnoses_df.loc[
+                diagnoses_df["diagnosis_type"] == "Primary", "admission_id"
+            ]
+
+            invalid = (admissions_df
+                ["final_admission_status"].isin(
+                    ["Discharged", "Deceased"]
+                )
+                & ~admissions_df["admission_id"].isin(primary_diagnoses_id)
+            )
+
+            admissions_df.drop(index=admissions_df.index[invalid], inplace=True)
+
 
     # validating relationships
 
-    # Admissions
-    for admissions_df, patient_df in zip(admissions, patients):
-        invalid = admissions_df["patient_id"].isin(patient_df["patient_id"]) == False
-        admissions_df.drop(index=admissions_df.index[invalid], inplace=True)
+    def drop_orphans():
 
-    for admissions_df, professional_df in zip(admissions, healthcare_professionals):
-        invalid = admissions_df["admitting_professional_id"].isin(professional_df["professional_id"]) == False
-        admissions_df.drop(index=admissions_df.index[invalid], inplace=True)
+        # Admissions
+        for admissions_df, patient_df in zip(admissions, patients):
+            invalid = admissions_df["patient_id"].isin(patient_df["patient_id"]) == False
+            admissions_df.drop(index=admissions_df.index[invalid], inplace=True)
 
-
-    # Triage assessments
-    for triage_df, admissions_df in zip(triage_assessments, admissions):
-        invalid = triage_df["admission_id"].isin(admissions_df["admission_id"]) == False
-        triage_df.drop(index=triage_df.index[invalid], inplace=True)
+        for admissions_df, professional_df in zip(admissions, healthcare_professionals):
+            invalid = admissions_df["admitting_professional_id"].isin(professional_df["professional_id"]) == False
+            admissions_df.drop(index=admissions_df.index[invalid], inplace=True)
 
 
-    # Unit stays
-    for unit_df, admissions_df in zip(unit_stays, admissions):
-        invalid = unit_df["admission_id"].isin(admissions_df["admission_id"]) == False
-        unit_df.drop(index=unit_df.index[invalid], inplace=True)
-
-    for unit_df, professional_df in zip(unit_stays, healthcare_professionals):
-        invalid = unit_df["responsible_physician_id"].isin(professional_df["professional_id"]) == False
-        unit_df.drop(index=unit_df.index[invalid], inplace=True)
+        # Triage assessments
+        for triage_df, admissions_df in zip(triage_assessments, admissions):
+            invalid = triage_df["admission_id"].isin(admissions_df["admission_id"]) == False
+            triage_df.drop(index=triage_df.index[invalid], inplace=True)
 
 
-    # Diagnoses
-    for diagnoses_df, admissions_df in zip(diagnoses, admissions):
-        invalid = diagnoses_df["admission_id"].isin(admissions_df["admission_id"]) == False
-        diagnoses_df.drop(index=diagnoses_df.index[invalid], inplace=True)
+        # Unit stays
+        for unit_df, admissions_df in zip(unit_stays, admissions):
+            invalid = unit_df["admission_id"].isin(admissions_df["admission_id"]) == False
+            unit_df.drop(index=unit_df.index[invalid], inplace=True)
 
-    for diagnoses_df, icd9_df in zip(diagnoses, icd9_dictionary):
-        invalid = diagnoses_df["icd9_code"].isin(icd9_df["icd9_code"]) == False
-        diagnoses_df.drop(index=diagnoses_df.index[invalid], inplace=True)
-
-    for diagnoses_df, professional_df in zip(diagnoses, healthcare_professionals):
-        invalid = diagnoses_df["diagnosing_physician_id"].isin(professional_df["professional_id"]) == False
-        diagnoses_df.drop(index=diagnoses_df.index[invalid], inplace=True)
+        for unit_df, professional_df in zip(unit_stays, healthcare_professionals):
+            invalid = unit_df["responsible_physician_id"].isin(professional_df["professional_id"]) == False
+            unit_df.drop(index=unit_df.index[invalid], inplace=True)
 
 
-    # Clinical notes
-    for notes_df, admissions_df in zip(clinical_notes, admissions):
-        invalid = notes_df["admission_id"].isin(admissions_df["admission_id"]) == False
-        notes_df.drop(index=notes_df.index[invalid], inplace=True)
+        # Diagnoses
+        for diagnoses_df, admissions_df in zip(diagnoses, admissions):
+            invalid = diagnoses_df["admission_id"].isin(admissions_df["admission_id"]) == False
+            diagnoses_df.drop(index=diagnoses_df.index[invalid], inplace=True)
 
-    for notes_df, professional_df in zip(clinical_notes, healthcare_professionals):
-        invalid = notes_df["professional_id"].isin(professional_df["professional_id"]) == False
-        notes_df.drop(index=notes_df.index[invalid], inplace=True)
+        for diagnoses_df, icd9_df in zip(diagnoses, icd9_dictionary):
+            invalid = diagnoses_df["icd9_code"].isin(icd9_df["icd9_code"]) == False
+            diagnoses_df.drop(index=diagnoses_df.index[invalid], inplace=True)
 
-
-    # Diagnostic orders
-    for orders_df, patient_df in zip(diagnostic_orders, patients):
-        invalid = orders_df["patient_id"].isin(patient_df["patient_id"]) == False
-        orders_df.drop(index=orders_df.index[invalid], inplace=True)
-
-    for orders_df, admissions_df in zip(diagnostic_orders, admissions):
-        invalid = orders_df["admission_id"].isin(admissions_df["admission_id"]) == False
-        orders_df.drop(index=orders_df.index[invalid], inplace=True)
-
-    for orders_df, professional_df in zip(diagnostic_orders, healthcare_professionals):
-        invalid = orders_df["requesting_physician_id"].isin(professional_df["professional_id"]) == False
-        orders_df.drop(index=orders_df.index[invalid], inplace=True)
+        for diagnoses_df, professional_df in zip(diagnoses, healthcare_professionals):
+            invalid = diagnoses_df["diagnosing_physician_id"].isin(professional_df["professional_id"]) == False
+            diagnoses_df.drop(index=diagnoses_df.index[invalid], inplace=True)
 
 
-    # Radiology examinations
-    for exams_df, orders_df in zip(radiology_examinations, diagnostic_orders):
-        invalid = exams_df["order_id"].isin(orders_df["order_id"]) == False
-        exams_df.drop(index=exams_df.index[invalid], inplace=True)
+        # Clinical notes
+        for notes_df, admissions_df in zip(clinical_notes, admissions):
+            invalid = notes_df["admission_id"].isin(admissions_df["admission_id"]) == False
+            notes_df.drop(index=notes_df.index[invalid], inplace=True)
 
-    for exams_df, professional_df in zip(radiology_examinations, healthcare_professionals):
-        invalid = exams_df["referring_physician_id"].isin(professional_df["professional_id"]) == False
-        exams_df.drop(index=exams_df.index[invalid], inplace=True)
-
-    # radiology_technician_id is nullable
-    for exams_df, professional_df in zip(radiology_examinations, healthcare_professionals):
-        invalid = exams_df["radiology_technician_id"].notna() & (exams_df["radiology_technician_id"].isin(professional_df["professional_id"]) == False)
-        exams_df.drop(index=exams_df.index[invalid], inplace=True)
+        for notes_df, professional_df in zip(clinical_notes, healthcare_professionals):
+            invalid = notes_df["professional_id"].isin(professional_df["professional_id"]) == False
+            notes_df.drop(index=notes_df.index[invalid], inplace=True)
 
 
-    # Radiology reports
-    for reports_df, exams_df in zip(radiology_reports, radiology_examinations):
-        invalid = reports_df["exam_id"].isin(exams_df["exam_id"]) == False
-        reports_df.drop(index=reports_df.index[invalid], inplace=True)
+        # Diagnostic orders
+        for orders_df, patient_df in zip(diagnostic_orders, patients):
+            invalid = orders_df["patient_id"].isin(patient_df["patient_id"]) == False
+            orders_df.drop(index=orders_df.index[invalid], inplace=True)
 
-    for reports_df, professional_df in zip(radiology_reports, healthcare_professionals):
-        invalid = reports_df["radiologist_id"].isin(professional_df["professional_id"]) == False
-        reports_df.drop(index=reports_df.index[invalid], inplace=True)
+        for orders_df, admissions_df in zip(diagnostic_orders, admissions):
+            invalid = orders_df["admission_id"].isin(admissions_df["admission_id"]) == False
+            orders_df.drop(index=orders_df.index[invalid], inplace=True)
 
-
-    # Surgical procedures
-    for procedures_df, admissions_df in zip(surgical_procedures, admissions):
-        invalid = procedures_df["admission_id"].isin(admissions_df["admission_id"]) == False
-        procedures_df.drop(index=procedures_df.index[invalid], inplace=True)
-
-    for procedures_df, professional_df in zip(surgical_procedures, healthcare_professionals):
-        invalid = procedures_df["professional_id"].isin(professional_df["professional_id"]) == False
-        procedures_df.drop(index=procedures_df.index[invalid], inplace=True)
+        for orders_df, professional_df in zip(diagnostic_orders, healthcare_professionals):
+            invalid = orders_df["requesting_physician_id"].isin(professional_df["professional_id"]) == False
+            orders_df.drop(index=orders_df.index[invalid], inplace=True)
 
 
-    # Discharge records
-    for discharge_df, admissions_df in zip(discharge_records, admissions):
-        invalid = discharge_df["admission_id"].isin(admissions_df["admission_id"]) == False
-        discharge_df.drop(index=discharge_df.index[invalid], inplace=True)
+        # Radiology examinations
+        for exams_df, orders_df in zip(radiology_examinations, diagnostic_orders):
+            invalid = exams_df["order_id"].isin(orders_df["order_id"]) == False
+            exams_df.drop(index=exams_df.index[invalid], inplace=True)
 
-    for discharge_df, professional_df in zip(discharge_records, healthcare_professionals):
-        invalid = discharge_df["responsible_physician_id"].isin(professional_df["professional_id"]) == False
-        discharge_df.drop(index=discharge_df.index[invalid], inplace=True)
+        for exams_df, professional_df in zip(radiology_examinations, healthcare_professionals):
+            invalid = exams_df["referring_physician_id"].isin(professional_df["professional_id"]) == False
+            exams_df.drop(index=exams_df.index[invalid], inplace=True)
+
+        # radiology_technician_id is nullable
+        for exams_df, professional_df in zip(radiology_examinations, healthcare_professionals):
+            invalid = exams_df["radiology_technician_id"].notna() & (exams_df["radiology_technician_id"].isin(professional_df["professional_id"]) == False)
+            exams_df.drop(index=exams_df.index[invalid], inplace=True)
 
 
+        # Radiology reports
+        for reports_df, exams_df in zip(radiology_reports, radiology_examinations):
+            invalid = reports_df["exam_id"].isin(exams_df["exam_id"]) == False
+            reports_df.drop(index=reports_df.index[invalid], inplace=True)
+
+        for reports_df, professional_df in zip(radiology_reports, healthcare_professionals):
+            invalid = reports_df["radiologist_id"].isin(professional_df["professional_id"]) == False
+            reports_df.drop(index=reports_df.index[invalid], inplace=True)
+
+
+        # Surgical procedures
+        for procedures_df, admissions_df in zip(surgical_procedures, admissions):
+            invalid = procedures_df["admission_id"].isin(admissions_df["admission_id"]) == False
+            procedures_df.drop(index=procedures_df.index[invalid], inplace=True)
+
+        for procedures_df, professional_df in zip(surgical_procedures, healthcare_professionals):
+            invalid = procedures_df["professional_id"].isin(professional_df["professional_id"]) == False
+            procedures_df.drop(index=procedures_df.index[invalid], inplace=True)
+
+
+        # Discharge records
+        for discharge_df, admissions_df in zip(discharge_records, admissions):
+            invalid = discharge_df["admission_id"].isin(admissions_df["admission_id"]) == False
+            discharge_df.drop(index=discharge_df.index[invalid], inplace=True)
+
+        for discharge_df, professional_df in zip(discharge_records, healthcare_professionals):
+            invalid = discharge_df["responsible_physician_id"].isin(professional_df["professional_id"]) == False
+            discharge_df.drop(index=discharge_df.index[invalid], inplace=True)
+
+
+    # dropping a row can leave other rows pointing to a row that is gone, or leave an
+    # admission with no primary diagnosis, so we keep running both checks until nothing
+    # else gets dropped
+
+    def row_count():
+        return sum(len(df) for table_dict in tables_dicts for df in table_dict.values())
+
+    while True:
+        before = row_count()
+        drop_orphans()
+        drop_inconsistent_rows()
+        if row_count() == before:
+            break
 
 
     return tables_dicts

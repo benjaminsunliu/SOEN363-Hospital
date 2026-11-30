@@ -1,0 +1,150 @@
+=== 1. Primary keys are unique and not null ===
+        table_name        | row_count | duplicate_keys | null_keys 
+--------------------------+-----------+----------------+-----------
+ admissions               |      1695 |              0 |         0
+ clinical_notes           |      4801 |              0 |         0
+ diagnoses                |      3296 |              0 |         0
+ diagnostic_orders        |      2229 |              0 |         0
+ discharge_records        |      1500 |              0 |         0
+ healthcare_professionals |       320 |              0 |         0
+ icd9_dictionary          |        12 |              0 |         0
+ patients                 |      1507 |              0 |         0
+ radiology_examinations   |      2173 |              0 |         0
+ radiology_reports        |      2127 |              0 |         0
+ surgical_procedures      |       636 |              0 |         0
+ triage_assessments       |      1621 |              0 |         0
+ unit_stays               |      3181 |              0 |         0
+(13 rows)
+
+=== 2. Foreign keys point to existing rows ===
+                                foreign_key                                 | violations 
+----------------------------------------------------------------------------+------------
+ admissions.admitting_professional_id -> healthcare_professionals           |          0
+ admissions.patient_id -> patients                                          |          0
+ clinical_notes.admission_id -> admissions                                  |          0
+ clinical_notes.professional_id -> healthcare_professionals                 |          0
+ diagnoses.admission_id -> admissions                                       |          0
+ diagnoses.diagnosing_physician_id -> healthcare_professionals              |          0
+ diagnoses.icd9_code -> icd9_dictionary                                     |          0
+ diagnostic_orders.admission_id -> admissions                               |          0
+ diagnostic_orders.patient_id -> patients                                   |          0
+ diagnostic_orders.requesting_physician_id -> healthcare_professionals      |          0
+ discharge_records.admission_id -> admissions                               |          0
+ discharge_records.responsible_physician_id -> healthcare_professionals     |          0
+ radiology_examinations.order_id -> diagnostic_orders                       |          0
+ radiology_examinations.radiology_technician_id -> healthcare_professionals |          0
+ radiology_examinations.referring_physician_id -> healthcare_professionals  |          0
+ radiology_reports.exam_id -> radiology_examinations                        |          0
+ radiology_reports.radiologist_id -> healthcare_professionals               |          0
+ surgical_procedures.admission_id -> admissions                             |          0
+ surgical_procedures.professional_id -> healthcare_professionals            |          0
+ triage_assessments.admission_id -> admissions                              |          0
+ unit_stays.admission_id -> admissions                                      |          0
+ unit_stays.responsible_physician_id -> healthcare_professionals            |          0
+(22 rows)
+
+=== 3. Every row came from a source (has a row in its source map table) ===
+        table_name        | rows_without_source 
+--------------------------+---------------------
+ admissions               |                   0
+ clinical_notes           |                   0
+ diagnoses                |                   0
+ diagnostic_orders        |                   0
+ discharge_records        |                   0
+ healthcare_professionals |                   0
+ icd9_dictionary          |                   0
+ patients                 |                   0
+ radiology_examinations   |                   0
+ radiology_reports        |                   0
+ surgical_procedures      |                   0
+ triage_assessments       |                   0
+ unit_stays               |                   0
+(13 rows)
+
+=== 4. Clinical and time rules ===
+ check_no |                               rule                                | violations 
+----------+-------------------------------------------------------------------+------------
+        1 | Admission without an existing patient                             |          0
+        2 | Diagnosis without an existing admission                           |          0
+        3 | Diagnosis without an existing ICD-9 code                          |          0
+        4 | Order patient is not the admission's patient                      |          0
+        5 | Admission and its patient come from different sources             |          0
+        6 | Diagnosis and its admission come from different sources           |          0
+        7 | Discharge time is not after admission time                        |          0
+        8 | Unit exit time is not after unit entry time                       |          0
+        9 | Surgical procedure outside its admission                          |          0
+       10 | Radiology exam outside its admission                              |          0
+       11 | Radiology exam before its order                                   |          0
+       12 | Finished admission without a primary ICD-9 diagnosis              |          0
+       13 | Admission status does not match discharge time                    |          0
+       14 | Discharge record for a patient who is still admitted              |          0
+       15 | Discharge record time is not the admission discharge time         |          0
+       16 | Destination is Mortuary but patient did not die (or the opposite) |          0
+       17 | Deceased admission but the patient is not Deceased                |          0
+       18 | Admission that starts after the patient died                      |          0
+(18 rows)
+
+=== 5. Required values are not missing or blank ===
+        table_name        | rows_missing_required_values 
+--------------------------+------------------------------
+ admissions               |                            0
+ clinical_notes           |                            0
+ diagnoses                |                            0
+ diagnostic_orders        |                            0
+ discharge_records        |                            0
+ healthcare_professionals |                            0
+ icd9_dictionary          |                            0
+ patients                 |                            0
+ radiology_examinations   |                            0
+ radiology_reports        |                            0
+ surgical_procedures      |                            0
+ triage_assessments       |                            0
+ unit_stays               |                            0
+(13 rows)
+
+=== 6. Category values and ranges ===
+ check_no |                      rule                       | violations 
+----------+-------------------------------------------------+------------
+        1 | patients.gender                                 |          0
+        2 | patients.life_status                            |          0
+        3 | healthcare_professionals.role                   |          0
+        4 | admissions.admission_type                       |          0
+        5 | admissions.final_admission_status               |          0
+        6 | triage_assessments.priority_level               |          0
+        7 | triage_assessments.pain_level (0 to 10)         |          0
+        8 | triage_assessments.oxygen_saturation (0 to 100) |          0
+        9 | triage_assessments.heart_rate (0 or more)       |          0
+       10 | unit_stays.unit_type                            |          0
+       11 | diagnoses.diagnosis_type                        |          0
+       12 | clinical_notes.note_type                        |          0
+       13 | diagnostic_orders.priority                      |          0
+       14 | diagnostic_orders.order_status                  |          0
+       15 | radiology_examinations.exam_status              |          0
+       16 | discharge_records.discharge_destination         |          0
+(16 rows)
+
+=== 7. Patients still have many admissions and admissions still have many diagnoses (for info) ===
+ source_id | continent | patients | admissions | diagnoses 
+-----------+-----------+----------+------------+-----------
+ A         | America   |      385 |        419 |       844
+ B         | Europe    |      377 |        428 |       832
+ C         | Asia      |      373 |        420 |       819
+ D         | Africa    |      372 |        428 |       801
+(4 rows)
+
+ patients_with_many_admissions | most_admissions_for_one_patient | admissions_with_many_diagnoses | most_diagnoses_for_one_admission 
+-------------------------------+---------------------------------+--------------------------------+----------------------------------
+                           118 |                               5 |                           1078 |                                3
+(1 row)
+
+=== 8. Known limitations (for info) ===
+ finished_admissions_without_discharge_record | admissions_still_open | deceased_patients_without_deceased_admission 
+----------------------------------------------+-----------------------+----------------------------------------------
+                                           65 |                   130 |                                            5
+(1 row)
+
+ possible_same_patient_in_two_sources 
+--------------------------------------
+                                    0
+(1 row)
+
