@@ -1,0 +1,107 @@
+=== 6.1 Patient and admission counts by source and continent ===
++-----------+-----------+------------------------+---------------------+--------------------------+-----------------------+
+| source_id | continent | source_patient_records | integrated_patients | source_admission_records | integrated_admissions |
++-----------+-----------+------------------------+---------------------+--------------------------+-----------------------+
+| A         | America   |                    385 |                 385 |                      419 |                   419 |
+| B         | Europe    |                    377 |                 377 |                      428 |                   428 |
+| C         | Asia      |                    373 |                 373 |                      420 |                   420 |
+| D         | Africa    |                    372 |                 372 |                      428 |                   428 |
++-----------+-----------+------------------------+---------------------+--------------------------+-----------------------+
+(4 rows)
+
++----------------+------------------+
+| total_patients | total_admissions |
++----------------+------------------+
+|           1507 |             1695 |
++----------------+------------------+
+(1 row)
+
+=== 6.2 Admission counts by standardized admission type across continents ===
++-----------+----------------+------------+
+| continent | admission_type | admissions |
++-----------+----------------+------------+
+| Africa    | Emergency      |        220 |
+| Africa    | Urgent         |         89 |
+| Africa    | Elective       |         67 |
+| Africa    | Outpatient     |         52 |
+| America   | Emergency      |        217 |
+| America   | Elective       |         89 |
+| America   | Urgent         |         67 |
+| America   | Outpatient     |         46 |
+| Asia      | Emergency      |        218 |
+| Asia      | Elective       |         80 |
+| Asia      | Urgent         |         72 |
+| Asia      | Outpatient     |         50 |
+| Europe    | Emergency      |        224 |
+| Europe    | Elective       |         79 |
+| Europe    | Urgent         |         75 |
+| Europe    | Outpatient     |         50 |
++-----------+----------------+------------+
+(16 rows)
+
+=== 6.3 Most frequently assigned primary ICD-9 diagnosis by continent ===
++-----------+-----------+------------------------------------------------------------------------------------------+----------------+
+| continent | icd9_code |                                     diagnosis_title                                      | times_assigned |
++-----------+-----------+------------------------------------------------------------------------------------------+----------------+
+| Africa    | 540.9     | Acute appendicitis without mention of peritonitis                                        |             90 |
+| America   | 540.9     | Acute appendicitis without mention of peritonitis                                        |             86 |
+| Asia      | 786.50    | Chest pain, unspecified                                                                  |             93 |
+| Europe    | 574.20    | Calculus of gallbladder without mention of cholecystitis, without mention of obstruction |             87 |
++-----------+-----------+------------------------------------------------------------------------------------------+----------------+
+(4 rows)
+
+=== 6.4 Average completed admission duration by continent ===
++-----------+----------------------+-------------------------+----------+
+| continent | completed_admissions |      avg_duration       | avg_days |
++-----------+----------------------+-------------------------+----------+
+| Africa    |                  396 | 10 days 05:35:45.454545 |    10.23 |
+| America   |                  387 | 10 days 03:36:35.348837 |    10.15 |
+| Asia      |                  387 | 9 days 20:16:53.953489  |     9.85 |
+| Europe    |                  395 | 10 days 05:27:56.962025 |    10.23 |
++-----------+----------------------+-------------------------+----------+
+(4 rows)
+
+=== 6.5 Evidence that duplicate source identifiers were resolved ===
++-------------------+----------------+---------------------+
+| reused_source_ids | source_records | integrated_patients |
++-------------------+----------------+---------------------+
+|               400 |           1507 |                1507 |
++-------------------+----------------+---------------------+
+(1 row)
+
++-----------+-----------+-------------+---------------+-----------------+---------------+
+| source_id | continent | original_id | integrated_id |      name       | date_of_birth |
++-----------+-----------+-------------+---------------+-----------------+---------------+
+| A         | America   | 11809       |           261 | Ava Westfern    | 1996-10-16    |
+| B         | Europe    | 11809       |           641 | Selma Pinehaven | 2001-02-04    |
+| C         | Asia      | 11809       |          1014 | Naomi Redfern   | 1963-01-19    |
+| D         | Africa    | 11809       |          1391 | Noor Larkspur   | 1948-10-18    |
++-----------+-----------+-------------+---------------+-----------------+---------------+
+(4 rows)
+
++-------------------------------------------+
+| integrated_patients_with_multiple_sources |
++-------------------------------------------+
+|                                         0 |
++-------------------------------------------+
+(1 row)
+
+=== 6.6 Integrity checks for orphaned records and invalid chronology ===
++--------------------------------------------+------------+
+|                 check_name                 | violations |
++--------------------------------------------+------------+
+| admissions without patient                 |          0 |
+| diagnoses without admission                |          0 |
+| diagnoses without ICD-9 entry              |          0 |
+| unit stays without admission               |          0 |
+| radiology exams without order              |          0 |
+| radiology reports without exam             |          0 |
+| integrated patients with no source mapping |          0 |
+| discharge before admission                 |          0 |
+| unit exit before entry                     |          0 |
+| radiology exam outside admission           |          0 |
+| surgery outside admission                  |          0 |
+| unit stay outside admission                |          0 |
++--------------------------------------------+------------+
+(12 rows)
+
