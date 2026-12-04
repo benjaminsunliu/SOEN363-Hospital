@@ -73,7 +73,15 @@ running, and `psql` and `createdb` must be available on your PATH.
    `integrity_tests_output.txt` should print an `ERROR`. Each test is rolled
    back, so the tests don't change the data.
 
-7. If you set a password, remove it from this session when finished:
+7. Run the Task 6 demonstration queries, then rerun the 20 Phase 1 queries in
+   [Queries/](Queries/), saving their output:
+
+   ```powershell
+   psql -h 127.0.0.1 -d hospital_phase2 -P border=2 -f task6.sql > task6_output.txt
+   1..20 | ForEach-Object { "=== Query $_ ==="; psql -h 127.0.0.1 -d hospital_phase2 -P border=2 -f "Queries/q$_.sql"; "" } > phase1_rerun_output.txt
+   ```
+
+8. If you set a password, remove it from this session when finished:
 
    ```powershell
    Remove-Item Env:\PGPASSWORD
